@@ -1,4 +1,14 @@
 User-agent: *
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
 Allow: /
 
 # Booking funnels — all localized segments
@@ -13,5 +23,4 @@ Disallow: /booking/
 
 Sitemap: https://ceylonjojotravels.com/sitemap-index.xml
 
-# AI / LLM guidance
-# https://ceylonjojotravels.com/llms.txt
+# AI / LLM guidance: https://ceylonjojotravels.com/llms.txt

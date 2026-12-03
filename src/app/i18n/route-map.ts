@@ -10,8 +10,7 @@ export type RouteId =
   | 'booking'
   | 'bookingSuccess'
   | 'testimonials'
-  | 'guides'
-  | 'restaurant';
+  | 'guides';
 
 export type LocalizedSegments = Record<AppLang, string>;
 
@@ -106,15 +105,6 @@ export const ROUTE_MAP: Record<RouteId, LocalizedSegments> = {
     es: 'guias-viaje',
     pl: 'przewodniki',
     ru: 'putevoditeli',
-  },
-  restaurant: {
-    en: 'restaurants',
-    de: 'restaurants',
-    fr: 'restaurants',
-    it: 'ristoranti',
-    es: 'restaurantes',
-    pl: 'restauracje',
-    ru: 'restorany',
   },
 };
 

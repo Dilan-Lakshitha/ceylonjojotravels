@@ -255,6 +255,12 @@ export class TourDetailPageComponent implements OnInit, OnDestroy {
             (key, params) => this.transloco.translate(key, params ?? {}, 'common'),
           );
 
+    // SSR/prerender: seed the static US party-of-2 total so the HTML Google
+    // crawls carries a real price (Product offers) instead of 0.
+    if (!this.price) {
+      this.price = this.tourPrice.getPartyOfTwoTotalSync(detail.filecode || tourId);
+    }
+
     // Paint tour content immediately — never block first render on geo/price APIs.
     this.tour = {
       title: detail.title,
@@ -308,7 +314,8 @@ export class TourDetailPageComponent implements OnInit, OnDestroy {
           title: detail.title,
           description: detail.description,
           overview: detail.overview,
-          price: this.price,
+          // Schema price must match the visible "from" price (per person, party of 2).
+          price: Math.round((this.price || 0) / 2),
           duration: detail.duration,
           image: this.images[0],
           faq,

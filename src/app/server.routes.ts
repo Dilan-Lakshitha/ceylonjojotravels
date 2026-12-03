@@ -24,7 +24,6 @@ const PRERENDER_SECTIONS: RouteId[] = [
   'contact',
   'testimonials',
   'guides',
-  'restaurant',
 ];
 
 /** One ServerRoute per unique `:lang/<segment>` pattern. */

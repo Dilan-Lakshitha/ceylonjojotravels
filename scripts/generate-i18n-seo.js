@@ -23,7 +23,6 @@ const ROUTE_MAP = {
   contact: { en: 'contact', de: 'kontakt', fr: 'contact', it: 'contatti', es: 'contacto', pl: 'kontakt', ru: 'kontakty' },
   testimonials: { en: 'customer-testimonials', de: 'kundenbewertungen', fr: 'temoignages', it: 'recensioni', es: 'opiniones', pl: 'opinie', ru: 'otzyvy' },
   guides: { en: 'travel-guides', de: 'reisefuehrer', fr: 'guides-voyage', it: 'guide-di-viaggio', es: 'guias-viaje', pl: 'przewodniki', ru: 'putevoditeli' },
-  restaurant: { en: 'restaurants', de: 'restaurants', fr: 'restaurants', it: 'ristoranti', es: 'restaurantes', pl: 'restauracje', ru: 'restorany' },
   booking: { en: 'booking', de: 'buchung', fr: 'reservation', it: 'prenotazione', es: 'reserva', pl: 'rezerwacja', ru: 'bronirovanie' },
 };
 
@@ -157,7 +156,7 @@ const TOUR_SLUG_MAP = {
   },
 };
 
-const INDEXED_ROUTES = ['about', 'services', 'tours', 'destinations', 'contact', 'testimonials', 'guides', 'restaurant'];
+const INDEXED_ROUTES = ['about', 'services', 'tours', 'destinations', 'contact', 'testimonials', 'guides'];
 
 const langs = ['en', 'de', 'fr', 'it', 'es', 'pl', 'ru'];
 const origin = 'https://ceylonjojotravels.com';
@@ -221,7 +220,20 @@ const APEX_STATIC_REDIRECTS = [
   { source: '/destinations-sri-lanka', destination: '/en/destinations', permanent: true },
   { source: '/customer-testimonials', destination: '/en/customer-testimonials', permanent: true },
   { source: '/sri-lanka-travel-guides', destination: '/en/travel-guides', permanent: true },
-  { source: '/restaurants-in-sri-lanka', destination: '/en/restaurants', permanent: true },
+  // Restaurant section removed (Dec 2026): old URLs → language home.
+  { source: '/restaurants-in-sri-lanka', destination: '/en', permanent: true },
+  { source: '/restaurants', destination: '/en', permanent: true },
+  { source: '/en/restaurants', destination: '/en', permanent: true },
+  { source: '/de/restaurants', destination: '/de', permanent: true },
+  { source: '/fr/restaurants', destination: '/fr', permanent: true },
+  { source: '/it/restaurants', destination: '/it', permanent: true },
+  { source: '/it/ristoranti', destination: '/it', permanent: true },
+  { source: '/es/restaurants', destination: '/es', permanent: true },
+  { source: '/es/restaurantes', destination: '/es', permanent: true },
+  { source: '/pl/restaurants', destination: '/pl', permanent: true },
+  { source: '/pl/restauracje', destination: '/pl', permanent: true },
+  { source: '/ru/restaurants', destination: '/ru', permanent: true },
+  { source: '/ru/restorany', destination: '/ru', permanent: true },
   { source: '/booking/:filecode', destination: '/en/booking/:filecode', permanent: true },
 ];
 
@@ -690,6 +702,16 @@ const bookingDisallows = langs
 fs.writeFileSync(
   path.join(publicDir, 'robots.txt'),
   `User-agent: *
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
 Allow: /
 
 # Booking funnels — all localized segments
@@ -698,8 +720,7 @@ Disallow: /booking/
 
 Sitemap: ${origin}/sitemap-index.xml
 
-# AI / LLM guidance
-# https://ceylonjojotravels.com/llms.txt
+# AI / LLM guidance: https://ceylonjojotravels.com/llms.txt
 `,
 );
 

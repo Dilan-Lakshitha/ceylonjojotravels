@@ -102,12 +102,6 @@ const testimonialsRoutes = explicitSegmentRoutes('testimonials', ['common', 'seo
   import('./sharedComponents/testimonial/testimonial').then((m) => m.Testimonial),
 );
 
-const restaurantRoutes = explicitSegmentRoutes('restaurant', ['common', 'seo', 'restaurant'], () =>
-  import('./mainComponents/resturant-component/resturant-component').then(
-    (m) => m.ResturantComponent,
-  ),
-);
-
 const toursListRoutes = explicitSegmentRoutes('tours', ['common', 'seo', 'tours'], () =>
   import('./mainComponents/tour-packages/tour-packages').then((m) => m.TourPackages),
 );
@@ -145,7 +139,7 @@ export const routes: Routes = [
   { path: 'destinations-sri-lanka', redirectTo: '/en/destinations', pathMatch: 'full' },
   { path: 'customer-testimonials', redirectTo: '/en/customer-testimonials', pathMatch: 'full' },
   { path: 'sri-lanka-travel-guides', redirectTo: '/en/travel-guides', pathMatch: 'full' },
-  { path: 'restaurants-in-sri-lanka', redirectTo: '/en/restaurants', pathMatch: 'full' },
+  { path: 'restaurants-in-sri-lanka', redirectTo: '/en', pathMatch: 'full' },
   { path: 'booking/:filecode', redirectTo: '/en/booking/:filecode' },
   ...legacyTourRedirects,
 
@@ -254,17 +248,6 @@ export const routes: Routes = [
       },
       ...guideArticleRoutes,
       ...guidesRoutes,
-      ...restaurantRoutes,
-      {
-        matcher: createSegmentMatcher('restaurant'),
-        loadComponent: () =>
-          import('./mainComponents/resturant-component/resturant-component').then(
-            (m) => m.ResturantComponent,
-          ),
-        canActivate: segmentGuards,
-        resolve: { i18n: pageI18nResolver(['common', 'seo', 'restaurant']) },
-        data: { routeId: 'restaurant' },
-      },
       {
         path: '**',
         loadComponent: () =>

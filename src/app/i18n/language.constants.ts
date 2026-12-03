@@ -18,7 +18,6 @@ export const TRANSLOCO_SCOPES = [
   'seo',
   'routes',
   'guides',
-  'restaurant',
   'testimonials',
 ] as const;
 

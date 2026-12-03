@@ -353,6 +353,8 @@ export class SeoService {
           price: tour.price,
           availability: 'https://schema.org/InStock',
           url: opts.canonical,
+          priceValidUntil: `${new Date().getFullYear() + 1}-12-31`,
+          seller: { '@id': orgId },
         };
       }
       if (tour.aggregateRating) {

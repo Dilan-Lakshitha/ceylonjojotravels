@@ -49,8 +49,9 @@ export class TourBookingFormComponent implements OnInit, OnChanges {
   email = '';
   country = '';
   countries: string[] = [];
-  countriesList = countryCode;
-  selectedCountry = this.countriesList.find((c) => c.code === 'LK');
+  selectedCountry = countryCode.find((c) => c.code === 'LK');
+  /** Full dial-code list only in the browser; prerendered HTML keeps just LK (no 100+ code noise for crawlers). */
+  countriesList = this.selectedCountry ? [this.selectedCountry] : [];
   phoneNumber = '';
   whatsapp = '';
   userCountry = 'US';
@@ -81,10 +82,12 @@ export class TourBookingFormComponent implements OnInit, OnChanges {
   ngOnInit(): void {
     const lang = this.transloco.getActiveLang() || 'en';
     this.transloco.load(`booking/${lang}`).subscribe();
-    this.countries = countriesData.countries;
     if (!this.isBrowser) {
       return;
     }
+    // Country + dial-code lists are browser-only so SSR/prerender HTML stays clean for crawlers.
+    this.countries = countriesData.countries;
+    this.countriesList = countryCode;
     this.generateOrderNumber();
     void this.bootstrapPrices();
   }

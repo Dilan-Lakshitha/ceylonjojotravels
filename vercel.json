@@ -251,7 +251,139 @@
           "value": "www.ceylonjojotravels.com"
         }
       ],
-      "destination": "https://ceylonjojotravels.com/en/restaurants",
+      "destination": "https://ceylonjojotravels.com/en",
+      "permanent": true
+    },
+    {
+      "source": "/restaurants",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.ceylonjojotravels.com"
+        }
+      ],
+      "destination": "https://ceylonjojotravels.com/en",
+      "permanent": true
+    },
+    {
+      "source": "/en/restaurants",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.ceylonjojotravels.com"
+        }
+      ],
+      "destination": "https://ceylonjojotravels.com/en",
+      "permanent": true
+    },
+    {
+      "source": "/de/restaurants",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.ceylonjojotravels.com"
+        }
+      ],
+      "destination": "https://ceylonjojotravels.com/de",
+      "permanent": true
+    },
+    {
+      "source": "/fr/restaurants",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.ceylonjojotravels.com"
+        }
+      ],
+      "destination": "https://ceylonjojotravels.com/fr",
+      "permanent": true
+    },
+    {
+      "source": "/it/restaurants",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.ceylonjojotravels.com"
+        }
+      ],
+      "destination": "https://ceylonjojotravels.com/it",
+      "permanent": true
+    },
+    {
+      "source": "/it/ristoranti",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.ceylonjojotravels.com"
+        }
+      ],
+      "destination": "https://ceylonjojotravels.com/it",
+      "permanent": true
+    },
+    {
+      "source": "/es/restaurants",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.ceylonjojotravels.com"
+        }
+      ],
+      "destination": "https://ceylonjojotravels.com/es",
+      "permanent": true
+    },
+    {
+      "source": "/es/restaurantes",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.ceylonjojotravels.com"
+        }
+      ],
+      "destination": "https://ceylonjojotravels.com/es",
+      "permanent": true
+    },
+    {
+      "source": "/pl/restaurants",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.ceylonjojotravels.com"
+        }
+      ],
+      "destination": "https://ceylonjojotravels.com/pl",
+      "permanent": true
+    },
+    {
+      "source": "/pl/restauracje",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.ceylonjojotravels.com"
+        }
+      ],
+      "destination": "https://ceylonjojotravels.com/pl",
+      "permanent": true
+    },
+    {
+      "source": "/ru/restaurants",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.ceylonjojotravels.com"
+        }
+      ],
+      "destination": "https://ceylonjojotravels.com/ru",
+      "permanent": true
+    },
+    {
+      "source": "/ru/restorany",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.ceylonjojotravels.com"
+        }
+      ],
+      "destination": "https://ceylonjojotravels.com/ru",
       "permanent": true
     },
     {
@@ -1421,7 +1553,67 @@
     },
     {
       "source": "/restaurants-in-sri-lanka",
-      "destination": "/en/restaurants",
+      "destination": "/en",
+      "permanent": true
+    },
+    {
+      "source": "/restaurants",
+      "destination": "/en",
+      "permanent": true
+    },
+    {
+      "source": "/en/restaurants",
+      "destination": "/en",
+      "permanent": true
+    },
+    {
+      "source": "/de/restaurants",
+      "destination": "/de",
+      "permanent": true
+    },
+    {
+      "source": "/fr/restaurants",
+      "destination": "/fr",
+      "permanent": true
+    },
+    {
+      "source": "/it/restaurants",
+      "destination": "/it",
+      "permanent": true
+    },
+    {
+      "source": "/it/ristoranti",
+      "destination": "/it",
+      "permanent": true
+    },
+    {
+      "source": "/es/restaurants",
+      "destination": "/es",
+      "permanent": true
+    },
+    {
+      "source": "/es/restaurantes",
+      "destination": "/es",
+      "permanent": true
+    },
+    {
+      "source": "/pl/restaurants",
+      "destination": "/pl",
+      "permanent": true
+    },
+    {
+      "source": "/pl/restauracje",
+      "destination": "/pl",
+      "permanent": true
+    },
+    {
+      "source": "/ru/restaurants",
+      "destination": "/ru",
+      "permanent": true
+    },
+    {
+      "source": "/ru/restorany",
+      "destination": "/ru",
       "permanent": true
     },
     {
@@ -2235,26 +2427,6 @@
     {
       "source": "/ru/travel-guides",
       "destination": "/ru/putevoditeli",
-      "permanent": true
-    },
-    {
-      "source": "/it/restaurants",
-      "destination": "/it/ristoranti",
-      "permanent": true
-    },
-    {
-      "source": "/es/restaurants",
-      "destination": "/es/restaurantes",
-      "permanent": true
-    },
-    {
-      "source": "/pl/restaurants",
-      "destination": "/pl/restauracje",
-      "permanent": true
-    },
-    {
-      "source": "/ru/restaurants",
-      "destination": "/ru/restorany",
       "permanent": true
     },
     {
