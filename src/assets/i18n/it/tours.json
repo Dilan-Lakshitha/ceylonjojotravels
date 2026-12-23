@@ -170,7 +170,7 @@
       "duration": "1 giorno",
       "persons": "1-20 persone",
       "filecode": "ella-day-tour",
-      "overview": "Scopri la bellezza dello Sri Lanka con il nostro tour indimenticabile, con protagonista l'iconico ponte dei Nove Archi di Ella, dove potrai ammirare il suggestivo passaggio del treno. Visita l'orfanotrofio degli elefanti di Udawalawe per osservare da vicino gli elefanti salvati. Ammira lo splendore naturale delle cascate di Ravana, una delle cascate più imponenti dell'isola. Sali sul Piccolo Picco di Adamo per godere di splendide viste panoramiche, cogliendo l'essenza degli altopiani dello Sri Lanka. Completa la tua avventura con un breve viaggio in treno attraverso i pittoreschi paesaggi di Ella, creando ricordi indelebili di questo incantevole viaggio. Veicolo privato da hotel o aeroporto, autista guida in italiano o inglese, e pagamento in Sri Lanka dopo la conferma.",
+      "overview": "Scopri la bellezza dello Sri Lanka con il nostro tour indimenticabile, con protagonista l'iconico ponte dei Nove Archi di Ella, dove potrai ammirare il suggestivo passaggio del treno. Visita l'orfanotrofio degli elefanti di Udawalawe per osservare da vicino gli elefanti salvati. Ammira lo splendore naturale delle cascate di Ravana, una delle cascate più imponenti dell'isola. Sali sul Piccolo Picco di Adamo per godere di splendide viste panoramiche, cogliendo l'essenza degli altopiani dello Sri Lanka. Completa la tua avventura con un breve viaggio in treno attraverso i pittoreschi paesaggi di Ella, creando ricordi indelebili di questo incantevole viaggio. Veicolo privato da hotel o aeroporto, autista guida di lingua inglese, e pagamento in Sri Lanka dopo la conferma.",
       "tourType": "Gita di un giorno",
       "itinerary": [
         {
@@ -246,8 +246,8 @@
       ],
       "faq": [
         {
-          "question": "Cosa è incluso in Escursione Ella 1 giorno | Autista privato Sri Lanka?",
-          "answer": "Questo Gita di un giorno include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 1 giorno. Categoria hotel e pasti sono in Alloggio e Incluso."
+          "question": "Cosa è incluso in «Escursione Ella 1 giorno»?",
+          "answer": "Questa gita di un giorno include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 1 giorno. Categoria hotel e pasti sono in Alloggio e Incluso."
         },
         {
           "question": "È un tour privato?",
@@ -282,7 +282,7 @@
       "duration": "1 giorno",
       "persons": "1-20 persone",
       "filecode": "galle-day-tour",
-      "overview": "Questa escursione guidata di un'intera giornata a Galle offre un mix perfetto di natura, storia e cultura. Visiterai il famoso vivaio delle tartarughe marine, esplorerai lo storico forte olandese di Galle, ti godrai un rilassante giro in barca sul fiume Bentota e scoprirai la storia dello Sri Lanka al memoriale dello tsunami e al centro della miniera di pietre di luna. Ideale per coppie, famiglie e piccoli gruppi in cerca di un'escursione comoda e arricchente. Veicolo privato da hotel o aeroporto, autista guida in italiano o inglese, e pagamento in Sri Lanka dopo la conferma.",
+      "overview": "Questa escursione guidata di un'intera giornata a Galle offre un mix perfetto di natura, storia e cultura. Visiterai il famoso vivaio delle tartarughe marine, esplorerai lo storico forte olandese di Galle, ti godrai un rilassante giro in barca sul fiume Bentota e scoprirai la storia dello Sri Lanka al memoriale dello tsunami e al centro della miniera di pietre di luna. Ideale per coppie, famiglie e piccoli gruppi in cerca di un'escursione comoda e arricchente. Veicolo privato da hotel o aeroporto, autista guida di lingua inglese, e pagamento in Sri Lanka dopo la conferma.",
       "tourType": "Gita di un giorno",
       "itinerary": [
         {
@@ -354,8 +354,8 @@
       ],
       "faq": [
         {
-          "question": "Cosa è incluso in Escursione Galle 1 giorno | Autista privato Sri Lanka?",
-          "answer": "Questo Gita di un giorno include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 1 giorno. Categoria hotel e pasti sono in Alloggio e Incluso."
+          "question": "Cosa è incluso in «Escursione Galle 1 giorno»?",
+          "answer": "Questa gita di un giorno include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 1 giorno. Categoria hotel e pasti sono in Alloggio e Incluso."
         },
         {
           "question": "È un tour privato?",
@@ -390,7 +390,7 @@
       "duration": "Un giorno",
       "persons": "1-20 persone",
       "filecode": "kandy-day-tour",
-      "overview": "Questa escursione di un giorno a Kandy ti conduce nella capitale culturale dello Sri Lanka. Visita la Millennium Elephant Foundation o l'orfanotrofio degli elefanti di Pinnawala, esplora il sacro Tempio del Dente, goditi una fabbrica e una piantagione di tè, rilassati in riva al lago di Kandy e, facoltativamente, fermati in un giardino di erbe e spezie. Perfetta per i viaggiatori in cerca di cultura, natura e tradizione in un solo giorno. Veicolo privato da hotel o aeroporto, autista guida in italiano o inglese, e pagamento in Sri Lanka dopo la conferma.",
+      "overview": "Questa escursione di un giorno a Kandy ti conduce nella capitale culturale dello Sri Lanka. Visita la Millennium Elephant Foundation o l'orfanotrofio degli elefanti di Pinnawala, esplora il sacro Tempio del Dente, goditi una fabbrica e una piantagione di tè, rilassati in riva al lago di Kandy e, facoltativamente, fermati in un giardino di erbe e spezie. Perfetta per i viaggiatori in cerca di cultura, natura e tradizione in un solo giorno. Veicolo privato da hotel o aeroporto, autista guida di lingua inglese, e pagamento in Sri Lanka dopo la conferma.",
       "tourType": "Gita di un giorno",
       "itinerary": [
         {
@@ -410,7 +410,7 @@
             {
               "type": "Visita guidata",
               "title": {
-                "title": "Millennium Elephant Foundation / Pinnawala Elephant Orphanage",
+                "title": "Millennium Elephant Foundation / orfanotrofio degli elefanti di Pinnawala",
                 "icon": "fa-elephant",
                 "color": "#8e44ad"
               },
@@ -472,8 +472,8 @@
       ],
       "faq": [
         {
-          "question": "Cosa è incluso in Escursione Kandy 1 giorno | Tempio del Dente?",
-          "answer": "Questo Gita di un giorno include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per Un giorno. Categoria hotel e pasti sono in Alloggio e Incluso."
+          "question": "Cosa è incluso in «Escursione Kandy 1 giorno»?",
+          "answer": "Questa gita di un giorno include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per Un giorno. Categoria hotel e pasti sono in Alloggio e Incluso."
         },
         {
           "question": "È un tour privato?",
@@ -494,7 +494,7 @@
       ],
       "highlights": [
         "Itinerario del tour di un giorno a Kandy",
-        "Millennium Elephant Foundation / Pinnawala Elephant Orphanage",
+        "Millennium Elephant Foundation / orfanotrofio degli elefanti di Pinnawala",
         "Tempio della Reliquia del Sacro Dente",
         "Fabbrica di tè e piantagione di tè",
         "Lago Kandy e punto panoramico",
@@ -509,7 +509,7 @@
       "duration": "Un giorno",
       "persons": "1-20 persone",
       "filecode": "sigiriya-day-tour",
-      "overview": "Questa escursione di un giorno a Sigiriya offre una perfetta combinazione di cultura, avventura e natura. Inizia con la visita al Tempio della Grotta d'Oro di Dambulla, seguita dalla scalata della fortezza rocciosa di Sigiriya o della roccia di Pidurangala per viste mozzafiato. Concludi la giornata con un emozionante safari degli elefanti selvatici, rendendo questo tour ideale per gli amanti della natura e della storia. Veicolo privato da hotel o aeroporto, autista guida in italiano o inglese, e pagamento in Sri Lanka dopo la conferma.",
+      "overview": "Questa escursione di un giorno a Sigiriya offre una perfetta combinazione di cultura, avventura e natura. Inizia con la visita al Tempio della Grotta d'Oro di Dambulla, seguita dalla scalata della fortezza rocciosa di Sigiriya o della roccia di Pidurangala per viste mozzafiato. Concludi la giornata con un emozionante safari degli elefanti selvatici, rendendo questo tour ideale per gli amanti della natura e della storia. Veicolo privato da hotel o aeroporto, autista guida di lingua inglese, e pagamento in Sri Lanka dopo la conferma.",
       "tourType": "Gita di un giorno",
       "itinerary": [
         {
@@ -582,8 +582,8 @@
       ],
       "faq": [
         {
-          "question": "Cosa è incluso in Escursione Sigiriya | Roccia del Leone autista privato?",
-          "answer": "Questo Gita di un giorno include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per Un giorno. Categoria hotel e pasti sono in Alloggio e Incluso."
+          "question": "Cosa è incluso in «Escursione Sigiriya»?",
+          "answer": "Questa gita di un giorno include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per Un giorno. Categoria hotel e pasti sono in Alloggio e Incluso."
         },
         {
           "question": "È un tour privato?",
@@ -618,7 +618,7 @@
       "duration": "2 giorni",
       "persons": "1-20 persone",
       "filecode": "2-day-ella-kandy-private-tour-sri-lanka",
-      "overview": "Vivi un indimenticabile viaggio di 2 giorni tra la fauna selvatica, le montagne e la capitale culturale dello Sri Lanka. Il primo giorno, visita il centro di transito degli elefanti di Udawalawe prima di raggiungere Ella per esplorare il ponte dei Nove Archi, il Piccolo Picco di Adamo, il Flying Ravana e le cascate di Ravana. Il secondo giorno, attraversa le colline fino alle cascate di Ramboda e alla torre di Ambuluwawa prima di scoprire il sacro Tempio del Dente a Kandy e l'orfanotrofio degli elefanti di Pinnawala. Questo tour privato termina all'aeroporto o al tuo hotel. Veicolo privato da hotel o aeroporto, autista guida in italiano o inglese, e pagamento in Sri Lanka dopo la conferma.",
+      "overview": "Vivi un indimenticabile viaggio di 2 giorni tra la fauna selvatica, le montagne e la capitale culturale dello Sri Lanka. Il primo giorno, visita il centro di transito degli elefanti di Udawalawe prima di raggiungere Ella per esplorare il ponte dei Nove Archi, il Piccolo Picco di Adamo, il Flying Ravana e le cascate di Ravana. Il secondo giorno, attraversa le colline fino alle cascate di Ramboda e alla torre di Ambuluwawa prima di scoprire il sacro Tempio del Dente a Kandy e l'orfanotrofio degli elefanti di Pinnawala. Questo tour privato termina all'aeroporto o al tuo hotel. Veicolo privato da hotel o aeroporto, autista guida di lingua inglese, e pagamento in Sri Lanka dopo la conferma.",
       "tourType": "Tour privato",
       "itinerary": [
         {
@@ -662,7 +662,7 @@
                 "icon": "fa-bolt",
                 "color": "#e74c3c"
               },
-              "description": "Prova l'emozionante zip lining al Flying Ravana Adventure Park con vista sullo splendido paesaggio di Ella.",
+              "description": "Prova l'emozionante zipline al Flying Ravana Adventure Park con vista sullo splendido paesaggio di Ella.",
               "image": "assets/img/2daysTours/10.jpg"
             },
             {
@@ -740,8 +740,8 @@
       ],
       "faq": [
         {
-          "question": "Cosa è incluso in Tour 2 giorni Ella e Kandy | Autista privato?",
-          "answer": "Questo Tour privato include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 2 giorni. Categoria hotel e pasti sono in Alloggio e Incluso."
+          "question": "Cosa è incluso in «Tour 2 giorni Ella e Kandy»?",
+          "answer": "Questo tour privato include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 2 giorni. Categoria hotel e pasti sono in Alloggio e Incluso."
         },
         {
           "question": "È un tour privato?",
@@ -777,7 +777,7 @@
       "duration": "2 giorni",
       "persons": "1-20 persone",
       "filecode": "2-day-ella-yala-private-tour-sri-lanka",
-      "overview": "Vivi un indimenticabile viaggio di 2 giorni che unisce le suggestive montagne di Ella all'avventura selvaggia del Parco Nazionale di Yala. Il primo giorno, esplora Ella: il ponte dei Nove Archi, il Piccolo Picco di Adamo, la zip line Flying Ravana e le cascate di Ravana, prima di pernottare in un hotel 4 stelle. Il secondo giorno, parti per un emozionante safari nel Parco Nazionale di Yala, celebre per la più alta concentrazione di leopardi al mondo, oltre a elefanti, coccodrilli e una fauna variegata. Questo tour privato termina all'aeroporto o al tuo hotel. Veicolo privato da hotel o aeroporto, autista guida in italiano o inglese, e pagamento in Sri Lanka dopo la conferma. Due giorni concentrati su colline di Ella e jeep safari a Yala, con pernottamento in hotel selezionato e trasferimento privato da e verso la vostra base.",
+      "overview": "Vivi un indimenticabile viaggio di 2 giorni che unisce le suggestive montagne di Ella all'avventura selvaggia del Parco Nazionale di Yala. Il primo giorno, esplora Ella: il ponte dei Nove Archi, il Piccolo Picco di Adamo, la zip line Flying Ravana e le cascate di Ravana, prima di pernottare in un hotel 4 stelle. Il secondo giorno, parti per un emozionante safari nel Parco Nazionale di Yala, celebre per la più alta concentrazione di leopardi al mondo, oltre a elefanti, coccodrilli e una fauna variegata. Questo tour privato termina all'aeroporto o al tuo hotel. Veicolo privato da hotel o aeroporto, autista guida di lingua inglese, e pagamento in Sri Lanka dopo la conferma. Due giorni concentrati su colline di Ella e jeep safari a Yala, con pernottamento in hotel selezionato e trasferimento privato da e verso la vostra base.",
       "tourType": "Tour privato",
       "itinerary": [
         {
@@ -811,7 +811,7 @@
                 "icon": "fa-bolt",
                 "color": "#e74c3c"
               },
-              "description": "Prova l'emozionante zip lining al Flying Ravana Adventure Park con vista sullo splendido paesaggio di Ella.",
+              "description": "Prova l'emozionante zipline al Flying Ravana Adventure Park con vista sullo splendido paesaggio di Ella.",
               "image": "assets/img/2daysTours/10.jpg"
             },
             {
@@ -831,7 +831,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Sistemazione nell'Oak Ray Ella Gap Hotel o simile - Base HB",
+              "description": "Sistemazione nell'Oak Ray Ella Gap Hotel o simile, base HB",
               "image": "assets/img/7dayschange/nhm6ktdm7nimqwwrgtbm.jpg",
               "extra": [
                 "Hotel 4 stelle (Premium)",
@@ -842,7 +842,7 @@
         },
         {
           "day": 2,
-          "title": "YalaSafari",
+          "title": "Safari a Yala",
           "activities": [
             {
               "type": "Visita guidata",
@@ -883,8 +883,8 @@
       ],
       "faq": [
         {
-          "question": "Cosa è incluso in Tour 2 giorni Ella e safari Yala | Autista privato?",
-          "answer": "Questo Tour privato include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 2 giorni. Categoria hotel e pasti sono in Alloggio e Incluso."
+          "question": "Cosa è incluso in «Tour 2 giorni Ella e safari Yala»?",
+          "answer": "Questo tour privato include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 2 giorni. Categoria hotel e pasti sono in Alloggio e Incluso."
         },
         {
           "question": "È un tour privato?",
@@ -920,7 +920,7 @@
       "duration": "4 giorni",
       "persons": "1-20 persone",
       "filecode": "4-day-sri-lanka-tour",
-      "overview": "Scopri la combinazione perfetta di cultura, bellezze paesaggistiche, fauna selvatica e fascino costiero dello Sri Lanka in questo tour privato di 4 giorni. Visita la città sacra di Kandy, scopri le montagne mozzafiato di Ella, goditi un emozionante safari nel Parco Nazionale di Yala ed esplora lo storico forte di Galle prima del transfer in aeroporto. Veicolo privato da hotel o aeroporto, autista guida in italiano o inglese, e pagamento in Sri Lanka dopo la conferma.",
+      "overview": "Scopri la combinazione perfetta di cultura, bellezze paesaggistiche, fauna selvatica e fascino costiero dello Sri Lanka in questo tour privato di 4 giorni. Visita la città sacra di Kandy, scopri le montagne mozzafiato di Ella, goditi un emozionante safari nel Parco Nazionale di Yala ed esplora lo storico forte di Galle prima del transfer in aeroporto. Veicolo privato da hotel o aeroporto, autista guida di lingua inglese, e pagamento in Sri Lanka dopo la conferma.",
       "tourType": "Tour privato",
       "itinerary": [
         {
@@ -984,7 +984,7 @@
         },
         {
           "day": 2,
-          "title": "Kandy, Viaggio nel paese di Ella Hill",
+          "title": "Da Kandy agli altopiani di Ella",
           "activities": [
             {
               "type": "Natura",
@@ -1029,7 +1029,7 @@
             {
               "type": "Alloggio",
               "title": {
-                "title": "Pernottamento Oak Ray Ella Gap Hotel o simile - HB Basis a Ella",
+                "title": "Pernottamento Oak Ray Ella Gap Hotel o simile in mezza pensione a Ella",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
@@ -1140,8 +1140,8 @@
       ],
       "faq": [
         {
-          "question": "Cosa è incluso in Tour Sri Lanka 4 giorni | Autista privato?",
-          "answer": "Questo Tour privato include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 4 giorni. Categoria hotel e pasti sono in Alloggio e Incluso."
+          "question": "Cosa è incluso in «Tour Sri Lanka 4 giorni»?",
+          "answer": "Questo tour privato include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 4 giorni. Categoria hotel e pasti sono in Alloggio e Incluso."
         },
         {
           "question": "È un tour privato?",
@@ -1177,7 +1177,7 @@
       "duration": "5 giorni",
       "persons": "1-20 persone",
       "filecode": "5-day-sri-lanka-tour",
-      "overview": "Scopri il meglio dello Sri Lanka in questo tour privato di 5 giorni perfettamente bilanciato. Attraversa il Triangolo Culturale, esplora la fortezza rocciosa di Sigiriya, scopri il sacro Tempio del Dente a Kandy, percorri le nebbiose piantagioni di tè di Nuwara Eliya, goditi un emozionante safari nel Parco Nazionale di Udawalawe e rilassati lungo la splendida costa sud-occidentale. Con trasporto privato, un esperto autista guida di lingua inglese e comode opzioni di alloggio, questo tour offre la combinazione ideale di cultura, natura, fauna selvatica e relax, perfetto per coppie, famiglie e piccoli gruppi. Veicolo privato da hotel o aeroporto, autista guida in italiano o inglese, e pagamento in Sri Lanka dopo la conferma.",
+      "overview": "Scopri il meglio dello Sri Lanka in questo tour privato di 5 giorni perfettamente bilanciato. Attraversa il Triangolo Culturale, esplora la fortezza rocciosa di Sigiriya, scopri il sacro Tempio del Dente a Kandy, percorri le nebbiose piantagioni di tè di Nuwara Eliya, goditi un emozionante safari nel Parco Nazionale di Udawalawe e rilassati lungo la splendida costa sud-occidentale. Con trasporto privato, un esperto autista guida di lingua inglese e comode opzioni di alloggio, questo tour offre la combinazione ideale di cultura, natura, fauna selvatica e relax, perfetto per coppie, famiglie e piccoli gruppi. Veicolo privato da hotel o aeroporto, autista guida di lingua inglese, e pagamento in Sri Lanka dopo la conferma.",
       "tourType": "Tour privato",
       "itinerary": [
         {
@@ -1360,7 +1360,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Sistemazione nell'Oak Ray Ella Gap Hotel o simile - Base HB",
+              "description": "Sistemazione nell'Oak Ray Ella Gap Hotel o simile, base HB",
               "image": "assets/img/5daysTours/30.jpg",
               "extra": [
                 "Hotel 4 stelle (Premium)",
@@ -1399,6 +1399,7 @@
       "includes": [
         "Veicolo privato con aria condizionata",
         "Autista professionista di lingua inglese",
+        "Mezza pensione negli hotel indicati nell’itinerario",
         "Ritiro e riconsegna all'aeroporto",
         "Tariffe carburante e parcheggio",
         "Chilometraggio illimitato per l'intero tour"
@@ -1410,8 +1411,8 @@
       ],
       "faq": [
         {
-          "question": "Cosa è incluso in Tour Sri Lanka 5 giorni | Autista privato?",
-          "answer": "Questo Tour privato include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 5 giorni. Categoria hotel e pasti sono in Alloggio e Incluso."
+          "question": "Cosa è incluso in «Tour Sri Lanka 5 giorni»?",
+          "answer": "Questo tour privato include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 5 giorni. Categoria hotel e pasti sono in Alloggio e Incluso."
         },
         {
           "question": "È un tour privato?",
@@ -1447,7 +1448,7 @@
       "duration": "6 giorni",
       "persons": "1-20 persone",
       "filecode": "6-day-sri-lanka-private-tour",
-      "overview": "Siamo qui per organizzare la vacanza perfetta che hai sempre sognato nell'« isola paradisiaca », lo Sri Lanka. Il nostro pacchetto di 6 giorni (5 notti) è concepito in modo da farti scoprire non solo tutte le attrazioni famose, ma anche alcune esperienze rare ed esclusive di Ceylon Jojo Travels, ospitando i nostri clienti nei migliori hotel 4 stelle dello Sri Lanka in mezza pensione. Safari di Yala, Sigiriya, ponte dei Nove Archi di Ella, viaggio in treno a Ella, Tempio del Sacro Dente di Kandy, cascate di Ramboda, escursione al Piccolo Picco di Adamo, Nuwara Eliya, forte di Galle e gita sul fiume Bentota sono solo alcune delle principali attrazioni che scoprirai durante il viaggio. In totale visiterai 28 attrazioni distribuite in 10 distretti dello Sri Lanka, godendo di un trasporto privato. Veicolo privato da hotel o aeroporto, autista guida in italiano o inglese, e pagamento in Sri Lanka dopo la conferma.",
+      "overview": "Siamo qui per organizzare la vacanza perfetta che hai sempre sognato nell'« isola paradisiaca », lo Sri Lanka. Il nostro pacchetto di 6 giorni (5 notti) è concepito in modo da farti scoprire non solo tutte le attrazioni famose, ma anche alcune esperienze rare ed esclusive di Ceylon Jojo Travels, ospitando i nostri clienti nei migliori hotel 4 stelle dello Sri Lanka in mezza pensione. Safari di Yala, Sigiriya, ponte dei Nove Archi di Ella, viaggio in treno a Ella, Tempio del Sacro Dente di Kandy, cascate di Ramboda, escursione al Piccolo Picco di Adamo, Nuwara Eliya, forte di Galle e gita sul fiume Bentota sono solo alcune delle principali attrazioni che scoprirai durante il viaggio. In totale visiterai 28 attrazioni distribuite in 10 distretti dello Sri Lanka, godendo di un trasporto privato. Veicolo privato da hotel o aeroporto, autista guida di lingua inglese, e pagamento in Sri Lanka dopo la conferma.",
       "tourType": "Tour privato",
       "itinerary": [
         {
@@ -1479,7 +1480,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Sistemazione in Hotel Fresco Water Villa o Hotel similare - Base HB",
+              "description": "Sistemazione in Hotel Fresco Water Villa o Hotel similare, base HB",
               "image": "assets/img/7dayschange/f4yqlbw3bjsz3szp3hbq.jpg",
               "extra": [
                 "Hotel 4 stelle (Premium)",
@@ -1510,7 +1511,7 @@
                 "icon": "fa-leaf",
                 "color": "#8e44ad"
               },
-              "description": "Facciamo un'esperienza tradizionale nel villaggio dello Sri Lanka !!! Una visita al villaggio di Hiriwadunna nello Sri Lanka mette in mostra i ritmi rilassati della vita di un piccolo villaggio.",
+              "description": "Facciamo un'esperienza tradizionale nel villaggio dello Sri Lanka! Una visita al villaggio di Hiriwadunna nello Sri Lanka mette in mostra i ritmi rilassati della vita di un piccolo villaggio.",
               "image": "assets/img/5daysTours/36.jpg"
             },
             {
@@ -1556,21 +1557,21 @@
             {
               "type": "Visita guidata",
               "title": {
-                "title": "Sri Dalada Maligawa",
+                "title": "Tempio del Dente (Sri Dalada Maligawa)",
                 "icon": "fa-place-of-worship",
                 "color": "#2980b9"
               },
-              "description": "Visiterai finalmente il tempio che ospita la reliquia del sacro dente del Buddha, uno dei santuari più sacri dell'intero mondo buddista!!!",
+              "description": "Visiterai finalmente il tempio che ospita la reliquia del sacro dente del Buddha, uno dei santuari più sacri dell'intero mondo buddista!",
               "image": "assets/img/7dayschange/f3pqyx8y4gpwmqhzleh0.jpg"
             },
             {
               "type": "Visita guidata",
               "title": {
-                "title": "Kandy Lake Club - Spettacolo di danza culturale",
+                "title": "Spettacolo di danza culturale al Kandy Lake Club",
                 "icon": "fa-theater-masks",
                 "color": "#8e44ad"
               },
-              "description": "Il Kandy Lake Club Cultural Dance Show è uno stimolante spettacolo di arte, danza e patrimonio culturale dello Sri Lanka che è assolutamente da vedere per ogni visitatore che visita la storica città di Kandy.",
+              "description": "Lo spettacolo di danza culturale del Kandy Lake Club è uno stimolante spettacolo di arte, danza e patrimonio culturale dello Sri Lanka che è assolutamente da vedere per ogni visitatore che visita la storica città di Kandy.",
               "image": "assets/img/7dayschange/upxn0ge9htdg20ycpgp6.jpg"
             },
             {
@@ -1600,7 +1601,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Sistemazione in Hotel Topaz o similare - Base HB",
+              "description": "Sistemazione in Hotel Topaz o similare, base HB",
               "image": "assets/img/7dayschange/sxapeujg7mpergbd5nic.jpg",
               "extra": [
                 "Hotel 4 stelle (Premium)",
@@ -1680,7 +1681,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Sistemazione nell'Oak Ray Ella Gap Hotel o simile - Base HB",
+              "description": "Sistemazione nell'Oak Ray Ella Gap Hotel o simile, base HB",
               "image": "assets/img/7dayschange/nhm6ktdm7nimqwwrgtbm.jpg",
               "extra": [
                 "Hotel 4 stelle (Premium)",
@@ -1720,7 +1721,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Sistemazione al Grand Tamarind Lake Hotel o simile - Base HB",
+              "description": "Sistemazione al Grand Tamarind Lake Hotel o simile, base HB",
               "image": "assets/img/7dayschange/ipbxv6o0ovr2tfbc6pge.jpg",
               "extra": [
                 "Hotel 5 stelle (Lusso)",
@@ -1767,6 +1768,7 @@
       "includes": [
         "Veicolo privato con aria condizionata",
         "Autista professionista di lingua inglese",
+        "Mezza pensione negli hotel indicati nell’itinerario",
         "Ritiro e riconsegna all'aeroporto",
         "Tariffe carburante e parcheggio",
         "Chilometraggio illimitato per l'intero tour"
@@ -1778,8 +1780,8 @@
       ],
       "faq": [
         {
-          "question": "Cosa è incluso in Tour Sri Lanka 6 giorni | Autista privato?",
-          "answer": "Questo Tour privato include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 6 giorni. Categoria hotel e pasti sono in Alloggio e Incluso."
+          "question": "Cosa è incluso in «Tour Sri Lanka 6 giorni»?",
+          "answer": "Questo tour privato include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 6 giorni. Categoria hotel e pasti sono in Alloggio e Incluso."
         },
         {
           "question": "È un tour privato?",
@@ -1815,7 +1817,7 @@
       "duration": "7 giorni",
       "persons": "1-20 persone",
       "filecode": "7-day-sri-lanka-tour",
-      "overview": "Scopri la fauna selvatica, gli antichi regni, le suggestive montagne e le spiagge dorate dello Sri Lanka in un viaggio di 7 giorni perfettamente bilanciato. Questo tour combina avventura di safari, siti patrimonio dell'UNESCO, paesaggi montani, piantagioni di tè, cascate e rilassanti esperienze costiere, con sistemazione in mezza pensione e trasporto privato. Veicolo privato da hotel o aeroporto, autista guida in italiano o inglese, e pagamento in Sri Lanka dopo la conferma.",
+      "overview": "Scopri la fauna selvatica, gli antichi regni, le suggestive montagne e le spiagge dorate dello Sri Lanka in un viaggio di 7 giorni perfettamente bilanciato. Questo tour combina avventura di safari, siti patrimonio dell'UNESCO, paesaggi montani, piantagioni di tè, cascate e rilassanti esperienze costiere, con sistemazione in mezza pensione e trasporto privato. Veicolo privato da hotel o aeroporto, autista guida di lingua inglese, e pagamento in Sri Lanka dopo la conferma.",
       "tourType": "Tour privato",
       "itinerary": [
         {
@@ -2099,7 +2101,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Sistemazione nel Somerset Mirissa Hotel o in un hotel simile - trattamento HB",
+              "description": "Sistemazione nel Somerset Mirissa Hotel o in un hotel simile, trattamento HB",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 stelle (Premium)",
@@ -2153,8 +2155,8 @@
       ],
       "faq": [
         {
-          "question": "Cosa è incluso in Tour Sri Lanka 7 giorni | Autista privato, safari e spiaggia?",
-          "answer": "Questo Tour privato include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 7 giorni. Categoria hotel e pasti sono in Alloggio e Incluso."
+          "question": "Cosa è incluso in «Tour Sri Lanka 7 giorni»?",
+          "answer": "Questo tour privato include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 7 giorni. Categoria hotel e pasti sono in Alloggio e Incluso."
         },
         {
           "question": "È un tour privato?",
@@ -2190,7 +2192,7 @@
       "duration": "8 giorni",
       "persons": "1-20 persone",
       "filecode": "8-day-sri-lanka-private-tour",
-      "overview": "Scopri la fauna selvatica, gli antichi regni, le suggestive montagne e le spiagge dorate dello Sri Lanka in un viaggio di 8 giorni perfettamente bilanciato. Questo tour combina avventura di safari, siti patrimonio dell'UNESCO, paesaggi montani, piantagioni di tè, cascate e rilassanti esperienze costiere, con sistemazione in mezza pensione e trasporto privato. Veicolo privato da hotel o aeroporto, autista guida in italiano o inglese, e pagamento in Sri Lanka dopo la conferma. Ideale per un primo soggiorno lungo: ritmo privato, hotel 4 stelle in mezza pensione secondo il pacchetto, e autista guida che adatta tè, templi e safari senza pullman di gruppo.",
+      "overview": "Scopri la fauna selvatica, gli antichi regni, le suggestive montagne e le spiagge dorate dello Sri Lanka in un viaggio di 8 giorni perfettamente bilanciato. Questo tour combina avventura di safari, siti patrimonio dell'UNESCO, paesaggi montani, piantagioni di tè, cascate e rilassanti esperienze costiere, con sistemazione in mezza pensione e trasporto privato. Veicolo privato da hotel o aeroporto, autista guida di lingua inglese, e pagamento in Sri Lanka dopo la conferma. Ideale per un primo soggiorno lungo: ritmo privato, hotel 4 stelle in mezza pensione secondo il pacchetto, e autista guida che adatta tè, templi e safari senza pullman di gruppo.",
       "tourType": "Tour privato",
       "itinerary": [
         {
@@ -2454,7 +2456,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Sistemazione nel Somerset Mirissa Hotel o in un hotel simile - trattamento HB",
+              "description": "Sistemazione nel Somerset Mirissa Hotel o in un hotel simile, trattamento HB",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 stelle (Premium)",
@@ -2486,7 +2488,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Sistemazione nel Somerset Mirissa Hotel o in un hotel simile - trattamento HB",
+              "description": "Sistemazione nel Somerset Mirissa Hotel o in un hotel simile, trattamento HB",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 stelle (Premium)",
@@ -2538,8 +2540,8 @@
       ],
       "faq": [
         {
-          "question": "Cosa è incluso in Tour Sri Lanka 8 giorni | Autista privato?",
-          "answer": "Questo Tour privato include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 8 giorni. Categoria hotel e pasti sono in Alloggio e Incluso."
+          "question": "Cosa è incluso in «Tour Sri Lanka 8 giorni»?",
+          "answer": "Questo tour privato include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 8 giorni. Categoria hotel e pasti sono in Alloggio e Incluso."
         },
         {
           "question": "È un tour privato?",
@@ -2575,7 +2577,7 @@
       "duration": "10 giorni",
       "persons": "1-20 persone",
       "filecode": "10-day-sri-lanka-tour",
-      "overview": "Scopri la fauna selvatica, gli antichi regni, le suggestive montagne e le spiagge dorate dello Sri Lanka in un viaggio di 10 giorni perfettamente bilanciato. Questo tour combina avventura di safari, siti patrimonio dell'UNESCO, paesaggi montani, piantagioni di tè, cascate e rilassanti esperienze costiere, con sistemazione in mezza pensione e trasporto privato. Veicolo privato da hotel o aeroporto, autista guida in italiano o inglese, e pagamento in Sri Lanka dopo la conferma.",
+      "overview": "Scopri la fauna selvatica, gli antichi regni, le suggestive montagne e le spiagge dorate dello Sri Lanka in un viaggio di 10 giorni perfettamente bilanciato. Questo tour combina avventura di safari, siti patrimonio dell'UNESCO, paesaggi montani, piantagioni di tè, cascate e rilassanti esperienze costiere, con sistemazione in mezza pensione e trasporto privato. Veicolo privato da hotel o aeroporto, autista guida di lingua inglese, e pagamento in Sri Lanka dopo la conferma.",
       "tourType": "Tour privato",
       "itinerary": [
         {
@@ -2797,11 +2799,11 @@
             {
               "type": "Alloggio",
               "title": {
-                "title": "Oak Ray Ella Gap Hotel (o simile) - Base HB",
+                "title": "Oak Ray Ella Gap Hotel (o simile), base HB",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Pernottamento presso Oak Ray Ella Gap Hotel (o similare) - Base HB.",
+              "description": "Pernottamento presso Oak Ray Ella Gap Hotel (o similare), base HB.",
               "image": "assets/img/5daysTours/xowpqo2nib4z21zdldhp.jpg",
               "extra": [
                 "Hotel 4 stelle (Premium)",
@@ -2843,7 +2845,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Sistemazione nel Somerset Mirissa Hotel o in un hotel simile - trattamento HB",
+              "description": "Sistemazione nel Somerset Mirissa Hotel o in un hotel simile, trattamento HB",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 stelle (Premium)",
@@ -2875,7 +2877,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Sistemazione nel Somerset Mirissa Hotel o in un hotel simile - trattamento HB",
+              "description": "Sistemazione nel Somerset Mirissa Hotel o in un hotel simile, trattamento HB",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 stelle (Premium)",
@@ -2907,7 +2909,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Sistemazione nel Somerset Mirissa Hotel o in un hotel simile - trattamento HB",
+              "description": "Sistemazione nel Somerset Mirissa Hotel o in un hotel simile, trattamento HB",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 stelle (Premium)",
@@ -2955,11 +2957,11 @@
             {
               "type": "Alloggio",
               "title": {
-                "title": "Kamili Beach Resort (o simile) - Trattamento HB",
+                "title": "Kamili Beach Resort (o simile), trattamento HB",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Pernottamento presso Kamili Beach Resort (o similare) - Base HB.",
+              "description": "Pernottamento presso Kamili Beach Resort (o similare), base HB.",
               "image": "assets/img/5daysTours/46.jpg",
               "extra": [
                 "Hotel 4 stelle (Premium)",
@@ -3051,8 +3053,8 @@
       ],
       "faq": [
         {
-          "question": "Cosa è incluso in Tour Sri Lanka 10 giorni | Autista privato?",
-          "answer": "Questo Tour privato include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 10 giorni. Categoria hotel e pasti sono in Alloggio e Incluso."
+          "question": "Cosa è incluso in «Tour Sri Lanka 10 giorni»?",
+          "answer": "Questo tour privato include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per 10 giorni. Categoria hotel e pasti sono in Alloggio e Incluso."
         },
         {
           "question": "È un tour privato?",

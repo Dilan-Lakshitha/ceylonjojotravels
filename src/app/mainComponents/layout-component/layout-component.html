@@ -14,7 +14,7 @@
         </a>
       </div>
       <div class="site-topbar__right">
-        <div class="lang-pill" role="navigation" [attr.aria-label]="'Languages'">
+        <div class="lang-pill" role="navigation" [attr.aria-label]="t('a11y.languages')">
           <a
             *ngFor="let lang of langs"
             class="lang-flag"
@@ -44,7 +44,7 @@
           </a>
           <a
             href="https://www.tripadvisor.com/Attraction_Review-g304136-d34039344-Reviews-Ceylon_JoJo_Travels-Kalutara_Western_Province.html"
-            aria-label="Ceylon Jojo Travels on TripAdvisor"
+            [attr.aria-label]="t('a11y.tripadvisor')"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -93,7 +93,7 @@
           <span>{{ activeLang | uppercase }}</span>
           <i class="fas fa-chevron-down" aria-hidden="true"></i>
         </button>
-        <div class="lang-compact__menu" *ngIf="langMenuOpen" role="navigation" [attr.aria-label]="'Languages'">
+        <div class="lang-compact__menu" *ngIf="langMenuOpen" role="navigation" [attr.aria-label]="t('a11y.languages')">
           <a
             *ngFor="let lang of langs"
             class="lang-compact__item"
@@ -192,7 +192,7 @@
           href="https://www.tripadvisor.com/Attraction_Review-g304136-d34039344-Reviews-Ceylon_JoJo_Travels-Kalutara_Western_Province.html"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Ceylon Jojo Travels on TripAdvisor"
+          [attr.aria-label]="t('a11y.tripadvisor')"
         >
           <svg class="site-social__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <path fill="currentColor" d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l.345.69c.575 1.15 1.247 2.243 2.007 3.262l4.535 5.481a6.693 6.693 0 0 0 5.119 2.434c1.986 0 3.84-.876 5.119-2.434l4.535-5.48a19.75 19.75 0 0 0 2.007-3.263L24 6.648h-4.361a13.588 13.588 0 0 0-7.633-2.353zM8.023 7.73a1.994 1.994 0 1 1 0 3.988 1.994 1.994 0 0 1 0-3.988zm7.954 0a1.994 1.994 0 1 1 0 3.988 1.994 1.994 0 0 1 0-3.988zM12 11.715l-1.879 4.198h3.758L12 11.715z"/>

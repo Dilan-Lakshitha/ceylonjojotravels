@@ -82,7 +82,7 @@
         >
           <img
             [src]="thumb.src"
-            [alt]="''"
+            [alt]="tour.title + ' – ' + t('detail.imageOf', { current: thumb.index + 1, total: imageCount })"
             width="96"
             height="72"
             loading="lazy"
@@ -98,7 +98,7 @@
 
   <div class="td__layout">
     <div class="td__intro">
-      <nav class="td__crumbs" aria-label="Breadcrumb">
+      <nav class="td__crumbs" [attr.aria-label]="t('a11y.breadcrumb')">
         <ol class="td__crumbs-list">
           <li><a [routerLink]="homeLink">{{ t('nav.home') }}</a></li>
           <li><a [routerLink]="toursLink">{{ t('nav.tours') }}</a></li>
@@ -246,7 +246,7 @@
                 >
                   <img
                     [src]="activity.image"
-                    [alt]="activity.title.title || ''"
+                    [alt]="activity.title.title || tour.title"
                     loading="lazy"
                     decoding="async"
                     width="140"
@@ -366,7 +366,7 @@
     aria-modal="true"
     [attr.aria-label]="t('detail.close')"
   >
-    <img [src]="selectedImage" alt="" (click)="$event.stopPropagation()" decoding="async" />
+    <img [src]="selectedImage" [alt]="tour.title" (click)="$event.stopPropagation()" decoding="async" />
     <button type="button" class="td__lightbox-close" (click)="closeImage()" [attr.aria-label]="t('detail.close')">
       ×
     </button>

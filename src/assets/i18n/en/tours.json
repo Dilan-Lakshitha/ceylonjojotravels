@@ -170,7 +170,7 @@
       "duration": "1 day",
       "persons": "1-20 Persons",
       "filecode": "ella-day-tour",
-      "overview": "Ella sits in Sri Lanka’s southern hill country. This private day covers the Nine Arch Bridge between Ella and Demodara, a scenic train sector through tea country (when seats allow), the hike to Little Adam’s Peak, Ravana Falls, and the Udawalawe elephant orphanage where rescued young elephants are fed.\n\nPickup is from your hotel or the airport in an air-conditioned private vehicle with an English-speaking chauffeur guide. At the bridge you can watch for trains on the early-20th-century viaduct. The train sector, when available, looks out over tea estates and valleys. Little Adam’s Peak is about 1,141 m; from the trailhead the walk usually takes 30–45 minutes with 360° views. Ravana Falls is one of the wider falls in the country, with rocky viewpoints beside the road. At Udawalawe you may see roughly 20–30 juvenile and teenage elephants during a feeding session.\n\nWho this tour suits: travellers on the south coast or in the hills who want Ella’s classics in one day. It fits couples and small groups comfortable with a moderate walk and flexible timing around trains.\n\nPractical tips: wear shoes with grip; bring a light layer for cooler hill air; entrance and activity fees are excluded (see Excludes). Food and drinks are your own. Payment later (pay at destination) is available after confirmation.",
+      "overview": "Ella sits in Sri Lanka’s southern hill country. This private day covers the Nine Arch Bridge between Ella and Demodara, a scenic train sector through tea country (when seats allow), the hike to Little Adam’s Peak, Ravana Falls, and the Udawalawe elephant orphanage where rescued young elephants are fed.\n\nPickup is from your hotel or the airport in an air-conditioned private vehicle with an English-speaking chauffeur guide. At the bridge you can watch for trains on the early-20th-century viaduct. The train sector, when available, looks out over tea estates and valleys. Little Adam’s Peak is about 1,141 m; from the trailhead the walk usually takes 30 to 45 minutes with 360° views. Ravana Falls is one of the wider falls in the country, with rocky viewpoints beside the road. At Udawalawe you may see roughly 20 to 30 juvenile and teenage elephants during a feeding session.\n\nWho this tour suits: travellers on the south coast or in the hills who want Ella’s classics in one day. It fits couples and small groups comfortable with a moderate walk and flexible timing around trains.\n\nPractical tips: wear shoes with grip; bring a light layer for cooler hill air; entrance and activity fees are excluded (see Excludes). Food and drinks are your own. Payment later (pay at destination) is available after confirmation.",
       "tourType": "Day Tour",
       "itinerary": [
         {
@@ -204,7 +204,7 @@
                 "icon": "fa-leaf",
                 "color": "#0f6935ff"
               },
-              "description": "Hike Little Adam’s Peak (about 1,141 m). From the entrance the climb typically takes 30–45 minutes, ending in panoramic 360° views over the Ella Gap.",
+              "description": "Hike Little Adam’s Peak (about 1,141 m). From the entrance the climb typically takes 30 to 45 minutes, ending in panoramic 360° views over the Ella Gap.",
               "image": "assets/img/onedayTour/ella/6.jpg"
             },
             {
@@ -224,7 +224,7 @@
                 "icon": "fa-elephant",
                 "color": "#8e44ad"
               },
-              "description": "Visit the Udawalawe elephant orphanage to observe a group of about 20–30 juvenile and teenage elephants. Feeding sessions run several times a day.",
+              "description": "Visit the Udawalawe elephant orphanage to observe a group of about 20 to 30 juvenile and teenage elephants. Feeding sessions run several times a day.",
               "image": "assets/img/onedayTour/ella/7.jpg"
             }
           ]
@@ -245,7 +245,7 @@
       "highlights": [
         "Nine Arch Bridge viewpoints",
         "Scenic Ella train sector",
-        "Little Adam’s Peak hike (30–45 min)",
+        "Little Adam’s Peak hike (30 to 45 min)",
         "Ravana Falls stop",
         "Udawalawe elephant orphanage feeding"
       ],
@@ -256,11 +256,11 @@
         },
         {
           "question": "How hard is the Little Adam’s Peak walk?",
-          "answer": "From the trailhead it usually takes 30–45 minutes to the top at about 1,141 m. Expect a moderate hill walk with panoramic views; wear shoes with grip."
+          "answer": "From the trailhead it usually takes 30 to 45 minutes to the top at about 1,141 m. Expect a moderate hill walk with panoramic views; wear shoes with grip."
         },
         {
           "question": "Are entrance fees and the train ticket included?",
-          "answer": "No. Entrance and activity fees are excluded. Private air-conditioned vehicle, English-speaking driver, fuel, parking and pickup/drop-off are included—see the Included list on this page."
+          "answer": "No. Entrance and activity fees are excluded. Private air-conditioned vehicle, English-speaking driver, fuel, parking and pickup/drop-off are included. See the Included list on this page."
         },
         {
           "question": "Where do you pick us up?",
@@ -359,7 +359,7 @@
       ],
       "faq": [
         {
-          "question": "What is included in Sri Lanka Galle One Day Tour?",
+          "question": "What is included in the Sri Lanka Galle One Day Tour?",
           "answer": "Private transport, chauffeur guide, and the sightseeing listed in the 1 day itinerary. See Included for the full list."
         },
         {
@@ -474,7 +474,7 @@
       ],
       "faq": [
         {
-          "question": "What is included in Sri Lanka Kandy One Day Tour?",
+          "question": "What is included in the Sri Lanka Kandy One Day Tour?",
           "answer": "Private transport, chauffeur guide, and the sightseeing listed in the 1 day itinerary. See Included for the full list."
         },
         {
@@ -579,7 +579,7 @@
       ],
       "faq": [
         {
-          "question": "What is included in Sri Lanka Sigiriya One Day Tour?",
+          "question": "What is included in the Sri Lanka Sigiriya One Day Tour?",
           "answer": "Private transport, chauffeur guide, and the sightseeing listed in the 1 day itinerary. See Included for the full list."
         },
         {
@@ -734,7 +734,7 @@
       ],
       "faq": [
         {
-          "question": "What is included in 2 Day Sri Lanka Private Tour, Ella, Kandy & Udawalawa Safari | Airport Drop?",
+          "question": "What is included in the 2 Day Sri Lanka Private Tour, Ella, Kandy & Udawalawa Safari?",
           "answer": "Private transport, chauffeur guide, and the sightseeing listed in the 2 days itinerary. See Included for the full list."
         },
         {
@@ -813,7 +813,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Accommodation in Oak Ray Ella Gap Hotel or Similar - HB Basis",
+              "description": "Accommodation in Oak Ray Ella Gap Hotel or Similar, half board (HB)",
               "image": "assets/img/7dayschange/nhm6ktdm7nimqwwrgtbm.jpg",
               "extra": [
                 "Hotel 4 stars (Premium)",
@@ -872,7 +872,7 @@
       ],
       "faq": [
         {
-          "question": "What is included in 2 Day Sri Lanka Private Tour, Ella & Yala Safari | Airport Drop?",
+          "question": "What is included in the 2 Day Sri Lanka Private Tour, Ella & Yala Safari?",
           "answer": "Private transport, chauffeur guide, and the sightseeing listed in the 2 days itinerary. See Included for the full list."
         },
         {
@@ -961,7 +961,7 @@
         },
         {
           "day": 2,
-          "title": "Kandy, Ella Hill Country Journey",
+          "title": "From Kandy to the Ella Hill Country",
           "activities": [
             {
               "type": "Nature",
@@ -1006,7 +1006,7 @@
             {
               "type": "Accommodation",
               "title": {
-                "title": "Overnight Stay Oak Ray Ella Gap Hotel or similar - HB Basis in Ella",
+                "title": "Overnight Stay Oak Ray Ella Gap Hotel or similar, half board (HB) in Ella",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
@@ -1029,7 +1029,7 @@
                 "icon": "fa-water",
                 "color": "#3498db"
               },
-              "description": "Stop at Ravana Falls, one of Sri Lanka’s most picturesque waterfalls located along the Ella–Wellawaya road.",
+              "description": "Stop at Ravana Falls, one of Sri Lanka’s most picturesque waterfalls located along the road between Ella and Wellawaya.",
               "image": "assets/img/5daysTours/n0oxsxmicxgleixkq2rx.jpg"
             },
             {
@@ -1125,7 +1125,7 @@
       ],
       "faq": [
         {
-          "question": "What is included in 4 Day Sri Lanka Private Tour | Kandy, Ella, Yala & South Coast?",
+          "question": "What is included in the 4 Day Sri Lanka Private Tour?",
           "answer": "Private transport, chauffeur guide, half board accommodation at the hotels listed in the itinerary, and the sightseeing listed in the 4 day itinerary. See Included for the full list."
         },
         {
@@ -1150,7 +1150,7 @@
       "duration": "5 days",
       "persons": "1-20 Persons",
       "filecode": "5-day-sri-lanka-tour",
-      "overview": "This five-day private route is for travellers who want culture, hills and a coastal finish without a long island circuit. Day one runs from Bandaranaike International Airport toward the Cultural Triangle with Pinnawala Elephant Orphanage and a 4x4 jeep safari in Minneriya National Park—known for large wild elephant gatherings—before an overnight near Sigiriya.\n\nDay two is heritage-focused: climb UNESCO-listed Sigiriya Rock Fortress (5th-century frescoes, Mirror Wall and summit views), then continue to Kandy for the Temple of the Sacred Tooth Relic and an evening Kandyan cultural dance show. Day three heads into tea country via the Royal Botanical Gardens at Peradeniya, Ramboda Falls and a tea factory visit with tasting, overnighting in Nuwara Eliya.\n\nDay four reaches Ella for the Nine Arch Bridge and the Little Adam’s Peak hike (about 1,141 m; typically 30–45 minutes from the entrance). Day five turns toward the south-west coast for a sea turtle conservation centre and a Madu River boat safari through mangroves and small islands, including local cinnamon-growing areas.\n\nWho this tour suits: first-time visitors with about a week who want Sigiriya and Kandy plus hill country and a soft coastal ending. The Sigiriya climb and Little Adam’s Peak walk need basic fitness; safari and boat legs are vehicle-based.\n\nPractical notes from our data: sample overnight hotels on the itinerary include Fresco Water Villa (or similar) near Sigiriya, Hotel Topaz (or similar) in Kandy, Yara Nuwara Eliya (or similar) and Oak Ray Ella Gap (or similar), often shown with breakfast and dinner. Check Included and Excluded on this page—entrance and activity fees, food and drinks, and accommodation arrangements are listed separately. Private air-conditioned transport, English-speaking driver, airport pickup/drop-off, fuel and parking are in Included. Payment later (pay at destination) is available after confirmation.",
+      "overview": "This five-day private route is for travellers who want culture, hills and a coastal finish without a long island circuit. Day one runs from Bandaranaike International Airport toward the Cultural Triangle with Pinnawala Elephant Orphanage and a 4x4 jeep safari in Minneriya National Park, known for large wild elephant gatherings, before an overnight near Sigiriya.\n\nDay two is heritage-focused: climb UNESCO-listed Sigiriya Rock Fortress (5th-century frescoes, Mirror Wall and summit views), then continue to Kandy for the Temple of the Sacred Tooth Relic and an evening Kandyan cultural dance show. Day three heads into tea country via the Royal Botanical Gardens at Peradeniya, Ramboda Falls and a tea factory visit with tasting, overnighting in Nuwara Eliya.\n\nDay four reaches Ella for the Nine Arch Bridge and the Little Adam’s Peak hike (about 1,141 m; typically 30 to 45 minutes from the entrance). Day five turns toward the south-west coast for a sea turtle conservation centre and a Madu River boat safari through mangroves and small islands, including local cinnamon-growing areas.\n\nWho this tour suits: first time visitors with about a week who want Sigiriya and Kandy plus hill country and a soft coastal ending. The Sigiriya climb and Little Adam’s Peak walk need basic fitness; safari and boat legs are vehicle-based.\n\nPractical notes from our data: sample overnight hotels on the itinerary include Fresco Water Villa (or similar) near Sigiriya, Hotel Topaz (or similar) in Kandy, Yara Nuwara Eliya (or similar) and Oak Ray Ella Gap (or similar), often shown with breakfast and dinner. Check Included and Excluded on this page: entrance and activity fees, food and drinks, and accommodation arrangements are listed separately. Private air-conditioned transport, English-speaking driver, airport pickup/drop-off, fuel and parking are in Included. Payment later (pay at destination) is available after confirmation.",
       "tourType": "Round Tour",
       "itinerary": [
         {
@@ -1323,7 +1323,7 @@
                 "icon": "fa-mountain",
                 "color": "#8e44ad"
               },
-              "description": "Hike Little Adam’s Peak (about 1,141 m). The walk from the entrance is typically 30–45 minutes, with wide views and cloud movement over the gap.",
+              "description": "Hike Little Adam’s Peak (about 1,141 m). The walk from the entrance is typically 30 to 45 minutes, with wide views and cloud movement over the gap.",
               "image": "assets/img/5daysTours/9.jpg"
             },
             {
@@ -1333,7 +1333,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Accommodation in Oak Ray Ella Gap Hotel or Similar - HB Basis",
+              "description": "Accommodation in Oak Ray Ella Gap Hotel or Similar, half board (HB)",
               "image": "assets/img/5daysTours/30.jpg",
               "extra": [
                 "Hotel 4 stars (Premium)",
@@ -1420,7 +1420,7 @@
       "duration": "6 days",
       "persons": "1-20 Persons",
       "filecode": "6-day-sri-lanka-private-tour",
-      "overview": "We are here for you to organize the perfect holiday you always dreamed of in 'Paradise Island', Sri Lanka.\n    Our 6days(5 nights) travel package is scheduled in a way that you'll cover not only all the famous attractions but also some of the rare experiences that are very unique to Ceylon Jojo Travels while accomadating our guests in Sri Lanka's finest 4 star category hotels on half board basis.\n    Yala Safari, Sigiriya, Ella Nine Arches Bridge, Ella train journey, Kandy Sacred Tooth Relic Temple, Ramboda watefall, Little Adam's Peak hike, Nuwara Eliya, Galle Fort, Bentota River tour are just to name a few main attractions that you'll cover during the journey.\n    Altogether you'll be visiting 28 attractions in total covering 10 districts of Sri Lanka while enjoing private trasportation. Private vehicle from your hotel or airport, English speaking chauffeur guide, and pay later in Sri Lanka after confirmation.",
+      "overview": "We are here for you to organize the perfect holiday you always dreamed of in 'Paradise Island', Sri Lanka.\n    Our 6-day (5-night) travel package is scheduled in a way that you'll cover not only all the famous attractions but also some of the rare experiences that are very unique to Ceylon Jojo Travels while accommodating our guests in Sri Lanka's finest 4-star hotels on half board basis.\n    Yala Safari, Sigiriya, Ella Nine Arches Bridge, Ella train journey, Kandy Sacred Tooth Relic Temple, Ramboda Waterfall, Little Adam's Peak hike, Nuwara Eliya, Galle Fort, Bentota River tour are just a few of the main attractions that you'll cover during the journey.\n    Altogether you'll visit 28 attractions across 10 districts of Sri Lanka while enjoying private transportation. Private vehicle from your hotel or airport, English speaking chauffeur guide, and pay later in Sri Lanka after confirmation.",
       "tourType": "Round Tour",
       "itinerary": [
         {
@@ -1452,7 +1452,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Accommodation in Hotel Fresco Water Villa or Similar Hotel - HB Basis",
+              "description": "Accommodation in Hotel Fresco Water Villa or Similar Hotel, half board (HB)",
               "image": "assets/img/7dayschange/f4yqlbw3bjsz3szp3hbq.jpg",
               "extra": [
                 "Hotel 4 stars (Premium)",
@@ -1473,7 +1473,7 @@
                 "icon": "fa-mountain",
                 "color": "#e74c3c"
               },
-              "description": "To kick off day two s proceedings, you ll be visiting an UNESCO World Heritage site - Sigiriya rock fortress.",
+              "description": "To kick off day two’s proceedings, you’ll be visiting the UNESCO World Heritage site of Sigiriya Rock Fortress.",
               "image": "assets/img/7dayschange/ihyw8fdom33yg8zqkmfi.jpg"
             },
             {
@@ -1483,7 +1483,7 @@
                 "icon": "fa-leaf",
                 "color": "#8e44ad"
               },
-              "description": "Let's get some traditional Sri Lankan village experience!!! A visit to the hamlet of Hiriwadunna in Sri Lanka showcases the laid back rhythms of small village life.",
+              "description": "Let's get some traditional Sri Lankan village experience! A visit to the hamlet of Hiriwadunna in Sri Lanka showcases the laid back rhythms of small village life.",
               "image": "assets/img/5daysTours/36.jpg"
             },
             {
@@ -1493,7 +1493,7 @@
                 "icon": "fa-place-of-worship",
                 "color": "#2980b9"
               },
-              "description": "After refreshing at Hiriwadunna Village, next up you ll be heading to Dambulla Royal Cave Temple A sacred pilgrimage site for 22 centuries.",
+              "description": "After refreshing at Hiriwadunna Village, next up you’ll be heading to Dambulla Royal Cave Temple A sacred pilgrimage site for 22 centuries.",
               "image": "assets/img/7dayschange/d2ap1r8hoijw6wsm5xgy.jpg"
             },
             {
@@ -1533,13 +1533,13 @@
                 "icon": "fa-place-of-worship",
                 "color": "#2980b9"
               },
-              "description": "You ll be finally visiting the temple which houses the Sacred Tooth Relic of the Buddha is one of the holiest shrines in the entire Buddhist world!!!",
+              "description": "Finally, you’ll visit the temple that houses the Sacred Tooth Relic of the Buddha, one of the holiest shrines in the entire Buddhist world!",
               "image": "assets/img/7dayschange/f3pqyx8y4gpwmqhzleh0.jpg"
             },
             {
               "type": "Guided tour",
               "title": {
-                "title": "Kandy Lake Club - Cultural Dance Show",
+                "title": "Cultural Dance Show at Kandy Lake Club",
                 "icon": "fa-theater-masks",
                 "color": "#8e44ad"
               },
@@ -1573,7 +1573,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Accommodation in Hotel Topaz or similar - HB Basis",
+              "description": "Accommodation in Hotel Topaz or similar, half board (HB)",
               "image": "assets/img/7dayschange/sxapeujg7mpergbd5nic.jpg",
               "extra": [
                 "Hotel 4 stars (Premium)",
@@ -1653,7 +1653,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Accommodation in Oak Ray Ella Gap Hotel or Similar - HB Basis",
+              "description": "Accommodation in Oak Ray Ella Gap Hotel or Similar, half board (HB)",
               "image": "assets/img/7dayschange/nhm6ktdm7nimqwwrgtbm.jpg",
               "extra": [
                 "Hotel 4 stars (Premium)",
@@ -1693,7 +1693,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Accommodation in Grand Tamarind Lake Hotel or Similar - HB Basis",
+              "description": "Accommodation in Grand Tamarind Lake Hotel or Similar, half board (HB)",
               "image": "assets/img/7dayschange/ipbxv6o0ovr2tfbc6pge.jpg",
               "extra": [
                 "Hotel 5 stars (Luxury)",
@@ -1759,7 +1759,7 @@
       ],
       "faq": [
         {
-          "question": "What is included in 6 Day Sri Lanka Private Tour | Cultural Heritage, Hill Country & Wildlife Safari?",
+          "question": "What is included in the 6 Day Sri Lanka Private Tour?",
           "answer": "Private transport, chauffeur guide, half board accommodation at the hotels listed in the itinerary, and the sightseeing listed in the 6 day itinerary. See Included for the full list."
         },
         {
@@ -2068,7 +2068,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Accommodation in Somerset Mirissa Hotel or Similar hotel - HB Basis",
+              "description": "Accommodation in Somerset Mirissa Hotel or Similar hotel, half board (HB)",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 stars (Premium)",
@@ -2130,7 +2130,7 @@
       ],
       "faq": [
         {
-          "question": "What is included in this 7 day Sri Lanka tour?",
+          "question": "What is included in the this 7 day Sri Lanka tour?",
           "answer": "Private air conditioned transport, a chauffeur guide, half board accommodation at the hotels listed in the itinerary, and the sightseeing listed in the 7 day itinerary. See Included for the full list."
         },
         {
@@ -2419,7 +2419,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Accommodation in Somerset Mirissa Hotel or Similar hotel - HB Basis",
+              "description": "Accommodation in Somerset Mirissa Hotel or Similar hotel, half board (HB)",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 stars (Premium)",
@@ -2451,7 +2451,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Accommodation in Somerset Mirissa Hotel or Similar hotel - HB Basis",
+              "description": "Accommodation in Somerset Mirissa Hotel or Similar hotel, half board (HB)",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 stars (Premium)",
@@ -2511,7 +2511,7 @@
       ],
       "faq": [
         {
-          "question": "What is included in 8 Day Sri Lanka Private Tour | Safari, Culture, Hill Country & Beach?",
+          "question": "What is included in the 8 Day Sri Lanka Private Tour?",
           "answer": "Private transport, chauffeur guide, half board accommodation at the hotels listed in the itinerary, and the sightseeing listed in the 8 day itinerary. See Included for the full list."
         },
         {
@@ -2536,7 +2536,7 @@
       "duration": "10 days",
       "persons": "1-20 Persons",
       "filecode": "10-day-sri-lanka-tour",
-      "overview": "Ten days gives room for a northern wildlife start, the Cultural Triangle, hill country and several nights on the south coast before Colombo. Day one focuses on a five-hour 4x4 jeep safari in Wilpattu National Park—Sri Lanka’s largest—where you may see leopards, sloth bears, elephants, deer, crocodiles and birdlife, with overnight near Wilpattu on half board.\n\nDay two links Anuradhapura’s Sri Maha Bodhi and Ruwanweli Maha Seya with a Pidurangala Rock sunset near Sigiriya. Day three stays in the Cultural Triangle: Sigiriya Lion Rock Fortress, a Hiriwadunna village experience, a Minneriya jeep safari and an Ayurveda massage, overnighting again near Sigiriya. Day four moves to Kandy via a Matale spice garden, the Temple of the Sacred Tooth Relic and a Kandyan dance show.\n\nDay five crosses tea country (Blue Field Tea Factory and Ramboda Falls) toward Ella. Day six covers Nine Arch Bridge and the Elephant Transit Home before continuing to the south coast. Days seven and eight are beach days at Hikkaduwa with half-board stays listed at Somerset Mirissa Hotel (or similar). Day nine adds the Peraliya Tsunami Memorial, Koggala turtle hatchery and a Madu River boat safari with cinnamon plantation context, overnighting at Kamili Beach Resort (or similar). Day ten is Colombo sightseeing—Independence Memorial Hall, Gangaramaya Temple, Galle Face Green, Pettah Market and the Red Mosque—before departure.\n\nWho this tour suits: travellers who want safari, ancient cities, hills and a real beach block in one private booking. Wilpattu and Minneriya are jeep-based; Sigiriya and Pidurangala need fitness for climbing.\n\nPractical notes: Included lists air-conditioned private vehicle, English-speaking professional driver, half-board accommodation (7 nights), fuel, parking and airport pickup/drop-off. Excluded are entrance and activity fees, lunch and drinks, and personal expenses. Payment later (pay at destination) is available after confirmation.",
+      "overview": "Ten days gives room for a northern wildlife start, the Cultural Triangle, hill country and several nights on the south coast before Colombo. Day one focuses on a five-hour 4x4 jeep safari in Wilpattu National Park, Sri Lanka’s largest, where you may see leopards, sloth bears, elephants, deer, crocodiles and birdlife, with overnight near Wilpattu on half board.\n\nDay two links Anuradhapura’s Sri Maha Bodhi and Ruwanweli Maha Seya with a Pidurangala Rock sunset near Sigiriya. Day three stays in the Cultural Triangle: Sigiriya Lion Rock Fortress, a Hiriwadunna village experience, a Minneriya jeep safari and an Ayurveda massage, overnighting again near Sigiriya. Day four moves to Kandy via a Matale spice garden, the Temple of the Sacred Tooth Relic and a Kandyan dance show.\n\nDay five crosses tea country (Blue Field Tea Factory and Ramboda Falls) toward Ella. Day six covers Nine Arch Bridge and the Elephant Transit Home before continuing to the south coast. Days seven and eight are beach days at Hikkaduwa with half-board stays listed at Somerset Mirissa Hotel (or similar). Day nine adds the Peraliya Tsunami Memorial, Koggala turtle hatchery and a Madu River boat safari with cinnamon plantation context, overnighting at Kamili Beach Resort (or similar). Day ten is Colombo sightseeing, including Independence Memorial Hall, Gangaramaya Temple, Galle Face Green, Pettah Market and the Red Mosque, before departure.\n\nWho this tour suits: travellers who want safari, ancient cities, hills and a real beach block in one private booking. Wilpattu and Minneriya are jeep-based; Sigiriya and Pidurangala need fitness for climbing.\n\nPractical notes: Included lists air-conditioned private vehicle, English-speaking professional driver, half-board accommodation (7 nights), fuel, parking and airport pickup/drop-off. Excluded are entrance and activity fees, lunch and drinks, and personal expenses. Payment later (pay at destination) is available after confirmation.",
       "tourType": "Round Tour",
       "itinerary": [
         {
@@ -2758,11 +2758,11 @@
             {
               "type": "Accommodation",
               "title": {
-                "title": " Oak Ray Ella Gap Hotel (or similar) - HB Basis",
+                "title": " Oak Ray Ella Gap Hotel (or similar), half board (HB)",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Overnight stay in  Oak Ray Ella Gap Hotel (or similar) - HB Basis.",
+              "description": "Overnight stay in Oak Ray Ella Gap Hotel (or similar), half board (HB).",
               "image": "assets/img/5daysTours/xowpqo2nib4z21zdldhp.jpg",
               "extra": [
                 "Hotel 4 stars (Premium)",
@@ -2804,7 +2804,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Accommodation in Somerset Mirissa Hotel or Similar hotel - HB Basis",
+              "description": "Accommodation in Somerset Mirissa Hotel or Similar hotel, half board (HB)",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 stars (Premium)",
@@ -2836,7 +2836,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Accommodation in Somerset Mirissa Hotel or Similar hotel - HB Basis",
+              "description": "Accommodation in Somerset Mirissa Hotel or Similar hotel, half board (HB)",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 stars (Premium)",
@@ -2868,7 +2868,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Accommodation in Somerset Mirissa Hotel or Similar hotel - HB Basis",
+              "description": "Accommodation in Somerset Mirissa Hotel or Similar hotel, half board (HB)",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 stars (Premium)",
@@ -2916,11 +2916,11 @@
             {
               "type": "Accommodation",
               "title": {
-                "title": "Kamili Beach Resort (or similar) - HB Basis",
+                "title": "Kamili Beach Resort (or similar), half board (HB)",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Overnight stay in  Kamili Beach Resort (or similar) - HB Basis.",
+              "description": "Overnight stay in Kamili Beach Resort (or similar), half board (HB).",
               "image": "assets/img/5daysTours/46.jpg",
               "extra": [
                 "Hotel 4 stars (Premium)",

@@ -105,7 +105,8 @@ export function defaultTourFaqs(
   },
   translate: (key: string, params?: Record<string, string>) => string,
 ): Array<{ question: string; answer: string }> {
-  const name = tour.title || 'Sri Lanka';
+  // Use the plain tour name in questions, not the SEO title (drop "| Private Driver …").
+  const name = (tour.title || 'Sri Lanka').split('|')[0].trim() || 'Sri Lanka';
   const duration = tour.duration || '';
   const type = tour.tourType || '';
   const price =

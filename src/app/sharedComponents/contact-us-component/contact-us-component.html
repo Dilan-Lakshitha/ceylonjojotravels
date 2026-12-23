@@ -45,7 +45,7 @@
                 <a
                   class="cf__info-value"
                   href="tel:+447375612946"
-                  [attr.aria-label]="'Call ' + t('info.phoneValue')"
+                  [attr.aria-label]="t('info.callAria') + ' ' + t('info.phoneValue')"
                 >{{ t('info.phoneValue') }}</a>
               </div>
             </li>
@@ -56,7 +56,7 @@
                 <a
                   class="cf__info-value"
                   href="mailto:ceylonjojotravels@gmail.com"
-                  [attr.aria-label]="'Email ' + t('info.emailValue')"
+                  [attr.aria-label]="t('info.emailAria') + ' ' + t('info.emailValue')"
                 >{{ t('info.emailValue') }}</a>
               </div>
             </li>
@@ -124,7 +124,7 @@
                   [(ngModel)]="selectedCountryCode"
                   name="countryCode"
                   [ngModelOptions]="{ standalone: true }"
-                  aria-label="Country dial code"
+                  [attr.aria-label]="t('form.dialCode')"
                   autocomplete="tel-country-code"
                 >
                   <option *ngFor="let country of countriesList; trackBy: trackCountry" [value]="country.code">

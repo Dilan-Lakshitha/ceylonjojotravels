@@ -19,7 +19,7 @@
             src="assets/img/carousel/hero-2-ella-1280.jpg"
             srcset="assets/img/carousel/hero-2-ella-640.jpg 640w, assets/img/carousel/hero-2-ella-800.jpg 800w, assets/img/carousel/hero-2-ella-960.jpg 960w, assets/img/carousel/hero-2-ella-1280.jpg 1280w, assets/img/carousel/hero-2-ella-1600.jpg 1600w, assets/img/carousel/hero-2-ella-1920.jpg 1920w"
             sizes="100vw"
-            alt="Ella highlands scenic Sri Lanka tour"
+            [attr.alt]="t('heroAlt.ella')"
             width="1280"
             height="720"
             fetchpriority="high"
@@ -43,7 +43,7 @@
       <div class="home-hero__slide" [class.is-active]="heroSlideIndex === 1">
         <picture>
           <source type="image/webp" srcset="assets/img/carousel/hero-5-safari-640.webp 640w, assets/img/carousel/hero-5-safari-960.webp 960w, assets/img/carousel/hero-5-safari-1280.webp 1280w, assets/img/carousel/hero-5-safari-1600.webp 1600w, assets/img/carousel/hero-5-safari-1920.webp 1920w" sizes="100vw">
-          <img class="home-hero__img" src="assets/img/carousel/hero-5-safari-1280.jpg" srcset="assets/img/carousel/hero-5-safari-640.jpg 640w, assets/img/carousel/hero-5-safari-960.jpg 960w, assets/img/carousel/hero-5-safari-1280.jpg 1280w, assets/img/carousel/hero-5-safari-1600.jpg 1600w, assets/img/carousel/hero-5-safari-1920.jpg 1920w" sizes="100vw" alt="Sri Lanka wildlife safari jeep tour" width="1920" height="720" loading="lazy" decoding="async">
+          <img class="home-hero__img" src="assets/img/carousel/hero-5-safari-1280.jpg" srcset="assets/img/carousel/hero-5-safari-640.jpg 640w, assets/img/carousel/hero-5-safari-960.jpg 960w, assets/img/carousel/hero-5-safari-1280.jpg 1280w, assets/img/carousel/hero-5-safari-1600.jpg 1600w, assets/img/carousel/hero-5-safari-1920.jpg 1920w" sizes="100vw" [attr.alt]="t('heroAlt.safari')" width="1920" height="720" loading="lazy" decoding="async">
         </picture>
         <div class="home-hero__overlay" aria-hidden="true"></div>
         <div class="home-hero__content">
@@ -63,7 +63,7 @@
       <div class="home-hero__slide" [class.is-active]="heroSlideIndex === 2">
         <picture>
           <source type="image/webp" srcset="assets/img/carousel/hero-4-beach-640.webp 640w, assets/img/carousel/hero-4-beach-960.webp 960w, assets/img/carousel/hero-4-beach-1280.webp 1280w, assets/img/carousel/hero-4-beach-1600.webp 1600w, assets/img/carousel/hero-4-beach-1920.webp 1920w" sizes="100vw">
-          <img class="home-hero__img" src="assets/img/carousel/hero-4-beach-1280.jpg" srcset="assets/img/carousel/hero-4-beach-640.jpg 640w, assets/img/carousel/hero-4-beach-960.jpg 960w, assets/img/carousel/hero-4-beach-1280.jpg 1280w, assets/img/carousel/hero-4-beach-1600.jpg 1600w, assets/img/carousel/hero-4-beach-1920.jpg 1920w" sizes="100vw" alt="Sri Lanka beach holidays and coastal tours" width="1920" height="720" loading="lazy" decoding="async">
+          <img class="home-hero__img" src="assets/img/carousel/hero-4-beach-1280.jpg" srcset="assets/img/carousel/hero-4-beach-640.jpg 640w, assets/img/carousel/hero-4-beach-960.jpg 960w, assets/img/carousel/hero-4-beach-1280.jpg 1280w, assets/img/carousel/hero-4-beach-1600.jpg 1600w, assets/img/carousel/hero-4-beach-1920.jpg 1920w" sizes="100vw" [attr.alt]="t('heroAlt.beach')" width="1920" height="720" loading="lazy" decoding="async">
         </picture>
         <div class="home-hero__overlay" aria-hidden="true"></div>
         <div class="home-hero__content">
@@ -83,7 +83,7 @@
       <div class="home-hero__slide" [class.is-active]="heroSlideIndex === 3">
         <picture>
           <source type="image/webp" srcset="assets/img/carousel/hero-6-temple-640.webp 640w, assets/img/carousel/hero-6-temple-960.webp 960w, assets/img/carousel/hero-6-temple-1280.webp 1280w, assets/img/carousel/hero-6-temple-1600.webp 1600w, assets/img/carousel/hero-6-temple-1920.webp 1920w" sizes="100vw">
-          <img class="home-hero__img" src="assets/img/carousel/hero-6-temple-1280.jpg" srcset="assets/img/carousel/hero-6-temple-640.jpg 640w, assets/img/carousel/hero-6-temple-960.jpg 960w, assets/img/carousel/hero-6-temple-1280.jpg 1280w, assets/img/carousel/hero-6-temple-1600.jpg 1600w, assets/img/carousel/hero-6-temple-1920.jpg 1920w" sizes="100vw" alt="Sigiriya Lion Rock fortress Sri Lanka" width="1920" height="720" loading="lazy" decoding="async">
+          <img class="home-hero__img" src="assets/img/carousel/hero-6-temple-1280.jpg" srcset="assets/img/carousel/hero-6-temple-640.jpg 640w, assets/img/carousel/hero-6-temple-960.jpg 960w, assets/img/carousel/hero-6-temple-1280.jpg 1280w, assets/img/carousel/hero-6-temple-1600.jpg 1600w, assets/img/carousel/hero-6-temple-1920.jpg 1920w" sizes="100vw" [attr.alt]="t('heroAlt.sigiriya')" width="1920" height="720" loading="lazy" decoding="async">
         </picture>
         <div class="home-hero__overlay" aria-hidden="true"></div>
         <div class="home-hero__content">
@@ -103,7 +103,7 @@
       <div class="home-hero__slide" [class.is-active]="heroSlideIndex === 4">
         <picture>
           <source type="image/webp" srcset="assets/img/carousel/hero-3-panorama-640.webp 640w, assets/img/carousel/hero-3-panorama-960.webp 960w, assets/img/carousel/hero-3-panorama-1280.webp 1280w, assets/img/carousel/hero-3-panorama-1600.webp 1600w, assets/img/carousel/hero-3-panorama-1920.webp 1920w" sizes="100vw">
-          <img class="home-hero__img" src="assets/img/carousel/hero-3-panorama-1280.jpg" srcset="assets/img/carousel/hero-3-panorama-640.jpg 640w, assets/img/carousel/hero-3-panorama-960.jpg 960w, assets/img/carousel/hero-3-panorama-1280.jpg 1280w, assets/img/carousel/hero-3-panorama-1600.jpg 1600w, assets/img/carousel/hero-3-panorama-1920.jpg 1920w" sizes="100vw" alt="Sri Lanka tea country and coastal highlights" width="1920" height="720" loading="lazy" decoding="async">
+          <img class="home-hero__img" src="assets/img/carousel/hero-3-panorama-1280.jpg" srcset="assets/img/carousel/hero-3-panorama-640.jpg 640w, assets/img/carousel/hero-3-panorama-960.jpg 960w, assets/img/carousel/hero-3-panorama-1280.jpg 1280w, assets/img/carousel/hero-3-panorama-1600.jpg 1600w, assets/img/carousel/hero-3-panorama-1920.jpg 1920w" sizes="100vw" [attr.alt]="t('heroAlt.tea')" width="1920" height="720" loading="lazy" decoding="async">
         </picture>
         <div class="home-hero__overlay" aria-hidden="true"></div>
         <div class="home-hero__content">
@@ -123,7 +123,7 @@
       <div class="home-hero__slide" [class.is-active]="heroSlideIndex === 5">
         <picture>
           <source type="image/webp" srcset="assets/img/carousel/hero-1-experiences-640.webp 640w, assets/img/carousel/hero-1-experiences-960.webp 960w, assets/img/carousel/hero-1-experiences-1280.webp 1280w, assets/img/carousel/hero-1-experiences-1600.webp 1600w, assets/img/carousel/hero-1-experiences-1920.webp 1920w" sizes="100vw">
-          <img class="home-hero__img" src="assets/img/carousel/hero-1-experiences-1280.jpg" srcset="assets/img/carousel/hero-1-experiences-640.jpg 640w, assets/img/carousel/hero-1-experiences-960.jpg 960w, assets/img/carousel/hero-1-experiences-1280.jpg 1280w, assets/img/carousel/hero-1-experiences-1600.jpg 1600w, assets/img/carousel/hero-1-experiences-1920.jpg 1920w" sizes="100vw" alt="Sri Lanka private tour experiences" width="1920" height="720" loading="lazy" decoding="async">
+          <img class="home-hero__img" src="assets/img/carousel/hero-1-experiences-1280.jpg" srcset="assets/img/carousel/hero-1-experiences-640.jpg 640w, assets/img/carousel/hero-1-experiences-960.jpg 960w, assets/img/carousel/hero-1-experiences-1280.jpg 1280w, assets/img/carousel/hero-1-experiences-1600.jpg 1600w, assets/img/carousel/hero-1-experiences-1920.jpg 1920w" sizes="100vw" [attr.alt]="t('heroAlt.experiences')" width="1920" height="720" loading="lazy" decoding="async">
         </picture>
         <div class="home-hero__overlay" aria-hidden="true"></div>
         <div class="home-hero__content">
@@ -140,10 +140,10 @@
         </div>
       </div>
     </div>
-    <button type="button" class="home-hero__nav home-hero__nav--prev" aria-label="Previous slide" (click)="prevHeroSlide($event)">
+    <button type="button" class="home-hero__nav home-hero__nav--prev" [attr.aria-label]="t('a11y.prevSlide')" (click)="prevHeroSlide($event)">
       <span class="carousel-control-prev-icon" aria-hidden="true"></span>
     </button>
-    <button type="button" class="home-hero__nav home-hero__nav--next" aria-label="Next slide" (click)="nextHeroSlide($event)">
+    <button type="button" class="home-hero__nav home-hero__nav--next" [attr.aria-label]="t('a11y.nextSlide')" (click)="nextHeroSlide($event)">
       <span class="carousel-control-next-icon" aria-hidden="true"></span>
     </button>
   </div>
@@ -183,6 +183,7 @@
 
         <div class="dest-card-grid" *transloco="let tc; scope: 'common'; prefix: 'common'">
             <app-destination-card
+                [highlightsLabel]="t('a11y.highlights')"
                 image="assets/img/destination-1.jpg"
                 [title]="t('sigiriya.title')"
                 [subtitle]="t('sigiriya.subtitle')"
@@ -206,6 +207,7 @@
                 (activate)="scrollToSection('packages')">
             </app-destination-card>
             <app-destination-card
+                [highlightsLabel]="t('a11y.highlights')"
                 image="assets/img/destination-2.jpg"
                 [title]="t('ella.title')"
                 [subtitle]="t('ella.subtitle')"
@@ -228,6 +230,7 @@
                 (activate)="scrollToSection('packages')">
             </app-destination-card>
             <app-destination-card
+                [highlightsLabel]="t('a11y.highlights')"
                 image="assets/img/destination-3.jpg"
                 [title]="t('yala.title')"
                 [subtitle]="t('yala.subtitle')"
@@ -251,6 +254,7 @@
                 (activate)="scrollToSection('packages')">
             </app-destination-card>
             <app-destination-card
+                [highlightsLabel]="t('a11y.highlights')"
                 image="assets/img/destination-4.jpg"
                 [title]="t('kandy.title')"
                 [subtitle]="t('kandy.subtitle')"
@@ -273,6 +277,7 @@
                 (activate)="scrollToSection('packages')">
             </app-destination-card>
             <app-destination-card
+                [highlightsLabel]="t('a11y.highlights')"
                 image="assets/img/destination-5.jpg"
                 [title]="t('dambulla.title')"
                 [subtitle]="t('dambulla.subtitle')"
@@ -295,6 +300,7 @@
                 (activate)="scrollToSection('packages')">
             </app-destination-card>
             <app-destination-card
+                [highlightsLabel]="t('a11y.highlights')"
                 image="assets/img/destination-6.jpg"
                 [title]="t('galle.title')"
                 [subtitle]="t('galle.subtitle')"
@@ -634,7 +640,7 @@
                     <div class="text-center py-4">
                         <h3 class="h5 text-truncate mb-1">Danula Nimneth</h3>
                         <p class="m-0">{{ t('team.role.owner') }}</p>
-                        <p class="m-0">United Kingdom</p>
+                        <p class="m-0">{{ t('team.country.uk') }}</p>
                         <p class="m-0">
                             <a class="team-whatsapp" href="https://wa.me/+447375612946" target="_blank" rel="noopener">
                                 <i class="fab fa-whatsapp" aria-hidden="true"></i> +44 7375 612946
@@ -653,7 +659,7 @@
                     <div class="text-center py-4">
                         <h3 class="h5 text-truncate mb-1">Dilan Lakshitha</h3>
                         <p class="m-0">{{ t('team.role.owner') }}</p>
-                        <p class="m-0">Sri Lanka</p>
+                        <p class="m-0">{{ t('team.country.lk') }}</p>
                         <p class="m-0">
                             <a class="team-whatsapp" href="https://wa.me/94714293585" target="_blank" rel="noopener">
                                 <i class="fab fa-whatsapp" aria-hidden="true"></i> +94 71 429 3585
@@ -672,7 +678,7 @@
                     <div class="text-center py-4">
                         <h3 class="h5 text-truncate mb-1">Samith Suranga</h3>
                         <p class="m-0">{{ t('team.role.consultant') }}</p>
-                        <p class="m-0">Italy</p>
+                        <p class="m-0">{{ t('team.country.it') }}</p>
                         <p class="m-0">
                             <a class="team-whatsapp" href="https://wa.me/393802621167" target="_blank" rel="noopener">
                                 <i class="fab fa-whatsapp" aria-hidden="true"></i> +39 380 262 1167
@@ -691,7 +697,7 @@
                     <div class="text-center py-4">
                         <h3 class="h5 text-truncate mb-1">Yohan Malshika</h3>
                         <p class="m-0">{{ t('team.role.consultant') }}</p>
-                        <p class="m-0">Malaysia</p>
+                        <p class="m-0">{{ t('team.country.my') }}</p>
                         <p class="m-0">
                             <a class="team-whatsapp" href="https://wa.me/60175047956" target="_blank" rel="noopener">
                                 <i class="fab fa-whatsapp" aria-hidden="true"></i> +60 17-504 7956

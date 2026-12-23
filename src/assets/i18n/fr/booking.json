@@ -13,7 +13,7 @@
   "form.groupNotice": "Pour les groupes de 7 personnes ou plus, contactez ceylonjojotravels@gmail.com pour une offre sur mesure.",
   "form.travelers": "Nombre de voyageurs",
   "form.travelersInvalid": "Indiquez 1 à 20 voyageurs",
-  "form.infantsFree": "Les nourrissons (0–2 ans) voyagent GRATUITEMENT",
+  "form.infantsFree": "Les nourrissons (0 à 2 ans) voyagent GRATUITEMENT",
   "form.travelDate": "Date de voyage",
   "form.travelDateRequired": "La date de voyage est obligatoire",
   "form.firstName": "Prénom",
@@ -59,11 +59,11 @@
   "fallback.na": "N/D",
   "navHome": "Accueil",
   "form.whatsapp": "WhatsApp",
-  "form.whatsappPlaceholder": "Optional WhatsApp number",
+  "form.whatsappPlaceholder": "Numéro WhatsApp (facultatif)",
   "form.hotel": "Hôtel / Point de prise en charge",
-  "form.hotelPlaceholder": "Hotel name or address in Sri Lanka",
+  "form.hotelPlaceholder": "Nom ou adresse de l’hôtel au Sri Lanka",
   "form.specialRequests": "Demandes spéciales",
-  "form.specialRequestsPlaceholder": "Dietary needs, pace, must see stops…",
+  "form.specialRequestsPlaceholder": "Régime alimentaire, rythme, arrêts incontournables…",
   "success.heading": "Réservation confirmée",
   "success.message": "Merci. Nous avons reçu votre réservation et vous contacterons par e-mail.",
   "success.tour": "Circuit",
@@ -75,5 +75,6 @@
   "labels.fromPerPerson": "À partir de",
   "form.reserveTitle": "Réservez votre place",
   "labels.perPersonSlash": "/ personne",
-  "labels.basedOnPeople": "basé sur {{count}} personnes"
+  "labels.basedOnPeople": "basé sur {{count}} personnes",
+  "form.dialCode": "Indicatif pays"
 }

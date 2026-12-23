@@ -5,6 +5,7 @@ import { TranslocoModule, TranslocoService } from '@jsverse/transloco';
 import { SeoService } from '../../i18n/seo.service';
 import { LocalizedRouterService } from '../../i18n/localized-router.service';
 import { AppLang, isAppLang } from '../../i18n/language.constants';
+import { isGuideReady } from '../../i18n/guide-slug-map';
 import { PageHeaderComponent } from '../../ui/page-header/page-header.component';
 
 type GuideId = 'danula' | 'dilan' | 'samith' | 'yohan';
@@ -51,8 +52,7 @@ export class TravelGuides implements OnInit {
     this.bestTimeLink = this.localizedRouter.commandsFor('guides', {
       guideId: 'best-time-to-visit-sri-lanka',
     });
-    // Hidden until GUIDE_APPROVED flips true (and then EN first until translated).
-    this.showBestTimeLink = false;
+    this.showBestTimeLink = isGuideReady('best-time-to-visit-sri-lanka', safeLang);
 
     this.transloco.load(`common/${safeLang}`).subscribe(() => {
       this.homeLabel = this.transloco.translate('nav.home', {}, 'common') || 'Home';

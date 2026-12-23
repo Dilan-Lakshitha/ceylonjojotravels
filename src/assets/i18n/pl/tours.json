@@ -170,7 +170,7 @@
       "duration": "1 dzień",
       "persons": "1-20 osób",
       "filecode": "ella-day-tour",
-      "overview": "Odkryj piękno Sri Lanki podczas naszej niezapomnianej wycieczki, obejmującej kultowy Most Dziewięciu Łuków w Elli, gdzie możesz podziwiać malowniczy przejazd pociągu. Odwiedź Sierociniec Słoni w Udawalawe, aby z bliska obserwować uratowane słonie. Doświadcz naturalnego piękna wodospadów Ravana, jednego z najbardziej imponujących wodospadów na wyspie. Wejdź na Mały Szczyt Adama, aby zobaczyć zapierające dech w piersiach panoramiczne widoki, oddające istotę górskich terenów Sri Lanki. Zakończ swoją przygodę krótkim przejazdem pociągiem przez malownicze krajobrazy Elli, tworząc trwałe wspomnienia z tej urzekającej podróży. Prywatny samochód z hotelu lub lotniska, przewodnik kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
+      "overview": "Odkryj piękno Sri Lanki podczas naszej niezapomnianej wycieczki, obejmującej kultowy Most Dziewięciu Łuków w Elli, gdzie możesz podziwiać malowniczy przejazd pociągu. Odwiedź Sierociniec Słoni w Udawalawe, aby z bliska obserwować uratowane słonie. Doświadcz naturalnego piękna wodospadów Ravana, jednego z najbardziej imponujących wodospadów na wyspie. Wejdź na Mały Szczyt Adama, aby zobaczyć zapierające dech w piersiach panoramiczne widoki, oddające istotę górskich terenów Sri Lanki. Zakończ swoją przygodę krótkim przejazdem pociągiem przez malownicze krajobrazy Elli, tworząc trwałe wspomnienia z tej urzekającej podróży. Prywatny samochód z hotelu lub lotniska, przewodnik-kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
       "tourType": "Wycieczka jednodniowa",
       "itinerary": [
         {
@@ -232,7 +232,7 @@
       ],
       "includes": [
         "Klimatyzowany pojazd prywatny",
-        "Profesjonalny kierowca mówiący po angielsku",
+        "Kierowca mówiący po angielsku (po polsku na życzenie)",
         "Zakwaterowanie i wyżywienie kierowcy",
         "Odbiór i dowóz",
         "Opłaty za paliwo i parking",
@@ -246,8 +246,8 @@
       ],
       "faq": [
         {
-          "question": "Co jest wliczone w Wycieczka 1 dzień Ella | Prywatny kierowca Sri Lanka?",
-          "answer": "Ta Wycieczka jednodniowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika kierowcę i zwiedzanie z programu na 1 dzień. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
+          "question": "Co jest wliczone w cenę „Wycieczka 1 dzień Ella”?",
+          "answer": "Ta wycieczka jednodniowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika-kierowcę i zwiedzanie z programu na 1 dzień. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
         },
         {
           "question": "Czy to prywatna wycieczka?",
@@ -255,11 +255,11 @@
         },
         {
           "question": "Dla kogo jest ta wycieczka?",
-          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
+          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika-kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
         },
         {
           "question": "Czy mogę dostosować program?",
-          "answer": "Tak. Podaj hotel odbioru, tempo lub must see w Uwagach specjalnych, dopasujemy plan przed wyjazdem."
+          "answer": "Tak. W Uwagach specjalnych podaj hotel odbioru, tempo zwiedzania lub miejsca, które koniecznie chcesz zobaczyć, a dopasujemy plan przed wyjazdem."
         },
         {
           "question": "Jak zarezerwować i zapłacić?",
@@ -282,7 +282,7 @@
       "duration": "1 dzień",
       "persons": "1-20 osób",
       "filecode": "galle-day-tour",
-      "overview": "Ta całodniowa wycieczka z przewodnikiem do Galle oferuje idealne połączenie natury, historii i kultury. Odwiedzisz słynną wylęgarnię żółwi morskich, zwiedzisz historyczny Holenderski Fort Galle, odbędziesz relaksujący rejs łodzią po rzece Bentota i poznasz historię Sri Lanki w Pomniku Tsunami oraz Centrum Kopalni Kamienia Księżycowego. Idealna dla par, rodzin i małych grup poszukujących komfortowej i wzbogacającej wycieczki jednodniowej. Prywatny samochód z hotelu lub lotniska, przewodnik kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
+      "overview": "Ta całodniowa wycieczka z przewodnikiem do Galle oferuje idealne połączenie natury, historii i kultury. Odwiedzisz słynną wylęgarnię żółwi morskich, zwiedzisz historyczny Holenderski Fort Galle, odbędziesz relaksujący rejs łodzią po rzece Bentota i poznasz historię Sri Lanki w Pomniku Tsunami oraz Centrum Kopalni Kamienia Księżycowego. Idealna dla par, rodzin i małych grup poszukujących komfortowej i wzbogacającej wycieczki jednodniowej. Prywatny samochód z hotelu lub lotniska, przewodnik-kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
       "tourType": "Wycieczka jednodniowa",
       "itinerary": [
         {
@@ -345,7 +345,7 @@
       "includes": [
         "Wszystkie opłaty za wstęp do atrakcji",
         "Bilety autostradowe i opłaty parkingowe",
-        "Profesjonalny kierowca mówiący po angielsku",
+        "Kierowca mówiący po angielsku (po polsku na życzenie)",
         "Prywatny, klimatyzowany pojazd"
       ],
       "excludes": [
@@ -354,8 +354,8 @@
       ],
       "faq": [
         {
-          "question": "Co jest wliczone w Wycieczka 1 dzień Galle | Prywatny kierowca Sri Lanka?",
-          "answer": "Ta Wycieczka jednodniowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika kierowcę i zwiedzanie z programu na 1 dzień. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
+          "question": "Co jest wliczone w cenę „Wycieczka 1 dzień Galle”?",
+          "answer": "Ta wycieczka jednodniowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika-kierowcę i zwiedzanie z programu na 1 dzień. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
         },
         {
           "question": "Czy to prywatna wycieczka?",
@@ -363,11 +363,11 @@
         },
         {
           "question": "Dla kogo jest ta wycieczka?",
-          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
+          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika-kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
         },
         {
           "question": "Czy mogę dostosować program?",
-          "answer": "Tak. Podaj hotel odbioru, tempo lub must see w Uwagach specjalnych, dopasujemy plan przed wyjazdem."
+          "answer": "Tak. W Uwagach specjalnych podaj hotel odbioru, tempo zwiedzania lub miejsca, które koniecznie chcesz zobaczyć, a dopasujemy plan przed wyjazdem."
         },
         {
           "question": "Jak zarezerwować i zapłacić?",
@@ -390,7 +390,7 @@
       "duration": "Jeden dzień",
       "persons": "1-20 osób",
       "filecode": "kandy-day-tour",
-      "overview": "Ta jednodniowa wycieczka do Kandy prowadzi przez kulturalną stolicę Sri Lanki. Odwiedź Fundację Millennium Elephant lub Sierociniec Słoni w Pinnawali, zwiedź świętą Świątynię Zęba Buddy, skorzystaj z wizyty w fabryce i na plantacji herbaty, odpocznij nad jeziorem Kandy i przy punkcie widokowym oraz opcjonalnie zatrzymaj się w ogrodzie ziół i przypraw. Idealna dla podróżnych poszukujących kultury, natury i tradycji w ciągu jednego dnia. Prywatny samochód z hotelu lub lotniska, przewodnik kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
+      "overview": "Ta jednodniowa wycieczka do Kandy prowadzi przez kulturalną stolicę Sri Lanki. Odwiedź Fundację Millennium Elephant lub Sierociniec Słoni w Pinnawali, zwiedź świętą Świątynię Zęba Buddy, skorzystaj z wizyty w fabryce i na plantacji herbaty, odpocznij nad jeziorem Kandy i przy punkcie widokowym oraz opcjonalnie zatrzymaj się w ogrodzie ziół i przypraw. Idealna dla podróżnych poszukujących kultury, natury i tradycji w ciągu jednego dnia. Prywatny samochód z hotelu lub lotniska, przewodnik-kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
       "tourType": "Wycieczka jednodniowa",
       "itinerary": [
         {
@@ -410,7 +410,7 @@
             {
               "type": "Wycieczka z przewodnikiem",
               "title": {
-                "title": "Millennium Elephant Foundation / Pinnawala Elephant Orphanage",
+                "title": "Millennium Elephant Foundation / sierociniec słoni w Pinnawali",
                 "icon": "fa-elephant",
                 "color": "#8e44ad"
               },
@@ -463,7 +463,7 @@
       "includes": [
         "Wszystkie opłaty za wstęp do atrakcji",
         "Bilety autostradowe i opłaty parkingowe",
-        "Profesjonalny kierowca mówiący po angielsku",
+        "Kierowca mówiący po angielsku (po polsku na życzenie)",
         "Prywatny, klimatyzowany pojazd"
       ],
       "excludes": [
@@ -472,8 +472,8 @@
       ],
       "faq": [
         {
-          "question": "Co jest wliczone w Wycieczka 1 dzień Kandy | Świątynia Zęba?",
-          "answer": "Ta Wycieczka jednodniowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika kierowcę i zwiedzanie z programu na Jeden dzień. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
+          "question": "Co jest wliczone w cenę „Wycieczka 1 dzień Kandy”?",
+          "answer": "Ta wycieczka jednodniowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika-kierowcę i zwiedzanie z programu na Jeden dzień. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
         },
         {
           "question": "Czy to prywatna wycieczka?",
@@ -481,11 +481,11 @@
         },
         {
           "question": "Dla kogo jest ta wycieczka?",
-          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
+          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika-kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
         },
         {
           "question": "Czy mogę dostosować program?",
-          "answer": "Tak. Podaj hotel odbioru, tempo lub must see w Uwagach specjalnych, dopasujemy plan przed wyjazdem."
+          "answer": "Tak. W Uwagach specjalnych podaj hotel odbioru, tempo zwiedzania lub miejsca, które koniecznie chcesz zobaczyć, a dopasujemy plan przed wyjazdem."
         },
         {
           "question": "Jak zarezerwować i zapłacić?",
@@ -494,7 +494,7 @@
       ],
       "highlights": [
         "Plan wycieczki po Kandy",
-        "Millennium Elephant Foundation / Pinnawala Elephant Orphanage",
+        "Millennium Elephant Foundation / sierociniec słoni w Pinnawali",
         "Świątynia Relikwii Świętego Zęba",
         "Fabryka herbaty i plantacja herbaty",
         "Jezioro Kandy i punkt widokowy",
@@ -509,17 +509,17 @@
       "duration": "Jeden dzień",
       "persons": "1-20 osób",
       "filecode": "sigiriya-day-tour",
-      "overview": "Ta jednodniowa wycieczka do Sigirii oferuje idealne połączenie kultury, przygody i dzikiej przyrody. Rozpocznij od wizyty w Złotej Świątyni Jaskiniowej w Dambulli, a następnie wejdź na Twierdzę Skalną Sigiriya lub Skałę Pidurangala, aby podziwiać zapierające dech w piersiach widoki. Zakończ dzień ekscytującym safari wśród dzikich słoni, dzięki czemu ta wycieczka jest idealna dla miłośników przyrody i historii. Prywatny samochód z hotelu lub lotniska, przewodnik kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
+      "overview": "Ta jednodniowa wycieczka do Sigirii oferuje idealne połączenie kultury, przygody i dzikiej przyrody. Rozpocznij od wizyty w Złotej Świątyni Jaskiniowej w Dambulli, a następnie wejdź na Twierdzę Skalną Sigiriya lub Skałę Pidurangala, aby podziwiać zapierające dech w piersiach widoki. Zakończ dzień ekscytującym safari wśród dzikich słoni, dzięki czemu ta wycieczka jest idealna dla miłośników przyrody i historii. Prywatny samochód z hotelu lub lotniska, przewodnik-kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
       "tourType": "Wycieczka jednodniowa",
       "itinerary": [
         {
           "day": 1,
-          "title": "Plan wycieczki do Sigiriya",
+          "title": "Plan wycieczki do Sigirii",
           "activities": [
             {
               "type": "Wycieczka z przewodnikiem",
               "title": {
-                "title": "Plan wycieczki do Sigiriya",
+                "title": "Plan wycieczki do Sigirii",
                 "icon": "fa-car",
                 "color": "#f39c12"
               },
@@ -572,7 +572,7 @@
       "includes": [
         "Wszystkie opłaty za wstęp do atrakcji (z wyłączeniem wejścia na safari i jeepa)",
         "Bilety autostradowe i opłaty parkingowe",
-        "Profesjonalny kierowca mówiący po angielsku",
+        "Kierowca mówiący po angielsku (po polsku na życzenie)",
         "Prywatny, klimatyzowany pojazd",
         "Obiad"
       ],
@@ -582,8 +582,8 @@
       ],
       "faq": [
         {
-          "question": "Co jest wliczone w Wycieczka Sigiriya | Lwia Skała prywatny kierowca?",
-          "answer": "Ta Wycieczka jednodniowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika kierowcę i zwiedzanie z programu na Jeden dzień. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
+          "question": "Co jest wliczone w cenę „Wycieczka Sigiriya”?",
+          "answer": "Ta wycieczka jednodniowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika-kierowcę i zwiedzanie z programu na Jeden dzień. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
         },
         {
           "question": "Czy to prywatna wycieczka?",
@@ -591,11 +591,11 @@
         },
         {
           "question": "Dla kogo jest ta wycieczka?",
-          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
+          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika-kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
         },
         {
           "question": "Czy mogę dostosować program?",
-          "answer": "Tak. Podaj hotel odbioru, tempo lub must see w Uwagach specjalnych, dopasujemy plan przed wyjazdem."
+          "answer": "Tak. W Uwagach specjalnych podaj hotel odbioru, tempo zwiedzania lub miejsca, które koniecznie chcesz zobaczyć, a dopasujemy plan przed wyjazdem."
         },
         {
           "question": "Jak zarezerwować i zapłacić?",
@@ -603,7 +603,7 @@
         }
       ],
       "highlights": [
-        "Plan wycieczki do Sigiriya",
+        "Plan wycieczki do Sigirii",
         "Świątynia Złotej Jaskini, Dambulla",
         "Świątynia Relikwii Świętego Zęba",
         "Wspinaczka skałkowa Sigiriya lub Pidurangala",
@@ -614,11 +614,11 @@
       "id": "2-day-ella-kandy-private-tour-sri-lanka",
       "slug": "2-dni-ella-kandy",
       "title": "2 dni Ella i Kandy | Prywatny kierowca",
-      "description": "Odkryj dziką przyrodę, malownicze góry i dziedzictwo kulturowe Sri Lanki podczas tej 2 dniowej prywatnej wycieczki kończącej się na lotnisku lub w Twoim hotelu.",
+      "description": "Odkryj dziką przyrodę, malownicze góry i dziedzictwo kulturowe Sri Lanki podczas tej 2-dniowej prywatnej wycieczki kończącej się na lotnisku lub w Twoim hotelu.",
       "duration": "2 dni",
       "persons": "1-20 osób",
       "filecode": "2-day-ella-kandy-private-tour-sri-lanka",
-      "overview": "Przeżyj niezapomnianą 2 dniową podróż przez dziką przyrodę, górskie tereny i kulturalną stolicę Sri Lanki. Pierwszego dnia odwiedź Dom Tranzytowy Słoni w Udawalawe, zanim udasz się do Elli, aby zwiedzić Most Dziewięciu Łuków, Mały Szczyt Adama, Flying Ravana i wodospady Ravana. Drugiego dnia przejedź przez malownicze góry do wodospadów Ramboda i Wieży Ambuluwawa, a następnie odkryj świętą Świątynię Zęba w Kandy oraz Sierociniec Słoni w Pinnawali. Ta prywatna wycieczka kończy się dogodnie na lotnisku lub w Twoim hotelu. Prywatny samochód z hotelu lub lotniska, przewodnik kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
+      "overview": "Przeżyj niezapomnianą 2-dniową podróż przez dziką przyrodę, górskie tereny i kulturalną stolicę Sri Lanki. Pierwszego dnia odwiedź Dom Tranzytowy Słoni w Udawalawe, zanim udasz się do Elli, aby zwiedzić Most Dziewięciu Łuków, Mały Szczyt Adama, Flying Ravana i wodospady Ravana. Drugiego dnia przejedź przez malownicze góry do wodospadów Ramboda i Wieży Ambuluwawa, a następnie odkryj świętą Świątynię Zęba w Kandy oraz Sierociniec Słoni w Pinnawali. Ta prywatna wycieczka kończy się dogodnie na lotnisku lub w Twoim hotelu. Prywatny samochód z hotelu lub lotniska, przewodnik-kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
       "tourType": "Wycieczka objazdowa",
       "itinerary": [
         {
@@ -642,7 +642,7 @@
                 "icon": "fa-train",
                 "color": "#8e44ad"
               },
-              "description": "Odkryj kultowy most Dziewięciu Łuków w Ella, otoczony bujną zielenią i zapierającymi dech w piersiach widokami na wzgórza.",
+              "description": "Odkryj kultowy most Dziewięciu Łuków w Elli, otoczony bujną zielenią i zapierającymi dech w piersiach widokami na wzgórza.",
               "image": "assets/img/2daysTours/5.jpg"
             },
             {
@@ -679,7 +679,7 @@
         },
         {
           "day": 2,
-          "title": "Wycieczka kulturalna po Hill Country i Kandy",
+          "title": "Wycieczka kulturowa po wyżynach i Kandy",
           "activities": [
             {
               "type": "Wizyta w wodospadzie",
@@ -726,7 +726,7 @@
       ],
       "includes": [
         "Klimatyzowany pojazd prywatny",
-        "Profesjonalny kierowca mówiący po angielsku",
+        "Kierowca mówiący po angielsku (po polsku na życzenie)",
         "Zakwaterowanie i wyżywienie kierowcy",
         "Odbiór i transfer lotnisko/hotel",
         "Opłaty za paliwo i parking",
@@ -740,8 +740,8 @@
       ],
       "faq": [
         {
-          "question": "Co jest wliczone w 2 dni Ella i Kandy | Prywatny kierowca?",
-          "answer": "Ta Wycieczka objazdowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika kierowcę i zwiedzanie z programu na 2 dni. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
+          "question": "Co jest wliczone w cenę „2 dni Ella i Kandy”?",
+          "answer": "Ta wycieczka objazdowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika-kierowcę i zwiedzanie z programu na 2 dni. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
         },
         {
           "question": "Czy to prywatna wycieczka?",
@@ -749,11 +749,11 @@
         },
         {
           "question": "Dla kogo jest ta wycieczka?",
-          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
+          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika-kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
         },
         {
           "question": "Czy mogę dostosować program?",
-          "answer": "Tak. Podaj hotel odbioru, tempo lub must see w Uwagach specjalnych, dopasujemy plan przed wyjazdem."
+          "answer": "Tak. W Uwagach specjalnych podaj hotel odbioru, tempo zwiedzania lub miejsca, które koniecznie chcesz zobaczyć, a dopasujemy plan przed wyjazdem."
         },
         {
           "question": "Jak zarezerwować i zapłacić?",
@@ -773,11 +773,11 @@
       "id": "2-day-ella-yala-private-tour-sri-lanka",
       "slug": "2-dni-ella-yala",
       "title": "2 dni Ella i safari Yala | Prywatny kierowca",
-      "description": "Odkryj dziką przyrodę, malownicze góry i ekscytujące safari w Yala podczas tej 2 dniowej prywatnej wycieczki kończącej się na lotnisku lub w Twoim hotelu.",
+      "description": "Odkryj dziką przyrodę, malownicze góry i ekscytujące safari w Yala podczas tej 2-dniowej prywatnej wycieczki kończącej się na lotnisku lub w Twoim hotelu.",
       "duration": "2 dni",
       "persons": "1-20 osób",
       "filecode": "2-day-ella-yala-private-tour-sri-lanka",
-      "overview": "Przeżyj niezapomnianą 2 dniową prywatną podróż przez malownicze górskie tereny i dzikie południe Sri Lanki. Pierwszego dnia zwiedź największe atrakcje Elli, w tym kultowy Most Dziewięciu Łuków, wejdź na Mały Szczyt Adama, skorzystaj z ekscytującej tyrolki Flying Ravana i odwiedź piękne wodospady Ravana przed noclegiem w 4 gwiazdkowym hotelu w Elli. Drugiego dnia wyrusz na ekscytujące safari w Parku Narodowym Yala, gdzie żyje największe na świecie zagęszczenie lampartów, a także słonie, krokodyle i bogate ptactwo. Ta prywatna wycieczka kończy się dogodnie na lotnisku lub w Twoim hotelu. Prywatny samochód z hotelu lub lotniska, przewodnik kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
+      "overview": "Przeżyj niezapomnianą 2-dniową prywatną podróż przez malownicze górskie tereny i dzikie południe Sri Lanki. Pierwszego dnia zwiedź największe atrakcje Elli, w tym kultowy Most Dziewięciu Łuków, wejdź na Mały Szczyt Adama, skorzystaj z ekscytującej tyrolki Flying Ravana i odwiedź piękne wodospady Ravana przed noclegiem w 4-gwiazdkowym hotelu w Elli. Drugiego dnia wyrusz na ekscytujące safari w Parku Narodowym Yala, gdzie żyje największe na świecie zagęszczenie lampartów, a także słonie, krokodyle i bogate ptactwo. Ta prywatna wycieczka kończy się dogodnie na lotnisku lub w Twoim hotelu. Prywatny samochód z hotelu lub lotniska, przewodnik-kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
       "tourType": "Wycieczka objazdowa",
       "itinerary": [
         {
@@ -791,7 +791,7 @@
                 "icon": "fa-train",
                 "color": "#8e44ad"
               },
-              "description": "Odkryj kultowy most Dziewięciu Łuków w Ella, otoczony bujną zielenią i zapierającymi dech w piersiach widokami na wzgórza.",
+              "description": "Odkryj kultowy most Dziewięciu Łuków w Elli, otoczony bujną zielenią i zapierającymi dech w piersiach widokami na wzgórza.",
               "image": "assets/img/2daysTours/5.jpg"
             },
             {
@@ -831,7 +831,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Zakwaterowanie w hotelu Oak Ray Ella Gap lub podobnym, HB Basis",
+              "description": "Zakwaterowanie w hotelu Oak Ray Ella Gap lub podobnym ze śniadaniem i obiadokolacją (HB)",
               "image": "assets/img/7dayschange/nhm6ktdm7nimqwwrgtbm.jpg",
               "extra": [
                 "Hotel 4 gwiazdki (Premium)",
@@ -869,7 +869,7 @@
       ],
       "includes": [
         "Klimatyzowany pojazd prywatny",
-        "Profesjonalny kierowca mówiący po angielsku",
+        "Kierowca mówiący po angielsku (po polsku na życzenie)",
         "Zakwaterowanie i wyżywienie kierowcy",
         "Odbiór i transfer lotnisko/hotel",
         "Opłaty za paliwo i parking",
@@ -883,8 +883,8 @@
       ],
       "faq": [
         {
-          "question": "Co jest wliczone w 2 dni Ella i safari Yala | Prywatny kierowca?",
-          "answer": "Ta Wycieczka objazdowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika kierowcę i zwiedzanie z programu na 2 dni. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
+          "question": "Co jest wliczone w cenę „2 dni Ella i safari Yala”?",
+          "answer": "Ta wycieczka objazdowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika-kierowcę i zwiedzanie z programu na 2 dni. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
         },
         {
           "question": "Czy to prywatna wycieczka?",
@@ -892,11 +892,11 @@
         },
         {
           "question": "Dla kogo jest ta wycieczka?",
-          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
+          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika-kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
         },
         {
           "question": "Czy mogę dostosować program?",
-          "answer": "Tak. Podaj hotel odbioru, tempo lub must see w Uwagach specjalnych, dopasujemy plan przed wyjazdem."
+          "answer": "Tak. W Uwagach specjalnych podaj hotel odbioru, tempo zwiedzania lub miejsca, które koniecznie chcesz zobaczyć, a dopasujemy plan przed wyjazdem."
         },
         {
           "question": "Jak zarezerwować i zapłacić?",
@@ -920,7 +920,7 @@
       "duration": "4 dni",
       "persons": "1-20 osób",
       "filecode": "4-day-sri-lanka-tour",
-      "overview": "Odkryj idealne połączenie kultury, malowniczego piękna, dzikiej przyrody i uroku wybrzeża Sri Lanki podczas tej 4 dniowej prywatnej wycieczki. Odwiedź święte miasto Kandy, przeżyj zapierające dech w piersiach górskie tereny Elli, skorzystaj z ekscytującego safari w Parku Narodowym Yala i zwiedź historyczny Fort Galle przed dowozem na lotnisko. Prywatny samochód z hotelu lub lotniska, przewodnik kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
+      "overview": "Odkryj idealne połączenie kultury, malowniczego piękna, dzikiej przyrody i uroku wybrzeża Sri Lanki podczas tej 4-dniowej prywatnej wycieczki. Odwiedź święte miasto Kandy, przeżyj zapierające dech w piersiach górskie tereny Elli, skorzystaj z ekscytującego safari w Parku Narodowym Yala i zwiedź historyczny Fort Galle przed dowozem na lotnisko. Prywatny samochód z hotelu lub lotniska, przewodnik-kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
       "tourType": "Wycieczka objazdowa",
       "itinerary": [
         {
@@ -984,7 +984,7 @@
         },
         {
           "day": 2,
-          "title": "Kandy, podróż po kraju Ella Hill",
+          "title": "Z Kandy na wyżyny Elli",
           "activities": [
             {
               "type": "Natura",
@@ -1029,7 +1029,7 @@
             {
               "type": "Zakwaterowanie",
               "title": {
-                "title": "Nocleg w hotelu Oak Ray Ella Gap lub podobnym, HB Basis w Ella",
+                "title": "Nocleg w hotelu Oak Ray Ella Gap lub podobnym ze śniadaniem i obiadokolacją (HB) w Ella",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
@@ -1128,7 +1128,7 @@
       ],
       "includes": [
         "Klimatyzowany pojazd prywatny",
-        "Profesjonalny kierowca mówiący po angielsku",
+        "Kierowca mówiący po angielsku (po polsku na życzenie)",
         "Zakwaterowanie z niepełnym wyżywieniem",
         "Odbiór i dowóz z lotniska",
         "Opłaty za paliwo i parking"
@@ -1140,8 +1140,8 @@
       ],
       "faq": [
         {
-          "question": "Co jest wliczone w Wycieczka 4 dni Sri Lanka | Prywatny kierowca?",
-          "answer": "Ta Wycieczka objazdowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika kierowcę i zwiedzanie z programu na 4 dni. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
+          "question": "Co jest wliczone w cenę „Wycieczka 4 dni Sri Lanka”?",
+          "answer": "Ta wycieczka objazdowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika-kierowcę i zwiedzanie z programu na 4 dni. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
         },
         {
           "question": "Czy to prywatna wycieczka?",
@@ -1149,11 +1149,11 @@
         },
         {
           "question": "Dla kogo jest ta wycieczka?",
-          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
+          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika-kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
         },
         {
           "question": "Czy mogę dostosować program?",
-          "answer": "Tak. Podaj hotel odbioru, tempo lub must see w Uwagach specjalnych, dopasujemy plan przed wyjazdem."
+          "answer": "Tak. W Uwagach specjalnych podaj hotel odbioru, tempo zwiedzania lub miejsca, które koniecznie chcesz zobaczyć, a dopasujemy plan przed wyjazdem."
         },
         {
           "question": "Jak zarezerwować i zapłacić?",
@@ -1177,12 +1177,12 @@
       "duration": "5 dni",
       "persons": "1-20 osób",
       "filecode": "5-day-sri-lanka-tour",
-      "overview": "Odkryj najważniejsze atrakcje Sri Lanki podczas tej idealnie zrównoważonej 5 dniowej prywatnej wycieczki objazdowej. Przejedź przez Trójkąt Kulturowy, zwiedź Twierdzę Skalną Sigiriya, przeżyj świętą Świątynię Zęba Buddy w Kandy, przejedź przez zamglone plantacje herbaty w Nuwara Eliya, skorzystaj z ekscytującego safari w Parku Narodowym Udawalawe i odpocznij wzdłuż pięknego południowo-zachodniego wybrzeża. Dzięki prywatnemu transportowi, doświadczonemu anglojęzycznemu kierowcy przewodnikowi i komfortowym opcjom zakwaterowania, ta wycieczka oferuje idealne połączenie kultury, natury, dzikiej przyrody i relaksu, idealne dla par, rodzin i małych grup. Prywatny samochód z hotelu lub lotniska, przewodnik kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
+      "overview": "Odkryj najważniejsze atrakcje Sri Lanki podczas tej idealnie zrównoważonej 5-dniowej prywatnej wycieczki objazdowej. Przejedź przez Trójkąt Kulturowy, zwiedź Twierdzę Skalną Sigiriya, przeżyj świętą Świątynię Zęba Buddy w Kandy, przejedź przez zamglone plantacje herbaty w Nuwara Eliya, skorzystaj z ekscytującego safari w Parku Narodowym Udawalawe i odpocznij wzdłuż pięknego południowo-zachodniego wybrzeża. Dzięki prywatnemu transportowi, doświadczonemu anglojęzycznemu kierowcy-przewodnikowi i komfortowym opcjom zakwaterowania, ta wycieczka oferuje idealne połączenie kultury, natury, dzikiej przyrody i relaksu, idealne dla par, rodzin i małych grup. Prywatny samochód z hotelu lub lotniska, przewodnik-kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
       "tourType": "Wycieczka objazdowa",
       "itinerary": [
         {
           "day": 1,
-          "title": "Z lotniska do Sigiriya, słonie i safari",
+          "title": "Z lotniska do Sigirii, słonie i safari",
           "activities": [
             {
               "type": "Przyjazd",
@@ -1191,7 +1191,7 @@
                 "icon": "fa-plane",
                 "color": "#2c3e50"
               },
-              "description": "Spotkaj się ze swoim profesjonalnym przewodnikiem kierowcy na międzynarodowym lotnisku Bandaranaike i rozpocznij prywatną podróż po Sri Lance w kierunku Trójkąta Kulturowego."
+              "description": "Spotkaj się ze swoim profesjonalnym przewodnikiem-kierowcy na międzynarodowym lotnisku Bandaranaike i rozpocznij prywatną podróż po Sri Lance w kierunku Trójkąta Kulturowego."
             },
             {
               "type": "Doświadczenie dzikiej przyrody",
@@ -1224,7 +1224,7 @@
               "image": "assets/img/5daysTours/c.jpg",
               "extra": [
                 "Śniadanie i kolacja w cenie",
-                "Hotel 3,5 gwiazdkowy"
+                "Hotel 3,5-gwiazdkowy"
               ]
             }
           ]
@@ -1274,7 +1274,7 @@
               "image": "assets/img/5daysTours/25.jpg",
               "extra": [
                 "Śniadanie i kolacja w cenie",
-                "Hotel 4 gwiazdkowy"
+                "Hotel 4-gwiazdkowy"
               ]
             }
           ]
@@ -1324,14 +1324,14 @@
               "image": "assets/img/5daysTours/29.jpg",
               "extra": [
                 "Śniadanie i kolacja w cenie",
-                "Hotel 4 gwiazdkowy"
+                "Hotel 4-gwiazdkowy"
               ]
             }
           ]
         },
         {
           "day": 4,
-          "title": "Nuwara Eliya do Ella, Górska sceneria",
+          "title": "Nuwara Eliya do Elli, Górska sceneria",
           "activities": [
             {
               "type": "Wycieczka z przewodnikiem",
@@ -1360,7 +1360,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Zakwaterowanie w hotelu Oak Ray Ella Gap lub podobnym, HB Basis",
+              "description": "Zakwaterowanie w hotelu Oak Ray Ella Gap lub podobnym ze śniadaniem i obiadokolacją (HB)",
               "image": "assets/img/5daysTours/30.jpg",
               "extra": [
                 "Hotel 4 gwiazdki (Premium)",
@@ -1398,7 +1398,8 @@
       ],
       "includes": [
         "Klimatyzowany pojazd prywatny",
-        "Profesjonalny kierowca mówiący po angielsku",
+        "Kierowca mówiący po angielsku (po polsku na życzenie)",
+        "Zakwaterowanie z wyżywieniem HB (śniadania i kolacje) w hotelach z programu",
         "Odbiór i dowóz na lotnisko",
         "Opłaty za paliwo i parking",
         "Nieograniczony przebieg przez całą wycieczkę"
@@ -1410,8 +1411,8 @@
       ],
       "faq": [
         {
-          "question": "Co jest wliczone w Wycieczka 5 dni Sri Lanka | Prywatny kierowca?",
-          "answer": "Ta Wycieczka objazdowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika kierowcę i zwiedzanie z programu na 5 dni. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
+          "question": "Co jest wliczone w cenę „Wycieczka 5 dni Sri Lanka”?",
+          "answer": "Ta wycieczka objazdowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika-kierowcę i zwiedzanie z programu na 5 dni. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
         },
         {
           "question": "Czy to prywatna wycieczka?",
@@ -1419,11 +1420,11 @@
         },
         {
           "question": "Dla kogo jest ta wycieczka?",
-          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
+          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika-kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
         },
         {
           "question": "Czy mogę dostosować program?",
-          "answer": "Tak. Podaj hotel odbioru, tempo lub must see w Uwagach specjalnych, dopasujemy plan przed wyjazdem."
+          "answer": "Tak. W Uwagach specjalnych podaj hotel odbioru, tempo zwiedzania lub miejsca, które koniecznie chcesz zobaczyć, a dopasujemy plan przed wyjazdem."
         },
         {
           "question": "Jak zarezerwować i zapłacić?",
@@ -1447,7 +1448,7 @@
       "duration": "6 dni",
       "persons": "1-20 osób",
       "filecode": "6-day-sri-lanka-private-tour",
-      "overview": "Jesteśmy tu, aby zorganizować idealne wakacje, o których zawsze marzyłeś na 'Rajskiej Wyspie', Sri Lance. Nasz pakiet podróżny na 6 dni (5 nocy) jest zaplanowany w taki sposób, że obejmiesz nie tylko wszystkie słynne atrakcje, ale także niektóre rzadkie doświadczenia, które są wyjątkowe dla Ceylon Jojo Travels, przy zakwaterowaniu naszych gości w najlepszych hotelach kategorii 4 gwiazdkowej na Sri Lance w opcji ze śniadaniem i obiadokolacją. Safari w Yala, Sigiriya, Most Dziewięciu Łuków w Elli, przejazd pociągiem przez Ellę, Świątynia Zęba Buddy w Kandy, wodospad Ramboda, wejście na Mały Szczyt Adama, Nuwara Eliya, Fort Galle i rejs po rzece Bentota to tylko niektóre z głównych atrakcji, które obejmiesz podczas podróży. Łącznie odwiedzisz 28 atrakcji obejmujących 10 dystryktów Sri Lanki, korzystając z prywatnego transportu. Prywatny samochód z hotelu lub lotniska, przewodnik kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
+      "overview": "Jesteśmy tu, aby zorganizować idealne wakacje, o których zawsze marzyłeś na 'Rajskiej Wyspie', Sri Lance. Nasz pakiet podróżny na 6 dni (5 nocy) jest zaplanowany w taki sposób, że obejmiesz nie tylko wszystkie słynne atrakcje, ale także niektóre rzadkie doświadczenia, które są wyjątkowe dla Ceylon Jojo Travels, przy zakwaterowaniu naszych gości w najlepszych hotelach kategorii 4-gwiazdkowej na Sri Lance w opcji ze śniadaniem i obiadokolacją. Safari w Yala, Sigiriya, Most Dziewięciu Łuków w Elli, przejazd pociągiem przez Ellę, Świątynia Zęba Buddy w Kandy, wodospad Ramboda, wejście na Mały Szczyt Adama, Nuwara Eliya, Fort Galle i rejs po rzece Bentota to tylko niektóre z głównych atrakcji, które obejmiesz podczas podróży. Łącznie odwiedzisz 28 atrakcji obejmujących 10 dystryktów Sri Lanki, korzystając z prywatnego transportu. Prywatny samochód z hotelu lub lotniska, przewodnik-kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
       "tourType": "Wycieczka objazdowa",
       "itinerary": [
         {
@@ -1479,7 +1480,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Zakwaterowanie w hotelu Fresco Water Villa lub podobnym hotelu - HB Basis",
+              "description": "Zakwaterowanie w hotelu Fresco Water Villa lub podobnym hotelu ze śniadaniem i obiadokolacją (HB)",
               "image": "assets/img/7dayschange/f4yqlbw3bjsz3szp3hbq.jpg",
               "extra": [
                 "Hotel 4 gwiazdki (Premium)",
@@ -1510,7 +1511,7 @@
                 "icon": "fa-leaf",
                 "color": "#8e44ad"
               },
-              "description": "Zdobądźmy trochę tradycyjnego doświadczenia wioski na Sri Lance!!! Wizyta w wiosce Hiriwadunna na Sri Lance ukazuje wyluzowany rytm życia małej wioski.",
+              "description": "Zdobądźmy trochę tradycyjnego doświadczenia wioski na Sri Lance! Wizyta w wiosce Hiriwadunna na Sri Lance ukazuje wyluzowany rytm życia małej wioski.",
               "image": "assets/img/5daysTours/36.jpg"
             },
             {
@@ -1560,17 +1561,17 @@
                 "icon": "fa-place-of-worship",
                 "color": "#2980b9"
               },
-              "description": "W końcu odwiedzisz świątynię, w której znajduje się Relikwia Najświętszego Zęba Buddy, która jest jedną z najświętszych świątyń w całym buddyjskim świecie!!!",
+              "description": "W końcu odwiedzisz świątynię, w której znajduje się Relikwia Najświętszego Zęba Buddy, która jest jedną z najświętszych świątyń w całym buddyjskim świecie!",
               "image": "assets/img/7dayschange/f3pqyx8y4gpwmqhzleh0.jpg"
             },
             {
               "type": "Wycieczka z przewodnikiem",
               "title": {
-                "title": "Klub Kandy Lake, pokaz tańca kulturalnego",
+                "title": "Pokaz tańców tradycyjnych w Kandy Lake Club",
                 "icon": "fa-theater-masks",
                 "color": "#8e44ad"
               },
-              "description": "Kulturalny pokaz tańca Kandy Lake Club to stymulujący pokaz sztuki, tańca i dziedzictwa kulturowego Sri Lanki, który jest obowiązkowym punktem programu dla każdego odwiedzającego historyczne miasto Kandy.",
+              "description": "Pokaz tańców tradycyjnych w Kandy Lake Club to stymulujący pokaz sztuki, tańca i dziedzictwa kulturowego Sri Lanki, który jest obowiązkowym punktem programu dla każdego odwiedzającego historyczne miasto Kandy.",
               "image": "assets/img/7dayschange/upxn0ge9htdg20ycpgp6.jpg"
             },
             {
@@ -1586,7 +1587,7 @@
             {
               "type": "Wycieczka z przewodnikiem",
               "title": {
-                "title": "Nalandę Gedige",
+                "title": "Nalanda Gedige",
                 "icon": "fa-landmark",
                 "color": "#16a085"
               },
@@ -1600,7 +1601,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Zakwaterowanie w Hotelu Topaz lub podobnym - HB Basis",
+              "description": "Zakwaterowanie w Hotelu Topaz lub podobnym ze śniadaniem i obiadokolacją (HB)",
               "image": "assets/img/7dayschange/sxapeujg7mpergbd5nic.jpg",
               "extra": [
                 "Hotel 4 gwiazdki (Premium)",
@@ -1680,7 +1681,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Zakwaterowanie w hotelu Oak Ray Ella Gap lub podobnym, HB Basis",
+              "description": "Zakwaterowanie w hotelu Oak Ray Ella Gap lub podobnym ze śniadaniem i obiadokolacją (HB)",
               "image": "assets/img/7dayschange/nhm6ktdm7nimqwwrgtbm.jpg",
               "extra": [
                 "Hotel 4 gwiazdki (Premium)",
@@ -1720,7 +1721,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Zakwaterowanie w hotelu Grand Tamarind Lake lub podobnym, HB Basis",
+              "description": "Zakwaterowanie w hotelu Grand Tamarind Lake lub podobnym ze śniadaniem i obiadokolacją (HB)",
               "image": "assets/img/7dayschange/ipbxv6o0ovr2tfbc6pge.jpg",
               "extra": [
                 "Hotel 5 gwiazdek (luksusowy)",
@@ -1731,7 +1732,7 @@
         },
         {
           "day": 6,
-          "title": "Mirisa i wyjazd",
+          "title": "Mirissa i wyjazd",
           "activities": [
             {
               "type": "Ochrona",
@@ -1766,7 +1767,8 @@
       ],
       "includes": [
         "Klimatyzowany pojazd prywatny",
-        "Profesjonalny kierowca mówiący po angielsku",
+        "Kierowca mówiący po angielsku (po polsku na życzenie)",
+        "Zakwaterowanie z wyżywieniem HB (śniadania i kolacje) w hotelach z programu",
         "Odbiór i dowóz na lotnisko",
         "Opłaty za paliwo i parking",
         "Nieograniczony przebieg przez całą wycieczkę"
@@ -1778,8 +1780,8 @@
       ],
       "faq": [
         {
-          "question": "Co jest wliczone w Wycieczka 6 dni Sri Lanka | Prywatny kierowca?",
-          "answer": "Ta Wycieczka objazdowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika kierowcę i zwiedzanie z programu na 6 dni. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
+          "question": "Co jest wliczone w cenę „Wycieczka 6 dni Sri Lanka”?",
+          "answer": "Ta wycieczka objazdowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika-kierowcę i zwiedzanie z programu na 6 dni. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
         },
         {
           "question": "Czy to prywatna wycieczka?",
@@ -1787,11 +1789,11 @@
         },
         {
           "question": "Dla kogo jest ta wycieczka?",
-          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
+          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika-kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
         },
         {
           "question": "Czy mogę dostosować program?",
-          "answer": "Tak. Podaj hotel odbioru, tempo lub must see w Uwagach specjalnych, dopasujemy plan przed wyjazdem."
+          "answer": "Tak. W Uwagach specjalnych podaj hotel odbioru, tempo zwiedzania lub miejsca, które koniecznie chcesz zobaczyć, a dopasujemy plan przed wyjazdem."
         },
         {
           "question": "Jak zarezerwować i zapłacić?",
@@ -1811,11 +1813,11 @@
       "id": "7-day-sri-lanka-tour",
       "slug": "7-dni-sri-lanka",
       "title": "Wycieczka 7 dni Sri Lanka | Prywatny kierowca, safari i plaża",
-      "description": "Niezapomniana 7 dniowa prywatna wycieczka po Sri Lance obejmująca safari w Wilpattu, Anuradhapurę, Sigirię, Kandy, przygody w Elli i relaksujący pobyt na południowej plaży.",
+      "description": "Niezapomniana 7-dniowa prywatna wycieczka po Sri Lance obejmująca safari w Wilpattu, Anuradhapurę, Sigirię, Kandy, przygody w Elli i relaksujący pobyt na południowej plaży.",
       "duration": "7 dni",
       "persons": "1-20 osób",
       "filecode": "7-day-sri-lanka-tour",
-      "overview": "Odkryj dziką przyrodę, starożytne królestwa, malownicze góry i złote plaże Sri Lanki podczas jednej idealnie zrównoważonej 7 dniowej podróży. Ta wycieczka łączy przygodę na safari, obiekty dziedzictwa UNESCO, górskie krajobrazy, plantacje herbaty, wodospady i relaksujące wrażenia na wybrzeżu, z zakwaterowaniem w opcji ze śniadaniem i obiadokolacją oraz prywatnym transportem. Prywatny samochód z hotelu lub lotniska, przewodnik kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
+      "overview": "Odkryj dziką przyrodę, starożytne królestwa, malownicze góry i złote plaże Sri Lanki podczas jednej idealnie zrównoważonej 7-dniowej podróży. Ta wycieczka łączy przygodę na safari, obiekty dziedzictwa UNESCO, górskie krajobrazy, plantacje herbaty, wodospady i relaksujące wrażenia na wybrzeżu, z zakwaterowaniem w opcji ze śniadaniem i obiadokolacją oraz prywatnym transportem. Prywatny samochód z hotelu lub lotniska, przewodnik-kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
       "tourType": "Wycieczka objazdowa",
       "itinerary": [
         {
@@ -1893,7 +1895,7 @@
               "image": "assets/img/5daysTours/c.jpg",
               "extra": [
                 "Śniadanie i kolacja w cenie",
-                "Hotel 3,5 gwiazdkowy"
+                "Hotel 3,5-gwiazdkowy"
               ]
             }
           ]
@@ -1953,7 +1955,7 @@
               "image": "assets/img/5daysTours/c.jpg",
               "extra": [
                 "Śniadanie i kolacja w cenie",
-                "Hotel 3,5 gwiazdkowy"
+                "Hotel 3,5-gwiazdkowy"
               ]
             }
           ]
@@ -2003,7 +2005,7 @@
               "image": "assets/img/5daysTours/25.jpg",
               "extra": [
                 "Śniadanie i kolacja w cenie",
-                "Hotel 4 gwiazdkowy"
+                "Hotel 4-gwiazdkowy"
               ]
             }
           ]
@@ -2053,7 +2055,7 @@
               "image": "assets/img/5daysTours/xowpqo2nib4z21zdldhp.jpg",
               "extra": [
                 "Śniadanie i kolacja w cenie",
-                "Hotel 4 gwiazdkowy"
+                "Hotel 4-gwiazdkowy"
               ]
             }
           ]
@@ -2095,11 +2097,11 @@
             {
               "type": "Zakwaterowanie",
               "title": {
-                "title": "Hotel Somerset Mirisa",
+                "title": "Hotel Somerset Mirissa",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Zakwaterowanie w hotelu Somerset Mirissa lub podobnym hotelu, HB Basis",
+              "description": "Zakwaterowanie w hotelu Somerset Mirissa lub podobnym hotelu ze śniadaniem i obiadokolacją (HB)",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 gwiazdki (Premium)",
@@ -2139,7 +2141,7 @@
       ],
       "includes": [
         "Klimatyzowany pojazd prywatny",
-        "Profesjonalny kierowca mówiący po angielsku",
+        "Kierowca mówiący po angielsku (po polsku na życzenie)",
         "Zakwaterowanie i wyżywienie kierowcy",
         "Odbiór i dowóz",
         "Opłaty za paliwo i parking",
@@ -2153,8 +2155,8 @@
       ],
       "faq": [
         {
-          "question": "Co jest wliczone w Wycieczka 7 dni Sri Lanka | Prywatny kierowca, safari i plaża?",
-          "answer": "Ta Wycieczka objazdowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika kierowcę i zwiedzanie z programu na 7 dni. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
+          "question": "Co jest wliczone w cenę „Wycieczka 7 dni Sri Lanka”?",
+          "answer": "Ta wycieczka objazdowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika-kierowcę i zwiedzanie z programu na 7 dni. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
         },
         {
           "question": "Czy to prywatna wycieczka?",
@@ -2162,11 +2164,11 @@
         },
         {
           "question": "Dla kogo jest ta wycieczka?",
-          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
+          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika-kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
         },
         {
           "question": "Czy mogę dostosować program?",
-          "answer": "Tak. Podaj hotel odbioru, tempo lub must see w Uwagach specjalnych, dopasujemy plan przed wyjazdem."
+          "answer": "Tak. W Uwagach specjalnych podaj hotel odbioru, tempo zwiedzania lub miejsca, które koniecznie chcesz zobaczyć, a dopasujemy plan przed wyjazdem."
         },
         {
           "question": "Jak zarezerwować i zapłacić?",
@@ -2186,11 +2188,11 @@
       "id": "8-day-sri-lanka-private-tour",
       "slug": "8-dni-prywatny-sri-lanka",
       "title": "Wycieczka 8 dni Sri Lanka | Prywatny kierowca",
-      "description": "Niezapomniana 8 dniowa prywatna wycieczka po Sri Lance obejmująca safari w Wilpattu, Anuradhapurę, Sigirię, Kandy, przygody w Elli i relaksujący pobyt na południowej plaży.",
+      "description": "Niezapomniana 8-dniowa prywatna wycieczka po Sri Lance obejmująca safari w Wilpattu, Anuradhapurę, Sigirię, Kandy, przygody w Elli i relaksujący pobyt na południowej plaży.",
       "duration": "8 dni",
       "persons": "1-20 osób",
       "filecode": "8-day-sri-lanka-private-tour",
-      "overview": "Odkryj dziką przyrodę, starożytne królestwa, malownicze góry i złote plaże Sri Lanki podczas jednej idealnie zrównoważonej 8 dniowej podróży. Ta wycieczka łączy przygodę na safari, obiekty dziedzictwa UNESCO, górskie krajobrazy, plantacje herbaty, wodospady i relaksujące wrażenia na wybrzeżu, z zakwaterowaniem w opcji ze śniadaniem i obiadokolacją oraz prywatnym transportem. Prywatny samochód z hotelu lub lotniska, przewodnik kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
+      "overview": "Odkryj dziką przyrodę, starożytne królestwa, malownicze góry i złote plaże Sri Lanki podczas jednej idealnie zrównoważonej 8-dniowej podróży. Ta wycieczka łączy przygodę na safari, obiekty dziedzictwa UNESCO, górskie krajobrazy, plantacje herbaty, wodospady i relaksujące wrażenia na wybrzeżu, z zakwaterowaniem w opcji ze śniadaniem i obiadokolacją oraz prywatnym transportem. Prywatny samochód z hotelu lub lotniska, przewodnik-kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
       "tourType": "Wycieczka objazdowa",
       "itinerary": [
         {
@@ -2268,7 +2270,7 @@
               "image": "assets/img/5daysTours/c.jpg",
               "extra": [
                 "Śniadanie i kolacja w cenie",
-                "Hotel 3,5 gwiazdkowy"
+                "Hotel 3,5-gwiazdkowy"
               ]
             }
           ]
@@ -2328,7 +2330,7 @@
               "image": "assets/img/5daysTours/c.jpg",
               "extra": [
                 "Śniadanie i kolacja w cenie",
-                "Hotel 3,5 gwiazdkowy"
+                "Hotel 3,5-gwiazdkowy"
               ]
             }
           ]
@@ -2378,7 +2380,7 @@
               "image": "assets/img/5daysTours/25.jpg",
               "extra": [
                 "Śniadanie i kolacja w cenie",
-                "Hotel 4 gwiazdkowy"
+                "Hotel 4-gwiazdkowy"
               ]
             }
           ]
@@ -2418,7 +2420,7 @@
               "image": "assets/img/5daysTours/xowpqo2nib4z21zdldhp.jpg",
               "extra": [
                 "Śniadanie i kolacja w cenie",
-                "Hotel 4 gwiazdkowy"
+                "Hotel 4-gwiazdkowy"
               ]
             }
           ]
@@ -2450,11 +2452,11 @@
             {
               "type": "Zakwaterowanie",
               "title": {
-                "title": "Hotel Somerset Mirisa",
+                "title": "Hotel Somerset Mirissa",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Zakwaterowanie w hotelu Somerset Mirissa lub podobnym hotelu, HB Basis",
+              "description": "Zakwaterowanie w hotelu Somerset Mirissa lub podobnym hotelu ze śniadaniem i obiadokolacją (HB)",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 gwiazdki (Premium)",
@@ -2482,11 +2484,11 @@
             {
               "type": "Zakwaterowanie",
               "title": {
-                "title": "Hotel Somerset Mirisa",
+                "title": "Hotel Somerset Mirissa",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Zakwaterowanie w hotelu Somerset Mirissa lub podobnym hotelu, HB Basis",
+              "description": "Zakwaterowanie w hotelu Somerset Mirissa lub podobnym hotelu ze śniadaniem i obiadokolacją (HB)",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 gwiazdki (Premium)",
@@ -2526,7 +2528,7 @@
       ],
       "includes": [
         "Klimatyzowany pojazd prywatny",
-        "Profesjonalny kierowca mówiący po angielsku",
+        "Kierowca mówiący po angielsku (po polsku na życzenie)",
         "Zakwaterowanie z niepełnym wyżywieniem (7 nocy)",
         "Opłaty za paliwo i parking",
         "Odbiór i dowóz z lotniska"
@@ -2538,8 +2540,8 @@
       ],
       "faq": [
         {
-          "question": "Co jest wliczone w Wycieczka 8 dni Sri Lanka | Prywatny kierowca?",
-          "answer": "Ta Wycieczka objazdowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika kierowcę i zwiedzanie z programu na 8 dni. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
+          "question": "Co jest wliczone w cenę „Wycieczka 8 dni Sri Lanka”?",
+          "answer": "Ta wycieczka objazdowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika-kierowcę i zwiedzanie z programu na 8 dni. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
         },
         {
           "question": "Czy to prywatna wycieczka?",
@@ -2547,11 +2549,11 @@
         },
         {
           "question": "Dla kogo jest ta wycieczka?",
-          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
+          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika-kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
         },
         {
           "question": "Czy mogę dostosować program?",
-          "answer": "Tak. Podaj hotel odbioru, tempo lub must see w Uwagach specjalnych, dopasujemy plan przed wyjazdem."
+          "answer": "Tak. W Uwagach specjalnych podaj hotel odbioru, tempo zwiedzania lub miejsca, które koniecznie chcesz zobaczyć, a dopasujemy plan przed wyjazdem."
         },
         {
           "question": "Jak zarezerwować i zapłacić?",
@@ -2571,11 +2573,11 @@
       "id": "10-day-sri-lanka-tour",
       "slug": "10-dni-sri-lanka",
       "title": "Wycieczka 10 dni Sri Lanka | Prywatny kierowca",
-      "description": "Niezapomniana 10 dniowa prywatna wycieczka po Sri Lance obejmująca safari w Wilpattu, Anuradhapurę, Sigirię, Kandy, przygody w Elli i relaksujący pobyt na południowej plaży.",
+      "description": "Niezapomniana 10-dniowa prywatna wycieczka po Sri Lance obejmująca safari w Wilpattu, Anuradhapurę, Sigirię, Kandy, przygody w Elli i relaksujący pobyt na południowej plaży.",
       "duration": "10 dni",
       "persons": "1-20 osób",
       "filecode": "10-day-sri-lanka-tour",
-      "overview": "Odkryj dziką przyrodę, starożytne królestwa, malownicze góry i złote plaże Sri Lanki podczas jednej idealnie zrównoważonej 10 dniowej podróży. Ta wycieczka łączy przygodę na safari, obiekty dziedzictwa UNESCO, górskie krajobrazy, plantacje herbaty, wodospady i relaksujące wrażenia na wybrzeżu, z zakwaterowaniem w opcji ze śniadaniem i obiadokolacją oraz prywatnym transportem. Prywatny samochód z hotelu lub lotniska, przewodnik kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
+      "overview": "Odkryj dziką przyrodę, starożytne królestwa, malownicze góry i złote plaże Sri Lanki podczas jednej idealnie zrównoważonej 10-dniowej podróży. Ta wycieczka łączy przygodę na safari, obiekty dziedzictwa UNESCO, górskie krajobrazy, plantacje herbaty, wodospady i relaksujące wrażenia na wybrzeżu, z zakwaterowaniem w opcji ze śniadaniem i obiadokolacją oraz prywatnym transportem. Prywatny samochód z hotelu lub lotniska, przewodnik-kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
       "tourType": "Wycieczka objazdowa",
       "itinerary": [
         {
@@ -2653,7 +2655,7 @@
               "image": "assets/img/5daysTours/c.jpg",
               "extra": [
                 "Śniadanie i kolacja w cenie",
-                "Hotel 4 gwiazdkowy"
+                "Hotel 4-gwiazdkowy"
               ]
             }
           ]
@@ -2713,7 +2715,7 @@
               "image": "assets/img/5daysTours/c.jpg",
               "extra": [
                 "Śniadanie i kolacja w cenie",
-                "Hotel 4 gwiazdkowy"
+                "Hotel 4-gwiazdkowy"
               ]
             }
           ]
@@ -2797,11 +2799,11 @@
             {
               "type": "Zakwaterowanie",
               "title": {
-                "title": "Hotel Oak Ray Ella Gap (lub podobny) - podstawa HB",
+                "title": "Hotel Oak Ray Ella Gap (lub podobny), podstawa HB",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Nocleg w hotelu Oak Ray Ella Gap (lub podobnym), HB Basis.",
+              "description": "Nocleg w hotelu Oak Ray Ella Gap (lub podobnym) ze śniadaniem i obiadokolacją (HB).",
               "image": "assets/img/5daysTours/xowpqo2nib4z21zdldhp.jpg",
               "extra": [
                 "Hotel 4 gwiazdki (Premium)",
@@ -2839,11 +2841,11 @@
             {
               "type": "Zakwaterowanie",
               "title": {
-                "title": "Hotel Somerset Mirisa",
+                "title": "Hotel Somerset Mirissa",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Zakwaterowanie w hotelu Somerset Mirissa lub podobnym hotelu, HB Basis",
+              "description": "Zakwaterowanie w hotelu Somerset Mirissa lub podobnym hotelu ze śniadaniem i obiadokolacją (HB)",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 gwiazdki (Premium)",
@@ -2871,11 +2873,11 @@
             {
               "type": "Zakwaterowanie",
               "title": {
-                "title": "Hotel Somerset Mirisa",
+                "title": "Hotel Somerset Mirissa",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Zakwaterowanie w hotelu Somerset Mirissa lub podobnym hotelu, HB Basis",
+              "description": "Zakwaterowanie w hotelu Somerset Mirissa lub podobnym hotelu ze śniadaniem i obiadokolacją (HB)",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 gwiazdki (Premium)",
@@ -2903,11 +2905,11 @@
             {
               "type": "Zakwaterowanie",
               "title": {
-                "title": "Hotel Somerset Mirisa",
+                "title": "Hotel Somerset Mirissa",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Zakwaterowanie w hotelu Somerset Mirissa lub podobnym hotelu, HB Basis",
+              "description": "Zakwaterowanie w hotelu Somerset Mirissa lub podobnym hotelu ze śniadaniem i obiadokolacją (HB)",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hotel 4 gwiazdki (Premium)",
@@ -2955,11 +2957,11 @@
             {
               "type": "Zakwaterowanie",
               "title": {
-                "title": "Kamili Beach Resort (lub podobny) - podstawa HB",
+                "title": "Kamili Beach Resort (lub podobny), podstawa HB",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Nocleg w Kamili Beach Resort (lub podobnym) - HB Basis.",
+              "description": "Nocleg w Kamili Beach Resort (lub podobnym) ze śniadaniem i obiadokolacją (HB).",
               "image": "assets/img/5daysTours/46.jpg",
               "extra": [
                 "Hotel 4 gwiazdki (Premium)",
@@ -2997,7 +2999,7 @@
             {
               "type": "Wycieczka z przewodnikiem",
               "title": {
-                "title": "Świątynia Gangaramaja",
+                "title": "Świątynia Gangaramaya",
                 "icon": "fa-landmark",
                 "color": "#FFD700"
               },
@@ -3039,7 +3041,7 @@
       ],
       "includes": [
         "Klimatyzowany pojazd prywatny",
-        "Profesjonalny kierowca mówiący po angielsku",
+        "Kierowca mówiący po angielsku (po polsku na życzenie)",
         "Zakwaterowanie z niepełnym wyżywieniem (7 nocy)",
         "Opłaty za paliwo i parking",
         "Odbiór i dowóz z lotniska"
@@ -3051,8 +3053,8 @@
       ],
       "faq": [
         {
-          "question": "Co jest wliczone w Wycieczka 10 dni Sri Lanka | Prywatny kierowca?",
-          "answer": "Ta Wycieczka objazdowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika kierowcę i zwiedzanie z programu na 10 dni. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
+          "question": "Co jest wliczone w cenę „Wycieczka 10 dni Sri Lanka”?",
+          "answer": "Ta wycieczka objazdowa zwykle obejmuje prywatny klimatyzowany transport, doświadczonego przewodnika-kierowcę i zwiedzanie z programu na 10 dni. Kategoria hotelu i posiłki są w sekcji Noclegi i W cenie."
         },
         {
           "question": "Czy to prywatna wycieczka?",
@@ -3060,11 +3062,11 @@
         },
         {
           "question": "Dla kogo jest ta wycieczka?",
-          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
+          "answer": "Dla par, rodzin i małych grup, które chcą prywatnego przewodnika-kierowcę, elastyczne godziny i jasny plan dnia bez dużego autokaru."
         },
         {
           "question": "Czy mogę dostosować program?",
-          "answer": "Tak. Podaj hotel odbioru, tempo lub must see w Uwagach specjalnych, dopasujemy plan przed wyjazdem."
+          "answer": "Tak. W Uwagach specjalnych podaj hotel odbioru, tempo zwiedzania lub miejsca, które koniecznie chcesz zobaczyć, a dopasujemy plan przed wyjazdem."
         },
         {
           "question": "Jak zarezerwować i zapłacić?",

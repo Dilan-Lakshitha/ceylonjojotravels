@@ -170,7 +170,7 @@
       "duration": "un jour",
       "persons": "1-20 personnes",
       "filecode": "ella-day-tour",
-      "overview": "Découvrez la beauté du Sri Lanka avec notre circuit inoubliable, mettant en vedette l'emblématique pont aux neuf arches d'Ella, où vous pourrez admirer le passage pittoresque du train. Visitez l'orphelinat des éléphants d'Udawalawe pour observer de près les éléphants secourus. Découvrez la splendeur naturelle des chutes de Ravana, l'une des cascades les plus impressionnantes de l'île. Grimpez au Petit pic d'Adam pour des vues panoramiques époustouflantes, capturant l'essence des hautes terres du Sri Lanka. Terminez votre aventure par un petit trajet en train à travers les paysages pittoresques d'Ella, créant des souvenirs impérissables de ce voyage enchanteur. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur guide francophone ou anglophone, et paiement sur place au Sri Lanka après confirmation.",
+      "overview": "Découvrez la beauté du Sri Lanka avec notre circuit inoubliable, mettant en vedette l'emblématique pont aux neuf arches d'Ella, où vous pourrez admirer le passage pittoresque du train. Visitez l'orphelinat des éléphants d'Udawalawe pour observer de près les éléphants secourus. Découvrez la splendeur naturelle des chutes de Ravana, l'une des cascades les plus impressionnantes de l'île. Grimpez au Petit pic d'Adam pour des vues panoramiques époustouflantes, capturant l'essence des hautes terres du Sri Lanka. Terminez votre aventure par un petit trajet en train à travers les paysages pittoresques d'Ella, créant des souvenirs impérissables de ce voyage enchanteur. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur-guide anglophone, et paiement sur place au Sri Lanka après confirmation.",
       "tourType": "Excursion d'une journée",
       "itinerary": [
         {
@@ -220,7 +220,7 @@
             {
               "type": "Visite guidée",
               "title": {
-                "title": "orphelinat des éléphants d'udawalawa",
+                "title": "Orphelinat des éléphants d’Udawalawe",
                 "icon": "fa-elephant",
                 "color": "#8e44ad"
               },
@@ -246,8 +246,8 @@
       ],
       "faq": [
         {
-          "question": "Qu’est-ce qui est inclus dans Excursion Ella 1 jour | Chauffeur privé Sri Lanka ?",
-          "answer": "Ce Excursion d'une journée comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour un jour. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
+          "question": "Qu’est-ce qui est inclus dans « Excursion Ella 1 jour » ?",
+          "answer": "Cette excursion d’une journée comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour un jour. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
         },
         {
           "question": "Est-ce un circuit privé ?",
@@ -271,7 +271,7 @@
         "Voyages en train à Ella",
         "Petit pic Adams",
         "Cascade de Ravana",
-        "orphelinat des éléphants d'udawalawa"
+        "Orphelinat des éléphants d’Udawalawe"
       ]
     },
     "galle-day-tour": {
@@ -282,7 +282,7 @@
       "duration": "un jour",
       "persons": "1-20 personnes",
       "filecode": "galle-day-tour",
-      "overview": "Cette excursion guidée d'une journée à Galle offre un mélange parfait de nature, d'histoire et de culture. Vous visiterez la célèbre écloserie de tortues de mer, explorerez le fort hollandais historique de Galle, profiterez d'une balade relaxante en bateau sur la rivière Bentota et découvrirez l'histoire du Sri Lanka au mémorial du tsunami et au centre de la mine de pierres de lune. Idéal pour les couples, les familles et les petits groupes en quête d'une excursion confortable et enrichissante. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur guide francophone ou anglophone, et paiement sur place au Sri Lanka après confirmation.",
+      "overview": "Cette excursion guidée d'une journée à Galle offre un mélange parfait de nature, d'histoire et de culture. Vous visiterez la célèbre écloserie de tortues de mer, explorerez le fort hollandais historique de Galle, profiterez d'une balade relaxante en bateau sur la rivière Bentota et découvrirez l'histoire du Sri Lanka au mémorial du tsunami et au centre de la mine de pierres de lune. Idéal pour les couples, les familles et les petits groupes en quête d'une excursion confortable et enrichissante. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur-guide anglophone, et paiement sur place au Sri Lanka après confirmation.",
       "tourType": "Excursion d'une journée",
       "itinerary": [
         {
@@ -354,8 +354,8 @@
       ],
       "faq": [
         {
-          "question": "Qu’est-ce qui est inclus dans Excursion Galle 1 jour | Chauffeur privé Sri Lanka ?",
-          "answer": "Ce Excursion d'une journée comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour un jour. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
+          "question": "Qu’est-ce qui est inclus dans « Excursion Galle 1 jour » ?",
+          "answer": "Cette excursion d’une journée comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour un jour. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
         },
         {
           "question": "Est-ce un circuit privé ?",
@@ -390,7 +390,7 @@
       "duration": "Un jour",
       "persons": "1-20 personnes",
       "filecode": "kandy-day-tour",
-      "overview": "Cette excursion d'une journée à Kandy vous fait découvrir la capitale culturelle du Sri Lanka. Visitez la Fondation Millennium Elephant ou l'orphelinat des éléphants de Pinnawala, explorez le sacré Temple de la Dent, profitez d'une usine et d'une plantation de thé, détendez-vous au bord du lac de Kandy et faites éventuellement une halte dans un jardin d'herbes et d'épices. Parfait pour les voyageurs en quête de culture, de nature et de tradition en une seule journée. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur guide francophone ou anglophone, et paiement sur place au Sri Lanka après confirmation.",
+      "overview": "Cette excursion d'une journée à Kandy vous fait découvrir la capitale culturelle du Sri Lanka. Visitez la Fondation Millennium Elephant ou l'orphelinat des éléphants de Pinnawala, explorez le sacré Temple de la Dent, profitez d'une usine et d'une plantation de thé, détendez-vous au bord du lac de Kandy et faites éventuellement une halte dans un jardin d'herbes et d'épices. Parfait pour les voyageurs en quête de culture, de nature et de tradition en une seule journée. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur-guide anglophone, et paiement sur place au Sri Lanka après confirmation.",
       "tourType": "Excursion d'une journée",
       "itinerary": [
         {
@@ -410,7 +410,7 @@
             {
               "type": "Visite guidée",
               "title": {
-                "title": "Millennium Elephant Foundation / Pinnawala Elephant Orphanage",
+                "title": "Millennium Elephant Foundation / orphelinat des éléphants de Pinnawala",
                 "icon": "fa-elephant",
                 "color": "#8e44ad"
               },
@@ -472,8 +472,8 @@
       ],
       "faq": [
         {
-          "question": "Qu’est-ce qui est inclus dans Excursion Kandy 1 jour | Temple de la Dent ?",
-          "answer": "Ce Excursion d'une journée comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour Un jour. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
+          "question": "Qu’est-ce qui est inclus dans « Excursion Kandy 1 jour » ?",
+          "answer": "Cette excursion d’une journée comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour Un jour. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
         },
         {
           "question": "Est-ce un circuit privé ?",
@@ -494,7 +494,7 @@
       ],
       "highlights": [
         "Itinéraire d'une journée à Kandy",
-        "Millennium Elephant Foundation / Pinnawala Elephant Orphanage",
+        "Millennium Elephant Foundation / orphelinat des éléphants de Pinnawala",
         "Temple de la Relique de la Dent Sacrée",
         "Usine de thé et plantation de thé",
         "Lac de Kandy et point de vue",
@@ -509,7 +509,7 @@
       "duration": "Un jour",
       "persons": "1-20 personnes",
       "filecode": "sigiriya-day-tour",
-      "overview": "Cette excursion d'une journée à Sigiriya offre un mélange parfait de culture, d'aventure et de faune sauvage. Commencez par le Temple d'Or de la grotte de Dambulla, suivi de l'ascension du rocher forteresse de Sigiriya ou du rocher de Pidurangala pour des vues à couper le souffle. Terminez la journée par un passionnant safari d'éléphants sauvages, idéal pour les amoureux de la nature et de l'histoire. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur guide francophone ou anglophone, et paiement sur place au Sri Lanka après confirmation.",
+      "overview": "Cette excursion d'une journée à Sigiriya offre un mélange parfait de culture, d'aventure et de faune sauvage. Commencez par le Temple d'Or de la grotte de Dambulla, suivi de l'ascension du rocher forteresse de Sigiriya ou du rocher de Pidurangala pour des vues à couper le souffle. Terminez la journée par un passionnant safari d'éléphants sauvages, idéal pour les amoureux de la nature et de l'histoire. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur-guide anglophone, et paiement sur place au Sri Lanka après confirmation.",
       "tourType": "Excursion d'une journée",
       "itinerary": [
         {
@@ -582,8 +582,8 @@
       ],
       "faq": [
         {
-          "question": "Qu’est-ce qui est inclus dans Excursion Sigiriya | Rocher du Lion chauffeur privé ?",
-          "answer": "Ce Excursion d'une journée comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour Un jour. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
+          "question": "Qu’est-ce qui est inclus dans « Excursion Sigiriya » ?",
+          "answer": "Cette excursion d’une journée comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour Un jour. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
         },
         {
           "question": "Est-ce un circuit privé ?",
@@ -618,7 +618,7 @@
       "duration": "2 jours",
       "persons": "1-20 personnes",
       "filecode": "2-day-ella-kandy-private-tour-sri-lanka",
-      "overview": "Vivez un voyage inoubliable de 2 jours à travers la faune, les montagnes et la capitale culturelle du Sri Lanka. Le premier jour, visitez le centre de transit des éléphants d'Udawalawe avant de rejoindre Ella pour explorer le pont aux neuf arches, le Petit pic d'Adam, le Flying Ravana et les chutes de Ravana. Le deuxième jour, traversez les collines jusqu'aux chutes de Ramboda et à la tour d'Ambuluwawa avant de découvrir le sacré Temple de la Dent à Kandy et l'orphelinat des éléphants de Pinnawala. Ce circuit privé se termine à l'aéroport ou à votre hôtel. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur guide francophone ou anglophone, et paiement sur place au Sri Lanka après confirmation.",
+      "overview": "Vivez un voyage inoubliable de 2 jours à travers la faune, les montagnes et la capitale culturelle du Sri Lanka. Le premier jour, visitez le centre de transit des éléphants d'Udawalawe avant de rejoindre Ella pour explorer le pont aux neuf arches, le Petit pic d'Adam, le Flying Ravana et les chutes de Ravana. Le deuxième jour, traversez les collines jusqu'aux chutes de Ramboda et à la tour d'Ambuluwawa avant de découvrir le sacré Temple de la Dent à Kandy et l'orphelinat des éléphants de Pinnawala. Ce circuit privé se termine à l'aéroport ou à votre hôtel. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur-guide anglophone, et paiement sur place au Sri Lanka après confirmation.",
       "tourType": "Circuit privé",
       "itinerary": [
         {
@@ -740,8 +740,8 @@
       ],
       "faq": [
         {
-          "question": "Qu’est-ce qui est inclus dans Circuit 2 jours Ella & Kandy | Chauffeur privé ?",
-          "answer": "Ce Circuit privé comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour 2 jours. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
+          "question": "Qu’est-ce qui est inclus dans « Circuit 2 jours Ella & Kandy » ?",
+          "answer": "Ce circuit privé comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour 2 jours. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
         },
         {
           "question": "Est-ce un circuit privé ?",
@@ -777,7 +777,7 @@
       "duration": "2 jours",
       "persons": "1-20 personnes",
       "filecode": "2-day-ella-yala-private-tour-sri-lanka",
-      "overview": "Vivez un voyage inoubliable de 2 jours combinant les montagnes pittoresques d'Ella et l'aventure sauvage du parc national de Yala. Le premier jour, explorez Ella : le pont aux neuf arches, le Petit pic d'Adam, la tyrolienne Flying Ravana et les chutes de Ravana, avant une nuit dans un hôtel 4 étoiles. Le deuxième jour, partez pour un safari passionnant dans le parc national de Yala, réputé pour la plus forte concentration de léopards au monde, ainsi que des éléphants, des crocodiles et une faune variée. Ce circuit privé se termine à l'aéroport ou à votre hôtel. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur guide francophone ou anglophone, et paiement sur place au Sri Lanka après confirmation.",
+      "overview": "Vivez un voyage inoubliable de 2 jours combinant les montagnes pittoresques d'Ella et l'aventure sauvage du parc national de Yala. Le premier jour, explorez Ella : le pont aux neuf arches, le Petit pic d'Adam, la tyrolienne Flying Ravana et les chutes de Ravana, avant une nuit dans un hôtel 4 étoiles. Le deuxième jour, partez pour un safari passionnant dans le parc national de Yala, réputé pour la plus forte concentration de léopards au monde, ainsi que des éléphants, des crocodiles et une faune variée. Ce circuit privé se termine à l'aéroport ou à votre hôtel. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur-guide anglophone, et paiement sur place au Sri Lanka après confirmation.",
       "tourType": "Circuit privé",
       "itinerary": [
         {
@@ -831,7 +831,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Hébergement à l'hôtel Oak Ray Ella Gap ou similaire - Base HB",
+              "description": "Hébergement à l'hôtel Oak Ray Ella Gap ou similaire, base HB",
               "image": "assets/img/7dayschange/nhm6ktdm7nimqwwrgtbm.jpg",
               "extra": [
                 "Hôtel 4 étoiles (Premium)",
@@ -883,8 +883,8 @@
       ],
       "faq": [
         {
-          "question": "Qu’est-ce qui est inclus dans Circuit 2 jours Ella & safari Yala | Chauffeur privé ?",
-          "answer": "Ce Circuit privé comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour 2 jours. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
+          "question": "Qu’est-ce qui est inclus dans « Circuit 2 jours Ella & safari Yala » ?",
+          "answer": "Ce circuit privé comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour 2 jours. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
         },
         {
           "question": "Est-ce un circuit privé ?",
@@ -920,7 +920,7 @@
       "duration": "4 jours",
       "persons": "1-20 personnes",
       "filecode": "4-day-sri-lanka-tour",
-      "overview": "Découvrez la combinaison parfaite de culture, de paysages, de faune et de charme côtier du Sri Lanka lors de ce circuit privé de 4 jours. Visitez la ville sacrée de Kandy, découvrez les montagnes d'Ella, profitez d'un safari palpitant dans le parc national de Yala et explorez le fort historique de Galle avant votre transfert à l'aéroport. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur guide francophone ou anglophone, et paiement sur place au Sri Lanka après confirmation.",
+      "overview": "Découvrez la combinaison parfaite de culture, de paysages, de faune et de charme côtier du Sri Lanka lors de ce circuit privé de 4 jours. Visitez la ville sacrée de Kandy, découvrez les montagnes d'Ella, profitez d'un safari palpitant dans le parc national de Yala et explorez le fort historique de Galle avant votre transfert à l'aéroport. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur-guide anglophone, et paiement sur place au Sri Lanka après confirmation.",
       "tourType": "Circuit privé",
       "itinerary": [
         {
@@ -954,7 +954,7 @@
                 "icon": "fa-theater-masks",
                 "color": "#e74c3c"
               },
-              "description": "Profitez d'un spectacle de danse traditionnelle kandyane comprenant des marches sur le feu, des tambours et des costumes culturels vibrants.",
+              "description": "Profitez d'un spectacle de danse traditionnelle kandyenne comprenant des marches sur le feu, des tambours et des costumes culturels vibrants.",
               "image": "assets/img/5daysTours/fifyrnqt5tvouhpgh6kk.jpg"
             },
             {
@@ -984,7 +984,7 @@
         },
         {
           "day": 2,
-          "title": "Kandy - Voyage dans le pays d'Ella Hill",
+          "title": "De Kandy aux hautes terres d’Ella",
           "activities": [
             {
               "type": "Nature",
@@ -1029,7 +1029,7 @@
             {
               "type": "Hébergement",
               "title": {
-                "title": "Nuitée à l'hôtel Oak Ray Ella Gap ou similaire - Base HB à Ella",
+                "title": "Nuitée à l'hôtel Oak Ray Ella Gap ou similaire, base HB à Ella",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
@@ -1140,8 +1140,8 @@
       ],
       "faq": [
         {
-          "question": "Qu’est-ce qui est inclus dans Circuit Sri Lanka 4 jours | Chauffeur privé ?",
-          "answer": "Ce Circuit privé comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour 4 jours. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
+          "question": "Qu’est-ce qui est inclus dans « Circuit Sri Lanka 4 jours » ?",
+          "answer": "Ce circuit privé comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour 4 jours. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
         },
         {
           "question": "Est-ce un circuit privé ?",
@@ -1177,7 +1177,7 @@
       "duration": "5 jours",
       "persons": "1-20 personnes",
       "filecode": "5-day-sri-lanka-tour",
-      "overview": "Découvrez les points forts du Sri Lanka lors de ce circuit privé de 5 jours parfaitement équilibré. Traversez le Triangle culturel, explorez le rocher forteresse de Sigiriya, découvrez le sacré Temple de la Dent à Kandy, parcourez les plantations de thé brumeuses de Nuwara Eliya, profitez d'un passionnant safari dans le parc national d'Udawalawe et détendez-vous le long de la magnifique côte sud-ouest. Avec un transport privé, un chauffeur guide anglophone expérimenté et des options d'hébergement confortables, ce circuit offre la combinaison idéale de culture, de nature, de faune et de détente, parfait pour les couples, les familles et les petits groupes. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur guide francophone ou anglophone, et paiement sur place au Sri Lanka après confirmation.",
+      "overview": "Découvrez les points forts du Sri Lanka lors de ce circuit privé de 5 jours parfaitement équilibré. Traversez le Triangle culturel, explorez le rocher forteresse de Sigiriya, découvrez le sacré Temple de la Dent à Kandy, parcourez les plantations de thé brumeuses de Nuwara Eliya, profitez d'un passionnant safari dans le parc national d'Udawalawe et détendez-vous le long de la magnifique côte sud-ouest. Avec un transport privé, un chauffeur guide anglophone expérimenté et des options d'hébergement confortables, ce circuit offre la combinaison idéale de culture, de nature, de faune et de détente, parfait pour les couples, les familles et les petits groupes. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur-guide anglophone, et paiement sur place au Sri Lanka après confirmation.",
       "tourType": "Circuit privé",
       "itinerary": [
         {
@@ -1360,7 +1360,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Hébergement à l'hôtel Oak Ray Ella Gap ou similaire - Base HB",
+              "description": "Hébergement à l'hôtel Oak Ray Ella Gap ou similaire, base HB",
               "image": "assets/img/5daysTours/30.jpg",
               "extra": [
                 "Hôtel 4 étoiles (Premium)",
@@ -1399,6 +1399,7 @@
       "includes": [
         "Véhicule Privé Climatisé",
         "Chauffeur professionnel anglophone",
+        "Demi-pension dans les hôtels indiqués dans l’itinéraire",
         "Prise en charge et retour à l'aéroport",
         "Frais de carburant et de stationnement",
         "Kilométrage illimité pour toute la visite"
@@ -1410,8 +1411,8 @@
       ],
       "faq": [
         {
-          "question": "Qu’est-ce qui est inclus dans Circuit Sri Lanka 5 jours | Chauffeur privé ?",
-          "answer": "Ce Circuit privé comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour 5 jours. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
+          "question": "Qu’est-ce qui est inclus dans « Circuit Sri Lanka 5 jours » ?",
+          "answer": "Ce circuit privé comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour 5 jours. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
         },
         {
           "question": "Est-ce un circuit privé ?",
@@ -1447,7 +1448,7 @@
       "duration": "6 jours",
       "persons": "1-20 personnes",
       "filecode": "6-day-sri-lanka-private-tour",
-      "overview": "Nous sommes là pour organiser les vacances parfaites dont vous avez toujours rêvé sur l'« île paradisiaque », le Sri Lanka. Notre forfait de 6 jours (5 nuits) est conçu de manière à vous faire découvrir non seulement toutes les attractions célèbres, mais aussi certaines expériences rares propres à Ceylon Jojo Travels, tout en logeant nos clients dans les meilleurs hôtels 4 étoiles du Sri Lanka en demi-pension. Safari de Yala, Sigiriya, pont aux neuf arches d'Ella, voyage en train à Ella, Temple de la Dent sacrée de Kandy, chutes de Ramboda, randonnée au Petit pic d'Adam, Nuwara Eliya, fort de Galle et balade sur la rivière Bentota ne sont que quelques-unes des principales attractions que vous découvrirez durant ce voyage. Au total, vous visiterez 28 attractions réparties sur 10 districts du Sri Lanka, tout en profitant d'un transport privé. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur guide francophone ou anglophone, et paiement sur place au Sri Lanka après confirmation.",
+      "overview": "Nous sommes là pour organiser les vacances parfaites dont vous avez toujours rêvé sur l'« île paradisiaque », le Sri Lanka. Notre forfait de 6 jours (5 nuits) est conçu de manière à vous faire découvrir non seulement toutes les attractions célèbres, mais aussi certaines expériences rares propres à Ceylon Jojo Travels, tout en logeant nos clients dans les meilleurs hôtels 4 étoiles du Sri Lanka en demi-pension. Safari de Yala, Sigiriya, pont aux neuf arches d'Ella, voyage en train à Ella, Temple de la Dent sacrée de Kandy, chutes de Ramboda, randonnée au Petit pic d'Adam, Nuwara Eliya, fort de Galle et balade sur la rivière Bentota ne sont que quelques-unes des principales attractions que vous découvrirez durant ce voyage. Au total, vous visiterez 28 attractions réparties sur 10 districts du Sri Lanka, tout en profitant d'un transport privé. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur-guide anglophone, et paiement sur place au Sri Lanka après confirmation.",
       "tourType": "Circuit privé",
       "itinerary": [
         {
@@ -1479,7 +1480,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Hébergement à l'hôtel Fresco Water Villa ou dans un hôtel similaire - base HB",
+              "description": "Hébergement à l'hôtel Fresco Water Villa ou dans un hôtel similaire, base HB",
               "image": "assets/img/7dayschange/f4yqlbw3bjsz3szp3hbq.jpg",
               "extra": [
                 "Hôtel 4 étoiles (Premium)",
@@ -1510,7 +1511,7 @@
                 "icon": "fa-leaf",
                 "color": "#8e44ad"
               },
-              "description": "Vivons une expérience de village traditionnel sri lankais !!! Une visite au hameau de Hiriwadunna au Sri Lanka met en valeur les rythmes décontractés de la vie d'un petit village.",
+              "description": "Vivons une expérience de village traditionnel sri lankais ! Une visite au hameau de Hiriwadunna au Sri Lanka met en valeur les rythmes décontractés de la vie d'un petit village.",
               "image": "assets/img/5daysTours/36.jpg"
             },
             {
@@ -1556,17 +1557,17 @@
             {
               "type": "Visite guidée",
               "title": {
-                "title": "Sri Dalada Maligawa",
+                "title": "Temple de la Dent (Sri Dalada Maligawa)",
                 "icon": "fa-place-of-worship",
                 "color": "#2980b9"
               },
-              "description": "Vous visiterez enfin le temple qui abrite la relique de la dent sacrée du Bouddha, l'un des sanctuaires les plus sacrés de tout le monde bouddhiste !!!",
+              "description": "Vous visiterez enfin le temple qui abrite la relique de la dent sacrée du Bouddha, l'un des sanctuaires les plus sacrés de tout le monde bouddhiste !",
               "image": "assets/img/7dayschange/f3pqyx8y4gpwmqhzleh0.jpg"
             },
             {
               "type": "Visite guidée",
               "title": {
-                "title": "Kandy Lake Club - Spectacle de danse culturelle",
+                "title": "Spectacle de danse culturelle au Kandy Lake Club",
                 "icon": "fa-theater-masks",
                 "color": "#8e44ad"
               },
@@ -1600,7 +1601,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Hébergement à l'hôtel Topaz ou similaire - Base HB",
+              "description": "Hébergement à l'hôtel Topaz ou similaire, base HB",
               "image": "assets/img/7dayschange/sxapeujg7mpergbd5nic.jpg",
               "extra": [
                 "Hôtel 4 étoiles (Premium)",
@@ -1680,7 +1681,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Hébergement à l'hôtel Oak Ray Ella Gap ou similaire - Base HB",
+              "description": "Hébergement à l'hôtel Oak Ray Ella Gap ou similaire, base HB",
               "image": "assets/img/7dayschange/nhm6ktdm7nimqwwrgtbm.jpg",
               "extra": [
                 "Hôtel 4 étoiles (Premium)",
@@ -1720,7 +1721,7 @@
                 "icon": "fa-hotel",
                 "color": "#27ae60"
               },
-              "description": "Hébergement à l'hôtel Grand Tamarind Lake ou similaire - Base HB",
+              "description": "Hébergement à l'hôtel Grand Tamarind Lake ou similaire, base HB",
               "image": "assets/img/7dayschange/ipbxv6o0ovr2tfbc6pge.jpg",
               "extra": [
                 "Hôtel 5 étoiles (Luxe)",
@@ -1767,6 +1768,7 @@
       "includes": [
         "Véhicule Privé Climatisé",
         "Chauffeur professionnel anglophone",
+        "Demi-pension dans les hôtels indiqués dans l’itinéraire",
         "Prise en charge et retour à l'aéroport",
         "Frais de carburant et de stationnement",
         "Kilométrage illimité pour toute la visite"
@@ -1778,8 +1780,8 @@
       ],
       "faq": [
         {
-          "question": "Qu’est-ce qui est inclus dans Circuit Sri Lanka 6 jours | Chauffeur privé ?",
-          "answer": "Ce Circuit privé comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour 6 jours. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
+          "question": "Qu’est-ce qui est inclus dans « Circuit Sri Lanka 6 jours » ?",
+          "answer": "Ce circuit privé comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour 6 jours. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
         },
         {
           "question": "Est-ce un circuit privé ?",
@@ -1815,7 +1817,7 @@
       "duration": "7 jours",
       "persons": "1-20 personnes",
       "filecode": "7-day-sri-lanka-tour",
-      "overview": "Découvrez la faune, les royaumes anciens, les montagnes pittoresques et les plages dorées du Sri Lanka lors d'un voyage de 7 jours parfaitement équilibré. Ce circuit combine aventure de safari, sites du patrimoine de l'UNESCO, paysages de montagne, plantations de thé, cascades et expériences côtières relaxantes, avec hébergement en demi-pension et transport privé. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur guide francophone ou anglophone, et paiement sur place au Sri Lanka après confirmation.",
+      "overview": "Découvrez la faune, les royaumes anciens, les montagnes pittoresques et les plages dorées du Sri Lanka lors d'un voyage de 7 jours parfaitement équilibré. Ce circuit combine aventure de safari, sites du patrimoine de l'UNESCO, paysages de montagne, plantations de thé, cascades et expériences côtières relaxantes, avec hébergement en demi-pension et transport privé. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur-guide anglophone, et paiement sur place au Sri Lanka après confirmation.",
       "tourType": "Circuit privé",
       "itinerary": [
         {
@@ -2099,7 +2101,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Hébergement à l'hôtel Somerset Mirissa ou dans un hôtel similaire - Base HB",
+              "description": "Hébergement à l'hôtel Somerset Mirissa ou dans un hôtel similaire, base HB",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hôtel 4 étoiles (Premium)",
@@ -2153,8 +2155,8 @@
       ],
       "faq": [
         {
-          "question": "Qu’est-ce qui est inclus dans Circuit Sri Lanka 7 jours | Chauffeur privé, safari et plage ?",
-          "answer": "Ce Circuit privé comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour 7 jours. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
+          "question": "Qu’est-ce qui est inclus dans « Circuit Sri Lanka 7 jours » ?",
+          "answer": "Ce circuit privé comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour 7 jours. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
         },
         {
           "question": "Est-ce un circuit privé ?",
@@ -2190,7 +2192,7 @@
       "duration": "8 jours",
       "persons": "1-20 personnes",
       "filecode": "8-day-sri-lanka-private-tour",
-      "overview": "Découvrez la faune, les royaumes anciens, les montagnes pittoresques et les plages dorées du Sri Lanka lors d'un voyage de 8 jours parfaitement équilibré. Ce circuit combine aventure de safari, sites du patrimoine de l'UNESCO, paysages de montagne, plantations de thé, cascades et expériences côtières relaxantes, avec hébergement en demi-pension et transport privé. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur guide francophone ou anglophone, et paiement sur place au Sri Lanka après confirmation. Ideal pour un premier long séjour: rythme privé, hôtels 4 étoiles en demi pension selon le forfait, et chauffeur guide qui adapte les arrêts thé, temples et safari sans car collectif.",
+      "overview": "Découvrez la faune, les royaumes anciens, les montagnes pittoresques et les plages dorées du Sri Lanka lors d'un voyage de 8 jours parfaitement équilibré. Ce circuit combine aventure de safari, sites du patrimoine de l'UNESCO, paysages de montagne, plantations de thé, cascades et expériences côtières relaxantes, avec hébergement en demi-pension et transport privé. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur-guide anglophone, et paiement sur place au Sri Lanka après confirmation. Ideal pour un premier long séjour: rythme privé, hôtels 4 étoiles en demi pension selon le forfait, et chauffeur guide qui adapte les arrêts thé, temples et safari sans car collectif.",
       "tourType": "Circuit privé",
       "itinerary": [
         {
@@ -2454,7 +2456,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Hébergement à l'hôtel Somerset Mirissa ou dans un hôtel similaire - Base HB",
+              "description": "Hébergement à l'hôtel Somerset Mirissa ou dans un hôtel similaire, base HB",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hôtel 4 étoiles (Premium)",
@@ -2486,7 +2488,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Hébergement à l'hôtel Somerset Mirissa ou dans un hôtel similaire - Base HB",
+              "description": "Hébergement à l'hôtel Somerset Mirissa ou dans un hôtel similaire, base HB",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hôtel 4 étoiles (Premium)",
@@ -2538,8 +2540,8 @@
       ],
       "faq": [
         {
-          "question": "Qu’est-ce qui est inclus dans Circuit Sri Lanka 8 jours | Chauffeur privé ?",
-          "answer": "Ce Circuit privé comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour 8 jours. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
+          "question": "Qu’est-ce qui est inclus dans « Circuit Sri Lanka 8 jours » ?",
+          "answer": "Ce circuit privé comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour 8 jours. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
         },
         {
           "question": "Est-ce un circuit privé ?",
@@ -2575,7 +2577,7 @@
       "duration": "10 jours",
       "persons": "1-20 personnes",
       "filecode": "10-day-sri-lanka-tour",
-      "overview": "Découvrez la faune, les royaumes anciens, les montagnes pittoresques et les plages dorées du Sri Lanka lors d'un voyage de 10 jours parfaitement équilibré. Ce circuit combine aventure de safari, sites du patrimoine de l'UNESCO, paysages de montagne, plantations de thé, cascades et expériences côtières relaxantes, avec hébergement en demi-pension et transport privé. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur guide francophone ou anglophone, et paiement sur place au Sri Lanka après confirmation.",
+      "overview": "Découvrez la faune, les royaumes anciens, les montagnes pittoresques et les plages dorées du Sri Lanka lors d'un voyage de 10 jours parfaitement équilibré. Ce circuit combine aventure de safari, sites du patrimoine de l'UNESCO, paysages de montagne, plantations de thé, cascades et expériences côtières relaxantes, avec hébergement en demi-pension et transport privé. Véhicule privé depuis votre hôtel ou l’aéroport, chauffeur-guide anglophone, et paiement sur place au Sri Lanka après confirmation.",
       "tourType": "Circuit privé",
       "itinerary": [
         {
@@ -2797,11 +2799,11 @@
             {
               "type": "Hébergement",
               "title": {
-                "title": "Oak Ray Ella Gap Hotel (ou similaire) - Base HB",
+                "title": "Oak Ray Ella Gap Hotel (ou similaire), base HB",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Nuit à l'hôtel Oak Ray Ella Gap (ou similaire) - base HB.",
+              "description": "Nuit à l'hôtel Oak Ray Ella Gap (ou similaire), base HB.",
               "image": "assets/img/5daysTours/xowpqo2nib4z21zdldhp.jpg",
               "extra": [
                 "Hôtel 4 étoiles (Premium)",
@@ -2843,7 +2845,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Hébergement à l'hôtel Somerset Mirissa ou dans un hôtel similaire - Base HB",
+              "description": "Hébergement à l'hôtel Somerset Mirissa ou dans un hôtel similaire, base HB",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hôtel 4 étoiles (Premium)",
@@ -2875,7 +2877,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Hébergement à l'hôtel Somerset Mirissa ou dans un hôtel similaire - Base HB",
+              "description": "Hébergement à l'hôtel Somerset Mirissa ou dans un hôtel similaire, base HB",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hôtel 4 étoiles (Premium)",
@@ -2907,7 +2909,7 @@
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Hébergement à l'hôtel Somerset Mirissa ou dans un hôtel similaire - Base HB",
+              "description": "Hébergement à l'hôtel Somerset Mirissa ou dans un hôtel similaire, base HB",
               "image": "assets/img/5daysTours/35.jpg",
               "extra": [
                 "Hôtel 4 étoiles (Premium)",
@@ -2955,11 +2957,11 @@
             {
               "type": "Hébergement",
               "title": {
-                "title": "Kamili Beach Resort (ou similaire) - Base HB",
+                "title": "Kamili Beach Resort (ou similaire), base HB",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Nuit au Kamili Beach Resort (ou similaire) - Base HB.",
+              "description": "Nuit au Kamili Beach Resort (ou similaire), base HB.",
               "image": "assets/img/5daysTours/46.jpg",
               "extra": [
                 "Hôtel 4 étoiles (Premium)",
@@ -3051,8 +3053,8 @@
       ],
       "faq": [
         {
-          "question": "Qu’est-ce qui est inclus dans Circuit Sri Lanka 10 jours | Chauffeur privé ?",
-          "answer": "Ce Circuit privé comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour 10 jours. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
+          "question": "Qu’est-ce qui est inclus dans « Circuit Sri Lanka 10 jours » ?",
+          "answer": "Ce circuit privé comprend en général un véhicule climatisé privé, un chauffeur guide expérimenté et les visites du programme pour 10 jours. Catégorie d’hôtel et repas figurent sous Hébergement et Inclus."
         },
         {
           "question": "Est-ce un circuit privé ?",

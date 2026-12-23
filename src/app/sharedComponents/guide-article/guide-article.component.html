@@ -13,7 +13,7 @@
       <header class="guide-article__header mb-4">
         <h1 class="guide-article__h1" itemprop="headline">{{ a.h1 }}</h1>
         <p class="guide-article__updated text-muted mb-0">
-          Last updated
+          {{ a.labels?.updated || 'Last updated' }}
           <time [attr.datetime]="a.lastUpdated" itemprop="dateModified">{{ a.lastUpdated }}</time>
         </p>
       </header>
@@ -46,20 +46,20 @@
       </section>
 
       <section class="guide-article__related mb-5" aria-labelledby="related-tours">
-        <h2 id="related-tours" class="guide-article__h2">Related private tours</h2>
+        <h2 id="related-tours" class="guide-article__h2">{{ a.labels?.related || 'Related private tours' }}</h2>
         <ul class="guide-article__links">
           <li *ngFor="let tourId of a.relatedTours">
             <a [routerLink]="tourLink(tourId)">{{ tourLabel(tourId) }}</a>
           </li>
           <li>
-            <a [routerLink]="toursLink">All Sri Lanka private tours</a>
+            <a [routerLink]="toursLink">{{ a.labels?.allTours || 'All Sri Lanka private tours' }}</a>
           </li>
         </ul>
         <p class="text-muted small mb-0" *ngIf="a.relatedGuidesNote">{{ a.relatedGuidesNote }}</p>
       </section>
 
       <section class="guide-article__faq mb-5" aria-labelledby="guide-faq">
-        <h2 id="guide-faq" class="guide-article__h2">Frequently asked questions</h2>
+        <h2 id="guide-faq" class="guide-article__h2">{{ a.labels?.faq || 'Frequently asked questions' }}</h2>
         <div class="guide-article__faq-item" *ngFor="let item of a.faq">
           <h3 class="guide-article__h3">{{ item.question }}</h3>
           <p class="mb-0">{{ item.answer }}</p>

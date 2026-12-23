@@ -75,7 +75,7 @@
   <div class="tbf__field">
     <label for="tbf-phone">{{ t('form.phone') }}</label>
     <div class="tbf__phone">
-      <select class="form-select" [(ngModel)]="selectedCountry" name="countryCode" required aria-label="Country dial code">
+      <select class="form-select" [(ngModel)]="selectedCountry" name="countryCode" required [attr.aria-label]="t('form.dialCode')">
         <option *ngFor="let c of countriesList; trackBy: trackCountryCode" [ngValue]="c">{{ c.dial_code }}</option>
       </select>
       <input

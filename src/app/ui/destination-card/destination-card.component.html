@@ -59,7 +59,7 @@
       </span>
     </div>
 
-    <ul class="pdc__highlights" aria-label="Highlights">
+    <ul class="pdc__highlights" [attr.aria-label]="highlightsLabel">
       <li *ngFor="let item of highlights.slice(0, 3)">
         <i class="fas" [ngClass]="item.icon" aria-hidden="true"></i>
         <span>{{ item.label }}</span>

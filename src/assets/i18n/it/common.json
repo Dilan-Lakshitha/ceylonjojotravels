@@ -82,7 +82,7 @@
     "detail.quickFacts":  "In sintesi",
     "detail.transport":  "Trasporto",
     "detail.transportOnRequest":  "Su richiesta",
-    "detail.faq":  "FAQ",
+    "detail.faq":  "Domande frequenti",
     "detail.reviews":  "Recensioni",
     "detail.close":  "Chiudi",
     "detail.photos":  "{{count}} foto",
@@ -109,8 +109,8 @@
     "detail.reserveTitle":  "Prenota il tuo posto",
     "detail.transportIncludedShort":  "Incluso",
     "detail.checkAvailability":  "Verifica disponibilità",
-    "faq.included.q":  "Cosa è incluso in {{name}}?",
-    "faq.included.a":  "Questo {{type}} include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per {{duration}}. Categoria hotel e pasti sono in Alloggio e Incluso.",
+    "faq.included.q":  "Cosa è incluso in «{{name}}»?",
+    "faq.included.a":  "Questo programma include di solito trasporto privato climatizzato, autista guida esperto e le visite dell’itinerario per {{duration}}. Categoria hotel e pasti sono in Alloggio e Incluso.",
     "faq.private.q":  "È un tour privato?",
     "faq.private.a":  "Sì. Ceylon JOJO Travels organizza tour privati in Sri Lanka per coppie, famiglie e piccoli gruppi. Viaggiate nel vostro veicolo, con i vostri orari.",
     "faq.price.q":  "Quanto costa questo tour?",
@@ -124,5 +124,10 @@
     "packages.intro":  "Esplorate escursioni giornaliere e pacchetti di più giorni in Sri Lanka con autista guida e opzioni hotel. Filtrate per un giorno o tour multi giorno, poi aprite la scheda per itinerario, inclusioni e prenotazione.",
     "brand.name":  "Ceylon Jojo Travels",
     "brand.logoAlt":  "Logo Ceylon Jojo Travels",
-    "packages.tripadvisorReviews":  "Leggi le nostre recensioni su TripAdvisor"
+    "packages.tripadvisorReviews":  "Leggi le nostre recensioni su TripAdvisor",
+    "a11y.languages":  "Lingue",
+    "a11y.tripadvisor":  "Ceylon Jojo Travels su Tripadvisor",
+    "a11y.breadcrumb":  "Percorso di navigazione",
+    "a11y.highlights":  "Punti salienti",
+    "card.priceAria":  "Prezzo"
 }

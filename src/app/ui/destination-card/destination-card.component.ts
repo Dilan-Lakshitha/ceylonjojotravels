@@ -41,6 +41,8 @@ export class DestinationCardComponent {
   @Input() fromLabel = 'From';
   @Input() perPersonLabel = 'per person';
   @Input() highlights: DestinationHighlight[] = [];
+  /** Accessible label for the highlights list (pass a translated string). */
+  @Input() highlightsLabel = 'Highlights';
   @Input() routerLink: any;
   /** @deprecated kept for backward compatibility — unused in premium card */
   @Input() description = '';

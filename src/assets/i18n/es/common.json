@@ -82,7 +82,7 @@
     "detail.quickFacts":  "Datos clave",
     "detail.transport":  "Transporte",
     "detail.transportOnRequest":  "Bajo petición",
-    "detail.faq":  "FAQ",
+    "detail.faq":  "Preguntas frecuentes",
     "detail.reviews":  "Opiniones",
     "detail.close":  "Cerrar",
     "detail.photos":  "{{count}} fotos",
@@ -109,8 +109,8 @@
     "detail.reserveTitle":  "Reserva tu plaza",
     "detail.transportIncludedShort":  "Incluido",
     "detail.checkAvailability":  "Comprobar disponibilidad",
-    "faq.included.q":  "¿Qué incluye {{name}}?",
-    "faq.included.a":  "Este {{type}} suele incluir transporte privado con aire acondicionado, chófer guía experimentado y las visitas del itinerario durante {{duration}}. Categoría de hotel y comidas aparecen en Alojamiento e Incluye.",
+    "faq.included.q":  "¿Qué incluye «{{name}}»?",
+    "faq.included.a":  "Este programa suele incluir transporte privado con aire acondicionado, chófer guía experimentado y las visitas del itinerario durante {{duration}}. Categoría de hotel y comidas aparecen en Alojamiento e Incluye.",
     "faq.private.q":  "¿Es un tour privado?",
     "faq.private.a":  "Sí. Ceylon JOJO Travels opera tours privados en Sri Lanka para parejas, familias y grupos pequeños. Viajáis en vuestro propio vehículo y horario.",
     "faq.price.q":  "¿Cuánto cuesta este tour?",
@@ -124,5 +124,10 @@
     "packages.intro":  "Explore tours de un día y paquetes de varios días por Sri Lanka con chófer guía y opciones de hotel. Filtre por día o circuito y abra cada tour para ver itinerario, inclusiones y reserva.",
     "brand.name":  "Ceylon Jojo Travels",
     "brand.logoAlt":  "Logotipo de Ceylon Jojo Travels",
-    "packages.tripadvisorReviews":  "Lee nuestras reseñas en TripAdvisor"
+    "packages.tripadvisorReviews":  "Lee nuestras reseñas en TripAdvisor",
+    "a11y.languages":  "Idiomas",
+    "a11y.tripadvisor":  "Ceylon Jojo Travels en Tripadvisor",
+    "a11y.breadcrumb":  "Ruta de navegación",
+    "a11y.highlights":  "Lo más destacado",
+    "card.priceAria":  "Precio"
 }

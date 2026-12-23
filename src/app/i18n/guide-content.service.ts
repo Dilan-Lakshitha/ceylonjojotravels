@@ -33,6 +33,10 @@ export interface GuideArticle {
   faq: GuideFaq[];
   relatedTours: TourId[];
   relatedGuidesNote?: string;
+  /** Localized link text for relatedTours. */
+  tourLabels?: Partial<Record<TourId, string>>;
+  /** Localized UI labels used by the article template. */
+  labels?: { updated: string; related: string; allTours: string; faq: string };
   ctaHeading: string;
   ctaBody: string;
   ctaWhatsapp: string;

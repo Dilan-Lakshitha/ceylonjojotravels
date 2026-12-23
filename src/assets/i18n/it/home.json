@@ -1,6 +1,6 @@
 {
   "hero1": "Prenota un autista privato in Sri Lanka",
-  "hero1sub": "Escursioni a Galle, Kandy, Ella e Sigiriya, safari Yala o tour da 7 a 10 giorni con hotel. Guida autista in italiano.",
+  "hero1sub": "Escursioni a Galle, Kandy, Ella e Sigiriya, safari Yala o tour da 7 a 10 giorni con hotel. Autista guida di lingua inglese.",
   "hero2": "Pacchetti tour Sri Lanka indimenticabili",
   "hero3": "Tour privati attraverso lo Sri Lanka",
   "hero4": "Scopri Sigiriya, Ella e i punti salienti",
@@ -9,7 +9,7 @@
   "exploreTours": "Esplora i tour",
   "ctaPlanWhatsApp": "Pianifica il viaggio su WhatsApp",
   "ctaViewTours": "Vedi i tour",
-  "trust.languages": "inglese, tedesco, russo, polacco, francese",
+  "trust.languages": "inglese, tedesco, russo, polacco",
   "trust.vehicle": "Veicolo privato climatizzato",
   "trust.payLater": "Paga dopo la conferma",
   "moments.title": "Momenti dai nostri tour",
@@ -26,9 +26,9 @@
   "homeServices.heading": "Tour premium, viaggi e servizi con autista in Sri Lanka",
   "homeServices.intro": "Offriamo soluzioni complete: tour privati, giri con autista, hotel, biglietti del treno e pacchetti su misura per Sigiriya, Kandy, Ella, Yala, Galle e Colombo.",
   "homeServices.guide.title": "Autisti guida privati multilingue in Sri Lanka",
-  "homeServices.guide.desc": "Viaggiate con autisti guida multilingue (inglese, tedesco, russo, polacco, francese) per tour privati sicuri e personalizzati a Sigiriya, Kandy, Ella, Yala e Galle.",
+  "homeServices.guide.desc": "Viaggiate con autisti guida locali professionisti. Tutti parlano inglese (tedesco, russo o polacco su richiesta), per tour privati sicuri e personalizzati a Sigiriya, Kandy, Ella, Yala e Galle.",
   "homeServices.tickets.title": "Biglietti del treno e ingressi alle attrazioni",
-  "homeServices.tickets.desc": "Organiziamo biglietti del treno per Ella, safari e ingressi a Sigiriya, Yala e al Tempio del Dente per un viaggio senza pensieri.",
+  "homeServices.tickets.desc": "Organizziamo biglietti del treno per Ella, safari e ingressi a Sigiriya, Yala e al Tempio del Dente per un viaggio senza pensieri.",
   "homeServices.hotels.title": "Prenotazione hotel e alloggi su misura",
   "homeServices.hotels.desc": "Hotel selezionati: resort di lusso, boutique e guest house: comfort, posizioni ottime e il miglior rapporto qualità prezzo.",
   "features.pricing.title": "Pacchetti tour Sri Lanka convenienti",
@@ -69,5 +69,18 @@
     "subtitle": "Diteci dove volete andare e quanti giorni avete. Prepariamo un tour privato personalizzato, senza costi né obblighi.",
     "cta": "Inizia gratis",
     "note": "Servono 2 minuti. Un esperto dello Sri Lanka valuta ogni richiesta."
-  }
+  },
+  "heroAlt.ella": "Tour sugli altopiani di Ella, Sri Lanka",
+  "heroAlt.safari": "Safari in jeep in Sri Lanka",
+  "heroAlt.beach": "Spiagge e tour costieri in Sri Lanka",
+  "heroAlt.sigiriya": "Roccia del Leone di Sigiriya, Sri Lanka",
+  "heroAlt.tea": "Piantagioni di tè e costa dello Sri Lanka",
+  "heroAlt.experiences": "Esperienze in tour privato in Sri Lanka",
+  "a11y.prevSlide": "Immagine precedente",
+  "a11y.nextSlide": "Immagine successiva",
+  "team.country.uk": "Regno Unito",
+  "team.country.lk": "Sri Lanka",
+  "team.country.it": "Italia",
+  "team.country.my": "Malesia",
+  "a11y.highlights": "Punti salienti"
 }

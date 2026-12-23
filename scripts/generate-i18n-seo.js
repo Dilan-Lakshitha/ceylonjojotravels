@@ -30,18 +30,18 @@ const ROUTE_MAP = {
 const GUIDE_SLUG_MAP = {
   'best-time-to-visit-sri-lanka': {
     en: 'best-time-to-visit-sri-lanka',
-    de: '',
-    fr: '',
-    it: '',
-    es: '',
-    pl: '',
-    ru: '',
+    de: 'beste-reisezeit-sri-lanka',
+    fr: 'quand-partir-au-sri-lanka',
+    it: 'quando-andare-in-sri-lanka',
+    es: 'mejor-epoca-para-viajar-a-sri-lanka',
+    pl: 'kiedy-jechac-na-sri-lanke',
+    ru: 'kogda-luchshe-ekhat-na-shri-lanku',
   },
 };
 
 /** Must match GUIDE_APPROVED in guide-slug-map.ts */
 const GUIDE_APPROVED = {
-  'best-time-to-visit-sri-lanka': false,
+  'best-time-to-visit-sri-lanka': true,
 };
 
 /** Must match src/app/i18n/tour-slug-map.ts */

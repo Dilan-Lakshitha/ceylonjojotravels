@@ -248,14 +248,15 @@ export class SeoService {
       '@id': orgId,
       name: 'Ceylon Jojo Travels',
       url: 'https://ceylonjojotravels.com',
+      description: this.readSeoKey('org', 'description', opts.lang) || undefined,
       logo: 'https://ceylonjojotravels.com/assets/images/brand/logo-112.png',
       email: 'ceylonjojotravels@gmail.com',
       telephone: '+447375612946',
       knowsLanguage: AVAILABLE_LANGS,
       areaServed: { '@type': 'Country', name: 'Sri Lanka' },
       makesOffer: [
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Private chauffeur guide Sri Lanka' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'TouristTrip', name: 'Sri Lanka private tour packages' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: this.readSchemaText('schema.offer.chauffeur', opts.lang, 'Private chauffeur guide Sri Lanka') } },
+        { '@type': 'Offer', itemOffered: { '@type': 'TouristTrip', name: this.readSchemaText('schema.offer.packages', opts.lang, 'Sri Lanka private tour packages') } },
       ],
       address: {
         '@type': 'PostalAddress',
@@ -303,8 +304,8 @@ export class SeoService {
         isPartOf: { '@id': websiteId },
         about: {
           '@type': 'TouristTrip',
-          name: 'Private Sri Lanka tours with chauffeur guides',
-          touristType: 'Leisure travelers',
+          name: this.readSchemaText('schema.guidesAbout', opts.lang, 'Private Sri Lanka tours with chauffeur guides'),
+          touristType: this.readSchemaText('schema.touristType', opts.lang, 'Leisure travelers'),
         },
       });
     }
@@ -332,12 +333,12 @@ export class SeoService {
         description: tour.description || tour.overview || opts.pageDescription,
         brand: { '@id': orgId },
         url: opts.canonical,
-        touristType: 'Leisure travelers',
+        touristType: this.readSchemaText('schema.touristType', opts.lang, 'Leisure travelers'),
       };
       if (tour.duration) {
         product['itinerary'] = {
           '@type': 'ItemList',
-          name: `${tour.title} itinerary`,
+          name: `${(tour.title || '').split('|')[0].trim()} – ${this.readSchemaText('schema.itinerary', opts.lang, 'itinerary')}`,
           description: tour.duration,
         };
       }
@@ -455,6 +456,13 @@ export class SeoService {
     script.setAttribute(JSON_LD_ATTR, id);
     script.text = JSON.stringify(data);
     this.document.head.appendChild(script);
+  }
+
+  /** Plain schema.org label from the seo pack, so structured data matches the page language. */
+  private readSchemaText(key: string, lang: AppLang, fallback: string): string {
+    const translation = this.transloco.getTranslation(`seo/${lang}`);
+    const value = translation?.[key];
+    return value ? String(value) : fallback;
   }
 
   private readSeoKey(routeId: string, field: 'title' | 'description', lang?: AppLang): string {

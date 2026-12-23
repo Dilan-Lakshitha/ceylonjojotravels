@@ -2,7 +2,7 @@
   "header.title": "Guides de voyage",
   "eyebrow": "Chauffeurs guides",
   "heading": "Rencontrez nos guides de voyage au Sri Lanka",
-  "intro": "Parcourez le Sri Lanka avec des chauffeurs guides locaux expérimentés qui parlent votre langue, connaissent les routes et adaptent chaque journée à votre rythme.",
+  "intro": "Parcourez le Sri Lanka avec des chauffeurs-guides locaux expérimentés, anglophones, qui connaissent les routes et adaptent chaque journée à votre rythme.",
   "introBody": "Chez Ceylon JOJO Travels, nos guides sont des driver guides privés, pas des circuits en car. Ils gèrent l'étiquette des temples, les horaires des parcs, la conduite en montagne et les arrêts flexibles pour un voyage personnel dès le premier transfert.",
   "role": "Chauffeur guide",
   "team.eyebrow": "L'équipe",
@@ -50,5 +50,6 @@
   "cta.heading": "Prêt à voyager avec un guide privé ?",
   "cta.body": "Choisissez un forfait ou indiquez vos dates, nous vous associons à un chauffeur guide et à un itinéraire adapté.",
   "cta.tours": "Voir les circuits",
-  "cta.contact": "Nous contacter"
+  "cta.contact": "Nous contacter",
+  "article.bestTime.link": "À lire : quand partir au Sri Lanka, mois par mois"
 }

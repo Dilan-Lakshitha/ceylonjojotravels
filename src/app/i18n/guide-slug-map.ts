@@ -12,18 +12,18 @@ export type GuideSlugMap = Record<GuideId, Record<AppLang, string>>;
 export const GUIDE_SLUG_MAP: GuideSlugMap = {
   'best-time-to-visit-sri-lanka': {
     en: 'best-time-to-visit-sri-lanka',
-    de: '',
-    fr: '',
-    it: '',
-    es: '',
-    pl: '',
-    ru: '',
+    de: 'beste-reisezeit-sri-lanka',
+    fr: 'quand-partir-au-sri-lanka',
+    it: 'quando-andare-in-sri-lanka',
+    es: 'mejor-epoca-para-viajar-a-sri-lanka',
+    pl: 'kiedy-jechac-na-sri-lanke',
+    ru: 'kogda-luchshe-ekhat-na-shri-lanku',
   },
 };
 
 /** False = keep out of routes, prerender and sitemap until copy is approved. */
 export const GUIDE_APPROVED: Record<GuideId, boolean> = {
-  'best-time-to-visit-sri-lanka': false,
+  'best-time-to-visit-sri-lanka': true,
 };
 
 export const GUIDE_IDS = Object.keys(GUIDE_SLUG_MAP) as GuideId[];

@@ -239,6 +239,12 @@ export class TourDetailPageComponent implements OnInit, OnDestroy {
       /* keep going with whatever is already loaded */
     }
 
+    // SSR/prerender: seed the static US party-of-2 total so the HTML Google
+    // crawls carries a real price (Product offers + FAQ answer) instead of 0.
+    if (!this.price) {
+      this.price = this.tourPrice.getPartyOfTwoTotalSync(detail.filecode || tourId);
+    }
+
     const meta = resolveTourCardMeta(tourId);
     const highlights =
       detail.highlights?.length ? detail.highlights : deriveHighlights(detail.itinerary);
@@ -255,11 +261,6 @@ export class TourDetailPageComponent implements OnInit, OnDestroy {
             (key, params) => this.transloco.translate(key, params ?? {}, 'common'),
           );
 
-    // SSR/prerender: seed the static US party-of-2 total so the HTML Google
-    // crawls carries a real price (Product offers) instead of 0.
-    if (!this.price) {
-      this.price = this.tourPrice.getPartyOfTwoTotalSync(detail.filecode || tourId);
-    }
 
     // Paint tour content immediately — never block first render on geo/price APIs.
     this.tour = {

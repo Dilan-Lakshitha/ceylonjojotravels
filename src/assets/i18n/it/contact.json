@@ -4,7 +4,7 @@
   "heading": "Contattaci per qualsiasi domanda",
   "info.title": "Informazioni di contatto",
   "info.addressLabel": "Indirizzo:",
-  "info.addressValue": "No 111/3 , Dediyawala Rd, Maha Waskaduwa ,Waskaduwa, Kalutara North, Sri Lanka",
+  "info.addressValue": "No 111/3, Dediyawala Rd, Maha Waskaduwa, Waskaduwa, Kalutara North, Sri Lanka",
   "info.phoneLabel": "WhatsApp / Telefono:",
   "info.phoneValue": "+44 73 75 612 946",
   "info.emailLabel": "Email:",
@@ -31,11 +31,14 @@
   "toast.success": "Messaggio inviato!",
   "toast.error": "Invio del messaggio non riuscito",
   "form.sending": "Invio in corso...",
-  "body.intro": "Prenotate un autista guida privato in Sri Lanka, chiedete un’escursione di un giorno o un itinerario su misura con hotel. Rispondiamo su WhatsApp, telefono ed e mail in italiano e inglese.",
+  "body.intro": "Prenotate un autista guida privato in Sri Lanka, chiedete un’escursione di un giorno o un itinerario su misura con hotel. Scriveteci su WhatsApp o via e-mail in italiano o in inglese; rispondiamo in inglese.",
   "body.helpTitle": "Come possiamo aiutarvi",
   "body.help1": "Tour giornalieri privati a Galle, Kandy, Ella e Sigiriya",
   "body.help2": "Pacchetti di più giorni con hotel 4 stelle e transfer aeroporto",
   "body.help3": "Itinerari personalizzati per coppie, famiglie e piccoli gruppi",
   "body.help4": "Pagamento in Sri Lanka dopo conferma scritta",
-  "body.response": "Risposta tipica entro poche ore durante il giorno. Per ritiri lo stesso giorno scrivete su WhatsApp con hotel e orario preferito."
+  "body.response": "Risposta tipica entro poche ore durante il giorno. Per ritiri lo stesso giorno scrivete su WhatsApp con hotel e orario preferito.",
+  "form.dialCode": "Prefisso internazionale",
+  "info.callAria": "Chiama il",
+  "info.emailAria": "Scrivi a"
 }

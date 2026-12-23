@@ -86,6 +86,6 @@ export class GuideArticleComponent implements OnInit {
   }
 
   tourLabel(tourId: TourId): string {
-    return TOUR_LINK_LABELS[tourId] || tourId.replace(/-/g, ' ');
+    return this.article?.tourLabels?.[tourId] || TOUR_LINK_LABELS[tourId] || tourId.replace(/-/g, ' ');
   }
 }
