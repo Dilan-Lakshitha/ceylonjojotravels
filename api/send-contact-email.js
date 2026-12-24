@@ -145,7 +145,7 @@ export default async function handler(req, res) {
             </p>
             <p style="font-size: 14px; color: #555; margin-top: 18px;">
               WhatsApp:
-              <a href="https://wa.me/447375612946" style="color:#023a2c;font-weight:bold;text-decoration:none;">+44 73 75 612 946</a><br/>
+              <a href="https://wa.me/94704293585" style="color:#023a2c;font-weight:bold;text-decoration:none;">+94 70 429 3585</a><br/>
               Email:
               <a href="mailto:ceylonjojotravels@gmail.com" style="color:#023a2c;text-decoration:none;">ceylonjojotravels@gmail.com</a>
             </p>

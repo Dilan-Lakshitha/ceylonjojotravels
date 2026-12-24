@@ -1316,11 +1316,11 @@
             {
               "type": "Размещение",
               "title": {
-                "title": "Отель Yara Нувара Элия",
+                "title": "Отель Yara, Нувара-Элия",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
-              "description": "Ночь в отеле Yara Nuwara Eliya (или аналогичном).",
+              "description": "Ночь в отеле Yara в Нувара-Элии (или аналогичном).",
               "image": "assets/img/5daysTours/29.jpg",
               "extra": [
                 "Завтрак и ужин включены",

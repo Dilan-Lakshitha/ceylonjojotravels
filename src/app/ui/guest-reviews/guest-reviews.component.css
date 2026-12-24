@@ -1,0 +1,367 @@
+:host {
+  display: block;
+}
+
+.gr {
+  --gr-brand: var(--color-primary, #023a2c);
+  --gr-ink: var(--color-text, #1d2a26);
+  --gr-muted: var(--color-text-muted, #5f6d68);
+  --gr-line: #e6ece9;
+  --gr-surface: #ffffff;
+  --gr-ta: #00aa6c;
+  --gr-google: #fbbc04;
+  padding: 3rem 1.15rem;
+  background: #f5f8f7;
+}
+
+.gr__inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.gr__header {
+  text-align: center;
+  max-width: 46rem;
+  margin: 0 auto 1.75rem;
+}
+
+.gr__title {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.3rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--gr-ink);
+}
+
+.gr__sub {
+  margin: 0 0 1.25rem;
+  color: var(--gr-muted);
+  line-height: 1.55;
+}
+
+.gr__scores {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.gr__score {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.95rem;
+  border: 1px solid var(--gr-line);
+  border-radius: 999px;
+  background: var(--gr-surface);
+  color: var(--gr-ink);
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.gr__score:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transform: translateY(-1px);
+}
+
+.gr__score-value {
+  font-weight: 800;
+}
+
+.gr__tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+.gr__tab {
+  border: 1px solid var(--gr-line);
+  background: var(--gr-surface);
+  color: var(--gr-ink);
+  border-radius: 999px;
+  padding: 0.4rem 0.95rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.gr__tab.is-active {
+  background: var(--gr-brand);
+  border-color: var(--gr-brand);
+  color: #fff;
+}
+
+.gr__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 700px) {
+  .gr__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .gr__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.gr__card {
+  display: flex;
+  flex-direction: column;
+  background: var(--gr-surface);
+  border: 1px solid var(--gr-line);
+  border-radius: 16px;
+  padding: 1.15rem 1.2rem 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.gr__top {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 0.6rem;
+}
+
+.gr__avatar {
+  flex: 0 0 2.4rem;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--gr-brand);
+  color: #fff;
+  font-weight: 700;
+}
+
+.gr__card--google .gr__avatar {
+  background: #4285f4;
+}
+
+.gr__who {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.gr__author {
+  margin: 0;
+  font-weight: 700;
+  color: var(--gr-ink);
+  text-transform: capitalize;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gr__country {
+  margin: 0.1rem 0 0;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  color: var(--gr-muted);
+}
+
+.gr__flag {
+  width: 20px;
+  height: 15px;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
+  object-fit: cover;
+}
+
+.gr__badge {
+  flex: 0 0 auto;
+  align-self: flex-start;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: #e8f7f0;
+  color: #00875a;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.gr__badge--google {
+  background: #eef3fe !important;
+  color: #1a73e8 !important;
+}
+
+.gr__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.gr__rating {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  margin-bottom: 0.55rem;
+}
+
+.gr__dots,
+.gr__stars {
+  display: inline-flex;
+  gap: 0.15rem;
+}
+
+.gr__dot {
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  background: var(--gr-ta);
+  display: inline-block;
+}
+
+.gr__star {
+  color: var(--gr-google);
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.gr__dot.is-off {
+  background: #d6dedb;
+}
+
+.gr__star.is-off {
+  color: #d6dedb;
+}
+
+.gr__date {
+  margin-left: auto;
+  font-size: 0.82rem;
+  color: var(--gr-muted);
+}
+
+.gr__headline {
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gr-ink);
+  line-height: 1.35;
+}
+
+.gr__text {
+  margin: 0;
+  color: var(--gr-ink);
+  line-height: 1.6;
+  font-size: 0.95rem;
+  white-space: pre-line;
+}
+
+.gr__text.is-clamped {
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.gr__more {
+  align-self: flex-start;
+  margin-top: 0.35rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--gr-brand);
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.gr__translated {
+  margin: 0.5rem 0 0;
+  font-size: 0.8rem;
+  color: var(--gr-muted);
+  font-style: italic;
+}
+
+.gr__foot {
+  margin-top: auto;
+  padding-top: 0.85rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.gr__tour {
+  color: var(--gr-brand);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a.gr__tour:hover {
+  text-decoration: underline;
+}
+
+.gr__source {
+  color: var(--gr-muted);
+  text-decoration: underline;
+}
+
+.gr__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.gr__btn {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  border: 1px solid var(--gr-brand);
+  background: var(--gr-brand);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.gr__btn,
+a.gr__btn:link,
+a.gr__btn:visited {
+  color: #fff !important;
+}
+
+.gr__btn:hover {
+  filter: brightness(1.08);
+  color: #fff !important;
+  text-decoration: none;
+}
+
+.gr__btn.gr__btn--ghost,
+a.gr__btn.gr__btn--ghost:link,
+a.gr__btn.gr__btn--ghost:visited {
+  background: transparent;
+  color: var(--gr-brand) !important;
+}
+
+.gr__btn.gr__btn--ghost:hover {
+  color: var(--gr-brand) !important;
+  background: rgba(2, 58, 44, 0.06);
+}
+
+.gr__score--tripadvisor .gr__score-name {
+  color: #00875a;
+}
+
+.gr__score--google .gr__score-name {
+  color: #1a73e8;
+}

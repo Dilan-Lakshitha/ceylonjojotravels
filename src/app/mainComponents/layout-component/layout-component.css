@@ -590,3 +590,296 @@ body {
   color: rgba(255, 255, 255, 0.78);
 }
 
+/* ——— Footer ——— */
+.sf {
+  --sf-bg: #0c2236;
+  --sf-bg-2: #08192a;
+  --sf-text: rgba(255, 255, 255, 0.78);
+  --sf-head: #ffffff;
+  --sf-line: rgba(255, 255, 255, 0.1);
+  --sf-accent: var(--color-cta, #e39a4f);
+  background: var(--sf-bg);
+  color: var(--sf-text);
+  font-size: 0.95rem;
+}
+
+.sf__main {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem 2.5rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.25rem;
+}
+
+@media (min-width: 640px) {
+  .sf__main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1100px) {
+  .sf__main {
+    grid-template-columns: 1.5fr 1fr 1.15fr 0.9fr 1.3fr;
+    gap: 2.5rem;
+  }
+}
+
+.sf__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: #fff;
+  text-decoration: none;
+  font-family: var(--font-display, 'Playfair Display', serif);
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+.sf__brand:hover {
+  color: #fff;
+  text-decoration: none;
+}
+
+.sf__brand img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.sf__tagline {
+  margin: 1rem 0 1.25rem;
+  line-height: 1.65;
+  max-width: 22rem;
+}
+
+.sf__ratings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.sf__rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--sf-line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.82rem;
+}
+
+.sf__rating:hover {
+  color: #fff;
+  text-decoration: none;
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+.sf__rating-score {
+  font-weight: 700;
+}
+
+.sf__rating-dots {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.sf__rating-dots i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #00aa6c;
+}
+
+.sf__rating-stars {
+  color: #fbbc04;
+  letter-spacing: 1px;
+  font-size: 0.8rem;
+}
+
+.sf__rating-name {
+  color: var(--sf-text);
+}
+
+.sf__label,
+.sf__heading {
+  margin: 0 0 1rem;
+  color: var(--sf-head);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.sf__heading {
+  position: relative;
+  padding-bottom: 0.65rem;
+}
+
+.sf__heading::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 28px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--sf-accent);
+}
+
+.sf__social {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.sf__social a {
+  width: 2.35rem;
+  height: 2.35rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.sf__social a:hover {
+  background: var(--sf-accent);
+  color: #fff;
+}
+
+.sf__social .site-social__icon {
+  width: 1.05rem;
+  height: 1.05rem;
+}
+
+.sf__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.sf__list a {
+  color: var(--sf-text);
+  text-decoration: none;
+  line-height: 1.4;
+  transition: color 0.15s ease;
+}
+
+.sf__list a:hover,
+.sf__list a:focus-visible {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.sf__list--icons li {
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+  line-height: 1.5;
+}
+
+.sf__list--icons i {
+  flex: 0 0 1rem;
+  margin-top: 0.25rem;
+  color: var(--sf-accent);
+}
+
+.sf__list--icons a {
+  word-break: break-word;
+}
+
+.sf__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.35rem;
+  padding: 0.7rem 1.2rem;
+  border-radius: 999px;
+  background: #25d366;
+  color: #0b2a17;
+  font-weight: 700;
+  text-decoration: none;
+  transition: filter 0.15s ease;
+}
+
+.sf__cta:hover {
+  color: #0b2a17;
+  text-decoration: none;
+  filter: brightness(1.06);
+}
+
+.sf__bottom {
+  border-top: 1px solid var(--sf-line);
+  background: var(--sf-bg-2);
+  padding: 1.1rem 1.5rem 5.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+@media (min-width: 768px) {
+  .sf__bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1.1rem 6.5rem;
+    text-align: left;
+  }
+}
+
+.sf__bottom p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.sf__bottom-links {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.sf__bottom-links a {
+  color: rgba(255, 255, 255, 0.72);
+  text-decoration: none;
+}
+
+.sf__bottom-links a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* The global link colour rule (a:not(...)) outweighs component styles, so footer colours are forced here. */
+.sf a.sf__brand,
+.sf a.sf__brand:hover,
+.sf a.sf__rating,
+.sf a.sf__rating:hover,
+.sf .sf__social a,
+.sf .sf__social a:hover {
+  color: #fff !important;
+}
+
+.sf .sf__list a,
+.sf .sf__bottom-links a {
+  color: rgba(255, 255, 255, 0.78) !important;
+}
+
+.sf .sf__list a:hover,
+.sf .sf__list a:focus-visible,
+.sf .sf__bottom-links a:hover {
+  color: #fff !important;
+}
+
+.sf a.sf__cta,
+.sf a.sf__cta:hover {
+  color: #0b2a17 !important;
+}

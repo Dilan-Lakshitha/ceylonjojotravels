@@ -170,7 +170,7 @@
       "duration": "1 día",
       "persons": "1-20 personas",
       "filecode": "ella-day-tour",
-      "overview": "Descubra la belleza de Sri Lanka con nuestro tour inolvidable, que incluye el icónico Puente de los Nueve Arcos de Ella, donde podrá admirar el pintoresco paso del tren. Visite el Orfanato de Elefantes de Udawalawe para observar de cerca a los elefantes rescatados. Contemple el esplendor natural de las cataratas de Ravana, una de las más impresionantes de la isla. Suba al Pequeño Pico de Adán para disfrutar de unas espectaculares vistas panorámicas que capturan la esencia de las tierras altas de Sri Lanka. Complete su aventura con un breve viaje en tren a través de los pintorescos paisajes de Ella, creando recuerdos inolvidables de este encantador viaje. Vehículo privado desde hotel o aeropuerto, chófer guía de habla inglesa, y pago en Sri Lanka tras la confirmación.",
+      "overview": "Descubra la belleza de Sri Lanka con nuestro tour inolvidable, que incluye el icónico Puente de los Nueve Arcos de Ella, donde podrá admirar el pintoresco paso del tren. Visite el Orfanato de Elefantes de Udawalawe para observar de cerca a los elefantes rescatados. Contemple el esplendor natural de las cataratas de Ravana, una de las más impresionantes de la isla. Suba al Pequeño Pico de Adán para disfrutar de unas espectaculares vistas panorámicas que capturan la esencia de las tierras altas de Sri Lanka. Culmine su aventura con un breve viaje en tren a través de los pintorescos paisajes de Ella, creando recuerdos inolvidables de este encantador viaje. Vehículo privado desde hotel o aeropuerto, chófer guía de habla inglesa, y pago en Sri Lanka tras la confirmación.",
       "tourType": "Tour de un día",
       "itinerary": [
         {
@@ -200,7 +200,7 @@
             {
               "type": "Visita guiada",
               "title": {
-                "title": "Pequeño pico Adams",
+                "title": "Pequeño Pico de Adán",
                 "icon": "fa-leaf",
                 "color": "#0f6935ff"
               },
@@ -220,7 +220,7 @@
             {
               "type": "Visita guiada",
               "title": {
-                "title": "orfanato de elefantes udawalawa",
+                "title": "Orfanato de elefantes de Udawalawe",
                 "icon": "fa-elephant",
                 "color": "#8e44ad"
               },
@@ -269,9 +269,9 @@
       "highlights": [
         "Puente de los Nueve Arcos",
         "Viajes en tren por Ella",
-        "Pequeño pico Adams",
+        "Pequeño Pico de Adán",
         "Cascada de Ravana",
-        "orfanato de elefantes udawalawa"
+        "Orfanato de elefantes de Udawalawe"
       ]
     },
     "galle-day-tour": {
@@ -306,7 +306,7 @@
                 "icon": "fa-Galle Dutch Fort",
                 "color": "#8e44ad"
               },
-              "description": "Explore el sitio del Fuerte Holandés de Galle, declarado Patrimonio de la Humanidad por la UNESCO, rico en historia colonial e impresionantes vistas al océano.",
+              "description": "Descubra el sitio del Fuerte Holandés de Galle, declarado Patrimonio de la Humanidad por la UNESCO, rico en historia colonial e impresionantes vistas al océano.",
               "image": "assets/img/onedayTour/Galle/5.jpg"
             },
             {
@@ -390,7 +390,7 @@
       "duration": "Un día",
       "persons": "1-20 personas",
       "filecode": "kandy-day-tour",
-      "overview": "Este viaje de un día a Kandy le lleva a través de la capital cultural de Sri Lanka. Visite la Fundación Millennium Elephant o el Orfanato de Elefantes de Pinnawala, explore el sagrado Templo del Diente de Buda, disfrute de la visita a una fábrica y plantación de té, relájese junto al lago de Kandy y su mirador, y opcionalmente haga una parada en un jardín de hierbas y especias. Perfecto para viajeros que buscan cultura, naturaleza y tradición en un solo día. Vehículo privado desde hotel o aeropuerto, chófer guía de habla inglesa, y pago en Sri Lanka tras la confirmación. Excursión privada de un día a Kandy con recogida en hotel: elefantes, Templo del Diente, fábrica de té y vistas del lago según el ritmo del grupo.",
+      "overview": "Este viaje de un día a Kandy le lleva a través de la capital cultural de Sri Lanka. Visite la Fundación Millennium Elephant o el Orfanato de Elefantes de Pinnawala, descubra el sagrado Templo del Diente de Buda, disfrute de la visita a una fábrica y plantación de té, relájese junto al lago de Kandy y su mirador, y opcionalmente haga una parada en un jardín de hierbas y especias. Perfecto para viajeros que buscan cultura, naturaleza y tradición en un solo día. Vehículo privado desde hotel o aeropuerto, chófer guía de habla inglesa, y pago en Sri Lanka tras la confirmación. Excursión privada de un día a Kandy con recogida en hotel: elefantes, Templo del Diente, fábrica de té y vistas del lago según el ritmo del grupo.",
       "tourType": "Tour de un día",
       "itinerary": [
         {
@@ -434,7 +434,7 @@
                 "icon": "fa-leaf",
                 "color": "#27ae60"
               },
-              "description": "Explore una fábrica y una plantación de té y aprenda cómo se produce el mundialmente famoso té de Ceilán.",
+              "description": "Descubra una fábrica y una plantación de té y aprenda cómo se produce el mundialmente famoso té de Ceilán.",
               "image": "assets/img/onedayTour/kandy/5.jpg"
             },
             {
@@ -679,7 +679,7 @@
         },
         {
           "day": 2,
-          "title": "Tour cultural de Hill Country y Kandy",
+          "title": "Tour cultural por las tierras altas y Kandy",
           "activities": [
             {
               "type": "Visita a la cascada",
@@ -688,7 +688,7 @@
                 "icon": "fa-water",
                 "color": "#3498db"
               },
-              "description": "Deténgase en Ramboda Falls, una impresionante cascada ubicada en la pintoresca región montañosa de Sri Lanka.",
+              "description": "Deténgase en las cascadas de Ramboda, una impresionante cascada ubicada en la pintoresca región montañosa de Sri Lanka.",
               "image": "assets/img/2daysTours/13.jpg"
             },
             {
@@ -777,7 +777,7 @@
       "duration": "2 días",
       "persons": "1-20 personas",
       "filecode": "2-day-ella-yala-private-tour-sri-lanka",
-      "overview": "Viva un inolvidable viaje privado de 2 días a través de las escénicas montañas y el salvaje sur de Sri Lanka. El primer día, explore lo más destacado de Ella, incluido el icónico Puente de los Nueve Arcos, suba al Pequeño Pico de Adán, disfrute de la emocionante tirolina Flying Ravana y visite las hermosas cataratas de Ravana antes de pasar la noche en un hotel de 4 estrellas en Ella. El segundo día, embárquese en un emocionante safari por el Parque Nacional de Yala, hogar de la mayor concentración de leopardos del mundo, junto con elefantes, cocodrilos y una abundante avifauna. Este tour privado finaliza cómodamente en el aeropuerto o en su hotel. Vehículo privado desde hotel o aeropuerto, chófer guía de habla inglesa, y pago en Sri Lanka tras la confirmación. Dos días enfocados en las colinas de Ella y el jeep safari en Yala, con noche en hotel seleccionado y traslado privado desde y hacia su base.",
+      "overview": "Viva un inolvidable viaje privado de 2 días a través de las escénicas montañas y el salvaje sur de Sri Lanka. El primer día, descubra lo más destacado de Ella, incluido el icónico Puente de los Nueve Arcos, suba al Pequeño Pico de Adán, disfrute de la emocionante tirolina Flying Ravana y visite las hermosas cataratas de Ravana antes de pasar la noche en un hotel de 4 estrellas en Ella. El segundo día, embárquese en un emocionante safari por el Parque Nacional de Yala, hogar de la mayor concentración de leopardos del mundo, junto con elefantes, cocodrilos y una abundante avifauna. Este tour privado finaliza cómodamente en el aeropuerto o en su hotel. Vehículo privado desde hotel o aeropuerto, chófer guía de habla inglesa, y pago en Sri Lanka tras la confirmación. Dos días enfocados en las colinas de Ella y el jeep safari en Yala, con noche en hotel seleccionado y traslado privado desde y hacia su base.",
       "tourType": "Circuito privado",
       "itinerary": [
         {
@@ -861,7 +861,7 @@
                 "icon": "fa-water",
                 "color": "#3498db"
               },
-              "description": "Ravana Falls está arraigada en mitos y folclore. Se cree que el rey demonio Ravana, de la epopeya Ramayana, escondió a Sita en la cueva detrás de la cascada después de que la secuestró y la trajo de regreso.",
+              "description": "Las cascadas de Ravana están arraigadas en mitos y folclore. Se cree que el rey demonio Ravana, de la epopeya Ramayana, escondió a Sita en la cueva detrás de la cascada después de que la secuestró y la trajo de regreso.",
               "image": "assets/img/7dayschange/zauxzn86ulp9ddnrzlvw.jpg"
             }
           ]
@@ -916,11 +916,11 @@
       "id": "4-day-sri-lanka-tour",
       "slug": "tour-sri-lanka-4-dias",
       "title": "Tour Sri Lanka 4 días | Chófer privado",
-      "description": "Explore Sri Lanka en 4 días inolvidables que incluyen el patrimonio cultural de Kandy, las montañas de Ella, la aventura del safari en Yala y la impresionante costa sur.",
+      "description": "Descubra Sri Lanka en 4 días inolvidables que incluyen el patrimonio cultural de Kandy, las montañas de Ella, la aventura del safari en Yala y la impresionante costa sur.",
       "duration": "4 días",
       "persons": "1-20 personas",
       "filecode": "4-day-sri-lanka-tour",
-      "overview": "Descubra la combinación perfecta de cultura, belleza escénica, fauna salvaje y encanto costero de Sri Lanka en este tour privado de 4 días. Visite la ciudad sagrada de Kandy, viva las impresionantes montañas de Ella, disfrute de un emocionante safari en el Parque Nacional de Yala y explore el histórico Fuerte de Galle antes de su traslado al aeropuerto. Vehículo privado desde hotel o aeropuerto, chófer guía de habla inglesa, y pago en Sri Lanka tras la confirmación.",
+      "overview": "Descubra la combinación perfecta de cultura, belleza escénica, fauna salvaje y encanto costero de Sri Lanka en este tour privado de 4 días. Visite la ciudad sagrada de Kandy, viva las impresionantes montañas de Ella, disfrute de un emocionante safari en el Parque Nacional de Yala y descubra el histórico Fuerte de Galle antes de su traslado al aeropuerto. Vehículo privado desde hotel o aeropuerto, chófer guía de habla inglesa, y pago en Sri Lanka tras la confirmación.",
       "tourType": "Circuito privado",
       "itinerary": [
         {
@@ -944,7 +944,7 @@
                 "icon": "fa-place-of-worship",
                 "color": "#2980b9"
               },
-              "description": "Explore Sri Dalada Maligawa, uno de los templos budistas más sagrados del mundo, hogar de la reliquia del diente sagrado del Señor Buda.",
+              "description": "Visite Sri Dalada Maligawa, uno de los templos budistas más sagrados del mundo, hogar de la reliquia del diente sagrado del Señor Buda.",
               "image": "assets/img/5daysTours/14.jpg"
             },
             {
@@ -964,13 +964,13 @@
                 "icon": "fa-mountain",
                 "color": "#8e44ad"
               },
-              "description": "Deténgase en Kandy View Point para disfrutar de vistas panorámicas de la ciudad de Kandy, el lago y las colinas circundantes.",
+              "description": "Deténgase en el mirador de Kandy para disfrutar de vistas panorámicas de la ciudad de Kandy, el lago y las colinas circundantes.",
               "image": "assets/img/5daysTours/476465443_947365727374414_5703532547629723678_n.jpg"
             },
             {
               "type": "Alojamiento",
               "title": {
-                "title": "Pasar la noche en el hotel Topez en Kandy",
+                "title": "Pasar la noche en el hotel Topaz en Kandy",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
@@ -1052,7 +1052,7 @@
                 "icon": "fa-water",
                 "color": "#3498db"
               },
-              "description": "Deténgase en Ravana Falls, una de las cascadas más pintorescas de Sri Lanka ubicada a lo largo de la carretera Ella Wellawaya.",
+              "description": "Deténgase en las cascadas de Ravana, una de las cascadas más pintorescas de Sri Lanka ubicada a lo largo de la carretera Ella Wellawaya.",
               "image": "assets/img/5daysTours/n0oxsxmicxgleixkq2rx.jpg"
             },
             {
@@ -1110,7 +1110,7 @@
                 "icon": "fa-landmark",
                 "color": "#8e44ad"
               },
-              "description": "Explore el Fuerte Galle, declarado Patrimonio de la Humanidad por la UNESCO, con arquitectura colonial, murallas y vistas al mar.",
+              "description": "Descubra el Fuerte Galle, declarado Patrimonio de la Humanidad por la UNESCO, con arquitectura colonial, murallas y vistas al mar.",
               "image": "assets/img/5daysTours/22.jpg"
             },
             {
@@ -1173,11 +1173,11 @@
       "id": "5-day-sri-lanka-tour",
       "slug": "tour-sri-lanka-5-dias",
       "title": "Tour Sri Lanka 5 días | Chófer privado",
-      "description": "Explore Sri Lanka en 5 días inolvidables con ciudades antiguas, sitios Patrimonio de la Humanidad de la UNESCO, escénicas plantaciones de té, emocionantes safaris de fauna y relajantes experiencias costeras.",
+      "description": "Descubra Sri Lanka en 5 días inolvidables con ciudades antiguas, sitios Patrimonio de la Humanidad de la UNESCO, escénicas plantaciones de té, emocionantes safaris de fauna y relajantes experiencias costeras.",
       "duration": "5 días",
       "persons": "1-20 personas",
       "filecode": "5-day-sri-lanka-tour",
-      "overview": "Descubra lo más destacado de Sri Lanka en este circuito privado de 5 días perfectamente equilibrado. Viaje por el Triángulo Cultural, explore la Fortaleza de la Roca de Sigiriya, viva el sagrado Templo del Diente de Buda en Kandy, recorra las brumosas plantaciones de té de Nuwara Eliya, disfrute de un emocionante safari en el Parque Nacional de Udawalawe y relájese a lo largo de la hermosa costa suroeste. Con transporte privado, un experimentado conductor guía de habla inglesa y cómodas opciones de alojamiento, este tour ofrece la combinación ideal de cultura, naturaleza, fauna y relajación, perfecto para parejas, familias y grupos pequeños. Vehículo privado desde hotel o aeropuerto, chófer guía de habla inglesa, y pago en Sri Lanka tras la confirmación.",
+      "overview": "Descubra lo más destacado de Sri Lanka en este circuito privado de 5 días perfectamente equilibrado. Viaje por el Triángulo Cultural, descubra la Fortaleza de la Roca de Sigiriya, viva el sagrado Templo del Diente de Buda en Kandy, recorra las brumosas plantaciones de té de Nuwara Eliya, disfrute de un emocionante safari en el Parque Nacional de Udawalawe y relájese a lo largo de la hermosa costa suroeste. Con transporte privado, un experimentado conductor guía de habla inglesa y cómodas opciones de alojamiento, este tour ofrece la combinación ideal de cultura, naturaleza, fauna y relajación, perfecto para parejas, familias y grupos pequeños. Vehículo privado desde hotel o aeropuerto, chófer guía de habla inglesa, y pago en Sri Lanka tras la confirmación.",
       "tourType": "Circuito privado",
       "itinerary": [
         {
@@ -1240,7 +1240,7 @@
                 "icon": "fa-mountain",
                 "color": "#e74c3c"
               },
-              "description": "Suba a la Fortaleza de la Roca del León de Sigiriya, declarada Patrimonio de la Humanidad por la UNESCO, un palacio real del siglo V que se eleva espectacularmente sobre las llanuras selváticas. Explore frescos antiguos, el Muro de los Espejos y las vistas panorámicas de la cumbre.",
+              "description": "Suba a la Fortaleza de la Roca del León de Sigiriya, declarada Patrimonio de la Humanidad por la UNESCO, un palacio real del siglo V que se eleva espectacularmente sobre las llanuras selváticas. Descubra frescos antiguos, el Muro de los Espejos y las vistas panorámicas de la cumbre.",
               "image": "assets/img/5daysTours/c8dyxgodivrwf4hxzziq.jpg"
             },
             {
@@ -1250,7 +1250,7 @@
                 "icon": "fa-place-of-worship",
                 "color": "#2980b9"
               },
-              "description": "Visite Sri Dalada Maligawa en Kandy, uno de los templos budistas más sagrados del mundo. Sea testigo de los rituales tradicionales y admire la hermosa arquitectura de Kandy del templo.",
+              "description": "Visite Sri Dalada Maligawa en Kandy, uno de los templos budistas más sagrados del mundo. Sea testigo de los rituales tradicionales y contemple la hermosa arquitectura de Kandy del templo.",
               "image": "assets/img/5daysTours/4.jpg"
             },
             {
@@ -1290,7 +1290,7 @@
                 "icon": "fa-tree",
                 "color": "#16a085"
               },
-              "description": "Explore uno de los mejores jardines botánicos de Asia, con orquídeas exóticas, imponentes avenidas de palmeras, plantas medicinales y hermosos jardines a lo largo del río Mahaweli.",
+              "description": "Descubra uno de los mejores jardines botánicos de Asia, con orquídeas exóticas, imponentes avenidas de palmeras, plantas medicinales y hermosos jardines a lo largo del río Mahaweli.",
               "image": "assets/img/5daysTours/26.jpg"
             },
             {
@@ -1300,7 +1300,7 @@
                 "icon": "fa-water",
                 "color": "#3498db"
               },
-              "description": "Deténgase en Ramboda Falls, una de las cascadas más altas de Sri Lanka, rodeada de pintorescas plantaciones de té y aire fresco de la montaña.",
+              "description": "Deténgase en las cascadas de Ramboda, una de las cascadas más altas de Sri Lanka, rodeada de pintorescas plantaciones de té y aire fresco de la montaña.",
               "image": "assets/img/5daysTours/27.jpg"
             },
             {
@@ -1444,7 +1444,7 @@
       "id": "6-day-sri-lanka-private-tour",
       "slug": "tour-privado-sri-lanka-6-dias",
       "title": "Tour Sri Lanka 6 días | Chófer privado",
-      "description": "Explore Sri Lanka en 6 días inolvidables con ciudades antiguas, sitios Patrimonio de la Humanidad de la UNESCO, escénicas plantaciones de té, emocionantes safaris de fauna y relajantes experiencias costeras.",
+      "description": "Descubra Sri Lanka en 6 días inolvidables con ciudades antiguas, sitios Patrimonio de la Humanidad de la UNESCO, escénicas plantaciones de té, emocionantes safaris de fauna y relajantes experiencias costeras.",
       "duration": "6 días",
       "persons": "1-20 personas",
       "filecode": "6-day-sri-lanka-private-tour",
@@ -1521,7 +1521,7 @@
                 "icon": "fa-place-of-worship",
                 "color": "#2980b9"
               },
-              "description": "Después de refrescarse en Hiriwadunna Village, el siguiente paso será dirigirse al Templo de la Cueva Real de Dambulla, un lugar sagrado de peregrinación durante 22 siglos.",
+              "description": "Después de refrescarse en la aldea de Hiriwadunna, el siguiente paso será dirigirse al Templo de la Cueva Real de Dambulla, un lugar sagrado de peregrinación durante 22 siglos.",
               "image": "assets/img/7dayschange/d2ap1r8hoijw6wsm5xgy.jpg"
             },
             {
@@ -1701,7 +1701,7 @@
                 "icon": "fa-water",
                 "color": "#3498db"
               },
-              "description": "Ravana Falls está arraigada en mitos y folclore. Se cree que el rey demonio Ravana, de la epopeya Ramayana, escondió a Sita en la cueva detrás de la cascada después de que la secuestró y la trajo de regreso.",
+              "description": "Las cascadas de Ravana están arraigadas en mitos y folclore. Se cree que el rey demonio Ravana, de la epopeya Ramayana, escondió a Sita en la cueva detrás de la cascada después de que la secuestró y la trajo de regreso.",
               "image": "assets/img/7dayschange/zauxzn86ulp9ddnrzlvw.jpg"
             },
             {
@@ -1831,7 +1831,7 @@
                 "icon": "fa-paw",
                 "color": "#27ae60"
               },
-              "description": "Explore el parque nacional más grande de Sri Lanka en un safari en jeep 4x4 de 5 horas. Observe leopardos, osos perezosos, elefantes, ciervos, cocodrilos y diversas aves.",
+              "description": "Descubra el parque nacional más grande de Sri Lanka en un safari en jeep 4x4 de 5 horas. Observe leopardos, osos perezosos, elefantes, ciervos, cocodrilos y diversas aves.",
               "image": "assets/img/5daysTours/37.jpg"
             },
             {
@@ -1871,7 +1871,7 @@
                 "icon": "fa-landmark",
                 "color": "#e67e22"
               },
-              "description": "Explore uno de los monumentos budistas más sagrados de Sri Lanka.",
+              "description": "Descubra uno de los monumentos budistas más sagrados de Sri Lanka.",
               "image": "assets/img/5daysTours/40.jpg"
             },
             {
@@ -2081,7 +2081,7 @@
                 "icon": "fa-water",
                 "color": "#3498db"
               },
-              "description": "Ravana Falls está arraigada en mitos y folclore. Se cree que el rey demonio Ravana, de la epopeya Ramayana, escondió a Sita en la cueva detrás de la cascada después de que la secuestró y la trajo de regreso.",
+              "description": "Las cascadas de Ravana están arraigadas en mitos y folclore. Se cree que el rey demonio Ravana, de la epopeya Ramayana, escondió a Sita en la cueva detrás de la cascada después de que la secuestró y la trajo de regreso.",
               "image": "assets/img/7dayschange/zauxzn86ulp9ddnrzlvw.jpg"
             },
             {
@@ -2133,7 +2133,7 @@
                 "icon": "fa-ship",
                 "color": "#16a085"
               },
-              "description": "Experimente un safari panorámico en barco por los bosques de manglares y las pequeñas islas del río Madu. Visite plantaciones tradicionales de canela y explore uno de los ecosistemas de humedales más bellos de Sri Lanka.",
+              "description": "Experimente un safari panorámico en barco por los bosques de manglares y las pequeñas islas del río Madu. Visite plantaciones tradicionales de canela y descubra uno de los ecosistemas de humedales más bellos de Sri Lanka.",
               "image": "assets/img/5daysTours/32.jpg"
             }
           ]
@@ -2206,7 +2206,7 @@
                 "icon": "fa-paw",
                 "color": "#27ae60"
               },
-              "description": "Explore el parque nacional más grande de Sri Lanka en un safari en jeep 4x4 de 5 horas. Observe leopardos, osos perezosos, elefantes, ciervos, cocodrilos y diversas aves.",
+              "description": "Descubra el parque nacional más grande de Sri Lanka en un safari en jeep 4x4 de 5 horas. Observe leopardos, osos perezosos, elefantes, ciervos, cocodrilos y diversas aves.",
               "image": "assets/img/5daysTours/37.jpg"
             },
             {
@@ -2246,7 +2246,7 @@
                 "icon": "fa-landmark",
                 "color": "#e67e22"
               },
-              "description": "Explore uno de los monumentos budistas más sagrados de Sri Lanka.",
+              "description": "Descubra uno de los monumentos budistas más sagrados de Sri Lanka.",
               "image": "assets/img/5daysTours/40.jpg"
             },
             {
@@ -2520,7 +2520,7 @@
                 "icon": "fa-ship",
                 "color": "#16a085"
               },
-              "description": "Experimente un safari panorámico en barco por los bosques de manglares y las pequeñas islas del río Madu. Visite plantaciones tradicionales de canela y explore uno de los ecosistemas de humedales más bellos de Sri Lanka.",
+              "description": "Experimente un safari panorámico en barco por los bosques de manglares y las pequeñas islas del río Madu. Visite plantaciones tradicionales de canela y descubra uno de los ecosistemas de humedales más bellos de Sri Lanka.",
               "image": "assets/img/5daysTours/32.jpg"
             }
           ]
@@ -2591,7 +2591,7 @@
                 "icon": "fa-paw",
                 "color": "#27ae60"
               },
-              "description": "Explore el parque nacional más grande de Sri Lanka en un safari en jeep 4x4 de 5 horas. Observe leopardos, osos perezosos, elefantes, ciervos, cocodrilos y diversas aves.",
+              "description": "Descubra el parque nacional más grande de Sri Lanka en un safari en jeep 4x4 de 5 horas. Observe leopardos, osos perezosos, elefantes, ciervos, cocodrilos y diversas aves.",
               "image": "assets/img/5daysTours/37.jpg"
             },
             {
@@ -2631,7 +2631,7 @@
                 "icon": "fa-landmark",
                 "color": "#e67e22"
               },
-              "description": "Explore uno de los monumentos budistas más sagrados de Sri Lanka.",
+              "description": "Descubra uno de los monumentos budistas más sagrados de Sri Lanka.",
               "image": "assets/img/5daysTours/40.jpg"
             },
             {
@@ -2951,7 +2951,7 @@
                 "icon": "fa-ship",
                 "color": "#16a085"
               },
-              "description": "Experimente un safari panorámico en barco por los bosques de manglares y las pequeñas islas del río Madu. Visite plantaciones tradicionales de canela y explore uno de los ecosistemas de humedales más bellos de Sri Lanka.",
+              "description": "Experimente un safari panorámico en barco por los bosques de manglares y las pequeñas islas del río Madu. Visite plantaciones tradicionales de canela y descubra uno de los ecosistemas de humedales más bellos de Sri Lanka.",
               "image": "assets/img/5daysTours/32.jpg"
             },
             {
@@ -3023,7 +3023,7 @@
                 "icon": "fa-store",
                 "color": "#FF4500"
               },
-              "description": "Colombo Fort Market es un centro bullicioso que ofrece una combinación de productos locales, ropa, especias y comida callejera, lo que brinda una vibrante experiencia de compras en el corazón de la ciudad.",
+              "description": "El mercado de Colombo Fort es un centro bullicioso que ofrece una combinación de productos locales, ropa, especias y comida callejera, lo que brinda una vibrante experiencia de compras en el corazón de la ciudad.",
               "image": "assets/img/7daystour/vlk48jx8ywhuzyqlvqg8.jpg"
             },
             {

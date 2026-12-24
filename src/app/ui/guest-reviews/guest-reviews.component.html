@@ -1,0 +1,96 @@
+<section class="gr" *transloco="let t; scope: 'common'; prefix: 'common'" aria-labelledby="gr-title">
+  <div class="gr__inner">
+    <header class="gr__header">
+      <h2 id="gr-title" class="gr__title">{{ heading || t('reviews.heading') }}</h2>
+      <p class="gr__sub">{{ t('reviews.subheading') }}</p>
+
+      <div class="gr__scores">
+        <a class="gr__score gr__score--tripadvisor" [href]="tripadvisorUrl" target="_blank" rel="noopener">
+          <span class="gr__score-name">Tripadvisor</span>
+          <span class="gr__score-value">{{ score(scores.tripadvisor) }}</span>
+          <span class="gr__dots" [attr.aria-label]="t('reviews.ratingAria', { n: 5 })">
+            <span *ngFor="let s of stars" class="gr__dot"></span>
+          </span>
+        </a>
+        <a class="gr__score gr__score--google" [href]="googleUrl" target="_blank" rel="noopener">
+          <span class="gr__score-name">Google</span>
+          <span class="gr__score-value">{{ score(scores.google) }}</span>
+          <span class="gr__stars" [attr.aria-label]="t('reviews.ratingAria', { n: 5 })">
+            <span *ngFor="let s of stars" class="gr__star">★</span>
+          </span>
+        </a>
+      </div>
+
+      <div class="gr__tabs" *ngIf="browsable" role="tablist">
+        <button type="button" role="tab" class="gr__tab" [class.is-active]="filter === 'all'" [attr.aria-selected]="filter === 'all'" (click)="setFilter('all')">
+          {{ t('reviews.filterAll') }} ({{ counts.all }})
+        </button>
+        <button type="button" role="tab" class="gr__tab" [class.is-active]="filter === 'tripadvisor'" [attr.aria-selected]="filter === 'tripadvisor'" (click)="setFilter('tripadvisor')">
+          Tripadvisor ({{ counts.tripadvisor }})
+        </button>
+        <button type="button" role="tab" class="gr__tab" [class.is-active]="filter === 'google'" [attr.aria-selected]="filter === 'google'" (click)="setFilter('google')">
+          Google ({{ counts.google }})
+        </button>
+      </div>
+    </header>
+
+    <div class="gr__grid">
+      <article class="gr__card" *ngFor="let r of visible; trackBy: trackById" [class.gr__card--google]="r.source === 'google'">
+        <div class="gr__top">
+          <span class="gr__avatar" aria-hidden="true">{{ r.author.charAt(0) | uppercase }}</span>
+          <div class="gr__who">
+            <p class="gr__author">{{ r.author }}</p>
+            <p class="gr__country" *ngIf="r.flagCode">
+              <img class="gr__flag" width="20" height="15" loading="lazy" decoding="async"
+                   [src]="'https://flagcdn.com/20x15/' + r.flagCode + '.png'"
+                   [attr.srcset]="'https://flagcdn.com/40x30/' + r.flagCode + '.png 2x'"
+                   [alt]="r.countryName" />
+              <span>{{ r.countryName }}</span>
+            </p>
+          </div>
+          <span class="gr__badge" [class.gr__badge--google]="r.source === 'google'">{{ r.source === 'google' ? 'Google' : 'Tripadvisor' }}</span>
+        </div>
+
+        <div class="gr__rating" [attr.aria-label]="t('reviews.ratingAria', { n: r.rating })">
+          <ng-container *ngIf="r.source === 'tripadvisor'; else gStars">
+            <span *ngFor="let s of stars" class="gr__dot" [class.is-off]="s > r.rating"></span>
+          </ng-container>
+          <ng-template #gStars>
+            <span *ngFor="let s of stars" class="gr__star" [class.is-off]="s > r.rating">★</span>
+          </ng-template>
+          <span class="gr__date">{{ r.dateLabel }}</span>
+        </div>
+
+        <h3 class="gr__headline" *ngIf="r.title">{{ r.title }}</h3>
+        <p class="gr__text" [class.is-clamped]="r.long && !expanded.has(r.id)">{{ r.text }}</p>
+        <button *ngIf="r.long" type="button" class="gr__more" (click)="toggle(r.id)" [attr.aria-expanded]="expanded.has(r.id)">
+          {{ expanded.has(r.id) ? t('reviews.readLess') : t('reviews.readMore') }}
+        </button>
+
+        <p class="gr__translated" *ngIf="r.translatedFrom">{{ t('reviews.translated', { lang: r.languageName }) }}</p>
+
+        <footer class="gr__foot">
+          <ng-container *ngIf="r.tour">
+            <a *ngIf="r.tourLink; else tourText" class="gr__tour" [routerLink]="r.tourLink">
+              <i class="fa fa-route" aria-hidden="true"></i> {{ t('reviews.tour.' + r.tour) }}
+            </a>
+            <ng-template #tourText>
+              <span class="gr__tour"><i class="fa fa-route" aria-hidden="true"></i> {{ t('reviews.tour.' + r.tour) }}</span>
+            </ng-template>
+          </ng-container>
+          <a class="gr__source" [href]="r.url" target="_blank" rel="noopener nofollow">
+            {{ t('reviews.readOn', { source: r.source === 'google' ? 'Google' : 'Tripadvisor' }) }}
+          </a>
+        </footer>
+      </article>
+    </div>
+
+    <div class="gr__actions">
+      <button *ngIf="hasMore" type="button" class="gr__btn" (click)="showMore()">{{ t('reviews.showMore') }}</button>
+      <a *ngIf="showAllLink && !browsable" class="gr__btn" [routerLink]="testimonialsLink">
+        {{ t('reviews.seeAll', { n: counts.all }) }}
+      </a>
+      <a class="gr__btn gr__btn--ghost" [href]="tripadvisorUrl" target="_blank" rel="noopener">{{ t('reviews.writeReview') }}</a>
+    </div>
+  </div>
+</section>

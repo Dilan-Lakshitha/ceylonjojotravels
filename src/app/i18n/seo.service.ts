@@ -217,10 +217,13 @@ export class SeoService {
 
   /** Soft-404 / unknown paths: keep out of the index. */
   applyNotFoundSeo(): void {
-    this.title.setTitle('Page not found | Ceylon Jojo Travels');
+    const nfTitle = this.transloco.translate('notFound.title', {}, 'common');
+    const nfCopy = this.transloco.translate('notFound.copy', {}, 'common');
+    const ok = (v: string, key: string) => !!v && !v.endsWith(key);
+    this.title.setTitle(`${ok(nfTitle, 'notFound.title') ? nfTitle : 'Page not found'} | Ceylon Jojo Travels`);
     this.meta.updateTag({
       name: 'description',
-      content: 'This page does not exist on Ceylon JOJO Travels.',
+      content: ok(nfCopy, 'notFound.copy') ? nfCopy : 'This page does not exist on Ceylon JOJO Travels.',
     });
     this.meta.updateTag({ name: 'robots', content: 'noindex, nofollow' });
     this.clearJsonLd();
@@ -251,7 +254,7 @@ export class SeoService {
       description: this.readSeoKey('org', 'description', opts.lang) || undefined,
       logo: 'https://ceylonjojotravels.com/assets/images/brand/logo-112.png',
       email: 'ceylonjojotravels@gmail.com',
-      telephone: '+447375612946',
+      telephone: '+94704293585',
       knowsLanguage: AVAILABLE_LANGS,
       areaServed: { '@type': 'Country', name: 'Sri Lanka' },
       makesOffer: [

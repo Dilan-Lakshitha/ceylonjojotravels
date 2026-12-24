@@ -21,7 +21,7 @@ import {
 import { TourCardComponent } from '../../ui/tour-card/tour-card.component';
 import { TourBookingFormComponent } from '../../ui/tour-booking-form/tour-booking-form.component';
 import { AccordionPanelComponent } from '../../ui/accordion-panel/accordion-panel.component';
-import { ElfsightReviewsComponent } from '../../ui/elfsight-reviews/elfsight-reviews.component';
+import { GuestReviewsComponent } from '../../ui/guest-reviews/guest-reviews.component';
 import { CountryService } from '../../Services/country.service';
 import { TourPriceService } from '../../Services/tour-price.service';
 import { TourContentService, TourCatalogItem, TourDetailContent } from '../../i18n/tour-content.service';
@@ -67,7 +67,7 @@ const SWIPE_THRESHOLD_PX = 48;
     TourCardComponent,
     TourBookingFormComponent,
     AccordionPanelComponent,
-    ElfsightReviewsComponent,
+    GuestReviewsComponent,
   ],
   templateUrl: './tour-detail-page.component.html',
   styleUrls: ['./tour-detail-page.component.css'],

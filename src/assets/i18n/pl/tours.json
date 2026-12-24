@@ -220,7 +220,7 @@
             {
               "type": "Wycieczka z przewodnikiem",
               "title": {
-                "title": "sierociniec dla słoni udawalawa",
+                "title": "Sierociniec słoni w Udawalawe",
                 "icon": "fa-elephant",
                 "color": "#8e44ad"
               },
@@ -271,7 +271,7 @@
         "Wycieczki pociągiem Elli",
         "Mały Szczyt Adamsa",
         "Wodospad Rawany",
-        "sierociniec dla słoni udawalawa"
+        "Sierociniec słoni w Udawalawe"
       ]
     },
     "galle-day-tour": {
@@ -658,7 +658,7 @@
             {
               "type": "Przygoda",
               "title": {
-                "title": "Latająca linia Zip Ravana",
+                "title": "Tyrolka Flying Ravana",
                 "icon": "fa-bolt",
                 "color": "#e74c3c"
               },
@@ -764,7 +764,7 @@
         "Dom tranzytowy dla słoni Udawalawa",
         "Most Dziewięciu Łuków",
         "Mały Szczyt Adama",
-        "Latająca linia Zip Ravana",
+        "Tyrolka Flying Ravana",
         "Wodospad Rawany",
         "Wodospad Rambody"
       ]
@@ -807,7 +807,7 @@
             {
               "type": "Przygoda",
               "title": {
-                "title": "Latająca linia Zip Ravana",
+                "title": "Tyrolka Flying Ravana",
                 "icon": "fa-bolt",
                 "color": "#e74c3c"
               },
@@ -906,7 +906,7 @@
       "highlights": [
         "Most Dziewięciu Łuków",
         "Mały Szczyt Adama",
-        "Latająca linia Zip Ravana",
+        "Tyrolka Flying Ravana",
         "Wodospad Rawany",
         "Hotel Oak Ray Ella Gap",
         "Park Narodowy Yala"
@@ -970,7 +970,7 @@
             {
               "type": "Zakwaterowanie",
               "title": {
-                "title": "Nocleg w hotelu Topez w Kandy",
+                "title": "Nocleg w hotelu Topaz w Kandy",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
@@ -1240,7 +1240,7 @@
                 "icon": "fa-mountain",
                 "color": "#e74c3c"
               },
-              "description": "Wejdź na wpisaną na Listę Światowego Dziedzictwa UNESCO Twierdzę Sigiriya Lion Rock, pałac królewski z V wieku, wznoszący się dramatycznie nad równinami dżungli. Odkryj starożytne freski, Lustrzaną Ścianę i panoramiczne widoki na szczyt.",
+              "description": "Wejdź na wpisaną na Listę Światowego Dziedzictwa UNESCO Twierdzę Sigiriya, czyli Lwią Skałę, pałac królewski z V wieku, wznoszący się dramatycznie nad równinami dżungli. Odkryj starożytne freski, Lustrzaną Ścianę i panoramiczne widoki na szczyt.",
               "image": "assets/img/5daysTours/c8dyxgodivrwf4hxzziq.jpg"
             },
             {
@@ -1448,7 +1448,7 @@
       "duration": "6 dni",
       "persons": "1-20 osób",
       "filecode": "6-day-sri-lanka-private-tour",
-      "overview": "Jesteśmy tu, aby zorganizować idealne wakacje, o których zawsze marzyłeś na 'Rajskiej Wyspie', Sri Lance. Nasz pakiet podróżny na 6 dni (5 nocy) jest zaplanowany w taki sposób, że obejmiesz nie tylko wszystkie słynne atrakcje, ale także niektóre rzadkie doświadczenia, które są wyjątkowe dla Ceylon Jojo Travels, przy zakwaterowaniu naszych gości w najlepszych hotelach kategorii 4-gwiazdkowej na Sri Lance w opcji ze śniadaniem i obiadokolacją. Safari w Yala, Sigiriya, Most Dziewięciu Łuków w Elli, przejazd pociągiem przez Ellę, Świątynia Zęba Buddy w Kandy, wodospad Ramboda, wejście na Mały Szczyt Adama, Nuwara Eliya, Fort Galle i rejs po rzece Bentota to tylko niektóre z głównych atrakcji, które obejmiesz podczas podróży. Łącznie odwiedzisz 28 atrakcji obejmujących 10 dystryktów Sri Lanki, korzystając z prywatnego transportu. Prywatny samochód z hotelu lub lotniska, przewodnik-kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
+      "overview": "Jesteśmy tu, aby zorganizować idealne wakacje, o których zawsze marzyłeś na „Rajskiej Wyspie”, Sri Lance. Nasz pakiet podróżny na 6 dni (5 nocy) jest zaplanowany w taki sposób, że obejmiesz nie tylko wszystkie słynne atrakcje, ale także niektóre rzadkie doświadczenia, które są wyjątkowe dla Ceylon Jojo Travels, przy zakwaterowaniu naszych gości w najlepszych hotelach kategorii 4-gwiazdkowej na Sri Lance w opcji ze śniadaniem i obiadokolacją. Safari w Yala, Sigiriya, Most Dziewięciu Łuków w Elli, przejazd pociągiem przez Ellę, Świątynia Zęba Buddy w Kandy, wodospad Ramboda, wejście na Mały Szczyt Adama, Nuwara Eliya, Fort Galle i rejs po rzece Bentota to tylko niektóre z głównych atrakcji, które obejmiesz podczas podróży. Łącznie odwiedzisz 28 atrakcji obejmujących 10 dystryktów Sri Lanki, korzystając z prywatnego transportu. Prywatny samochód z hotelu lub lotniska, przewodnik-kierowca po polsku lub angielsku oraz płatność na Sri Lance po potwierdzeniu.",
       "tourType": "Wycieczka objazdowa",
       "itinerary": [
         {
@@ -3023,7 +3023,7 @@
                 "icon": "fa-store",
                 "color": "#FF4500"
               },
-              "description": "Colombo Fort Market to tętniące życiem centrum oferujące mieszankę lokalnych towarów, odzieży, przypraw i ulicznego jedzenia, zapewniające tętniące życiem zakupy w samym sercu miasta.",
+              "description": "Targ w dzielnicy Colombo Fort to tętniące życiem centrum oferujące mieszankę lokalnych towarów, odzieży, przypraw i ulicznego jedzenia, zapewniające tętniące życiem zakupy w samym sercu miasta.",
               "image": "assets/img/7daystour/vlk48jx8ywhuzyqlvqg8.jpg"
             },
             {

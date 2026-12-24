@@ -13,7 +13,7 @@ import { DestinationCardComponent } from '../../ui/destination-card/destination-
 import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { RouterModule } from '@angular/router';
 import { ContactUsComponent } from '../../sharedComponents/contact-us-component/contact-us-component';
-import { ElfsightReviewsComponent } from '../../ui/elfsight-reviews/elfsight-reviews.component';
+import { GuestReviewsComponent } from '../../ui/guest-reviews/guest-reviews.component';
 import { TranslocoModule, TranslocoService } from '@jsverse/transloco';
 import { Subscription } from 'rxjs';
 import { CountryService } from '../../Services/country.service';
@@ -34,7 +34,7 @@ type PricedTour = TourCatalogItem & { price: number; link: any[] };
     DestinationCardComponent,
     RouterModule,
     ContactUsComponent,
-    ElfsightReviewsComponent,
+    GuestReviewsComponent,
     TranslocoModule,
   ],
   templateUrl: './home-page-component.html',

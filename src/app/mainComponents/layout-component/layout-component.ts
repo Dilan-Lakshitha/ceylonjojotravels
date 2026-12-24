@@ -38,7 +38,11 @@ export class LayoutComponent implements OnInit, OnDestroy {
   testimonialsLink: any[] = ['/', 'en', 'customer-testimonials'];
   tour7Link: any[] = ['/', 'en', 'tours', '7-day-sri-lanka-tour'];
   footerTours: Array<{ title: string; link: any[] }> = [];
+  footerDayTours: Array<{ title: string; link: any[] }> = [];
+  footerMultiTours: Array<{ title: string; link: any[] }> = [];
+  readonly year = new Date().getFullYear();
   private catalogTours: Array<{ title: string; id: string }> = [];
+  private catalogDayIds = new Set<string>();
   /** Crawlable alternate URLs for the current page (one per language). */
   langLinks: Record<AppLang, any[]> = {
     en: ['/', 'en'],
@@ -57,6 +61,7 @@ export class LayoutComponent implements OnInit, OnDestroy {
     this.refreshLinks();
     this.subs.add(
       this.tourContent.getCatalog().subscribe((catalog) => {
+        this.catalogDayIds = new Set((catalog.dayTours || []).map((x: any) => x.filecode || x.id));
         this.catalogTours = [...(catalog.dayTours || []), ...(catalog.multiDayTours || [])].map(
           (tour) => ({
             title: tour.title,
@@ -129,6 +134,13 @@ export class LayoutComponent implements OnInit, OnDestroy {
       title: tour.title,
       link: this.localizedRouter.tourLinkCommands(tour.id as TourId, this.activeLang),
     }));
+    const short = (title: string) => (title || '').split('|')[0].trim();
+    const toLink = (tour: { title: string; id: string }) => ({
+      title: short(tour.title),
+      link: this.localizedRouter.tourLinkCommands(tour.id as TourId, this.activeLang),
+    });
+    this.footerDayTours = this.catalogTours.filter((x) => this.catalogDayIds.has(x.id)).map(toLink);
+    this.footerMultiTours = this.catalogTours.filter((x) => !this.catalogDayIds.has(x.id)).map(toLink);
   }
 
   private refreshLangLinks(): void {

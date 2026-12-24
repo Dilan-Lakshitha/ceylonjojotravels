@@ -200,7 +200,7 @@
             {
               "type": "Visita guidata",
               "title": {
-                "title": "Il piccolo picco di Adams",
+                "title": "Il Piccolo Picco di Adamo",
                 "icon": "fa-leaf",
                 "color": "#0f6935ff"
               },
@@ -214,7 +214,7 @@
                 "icon": "fa-water",
                 "color": "#8e44ad"
               },
-              "description": "Ravana Falls, una delle cascate più ampie del paese. Le cascate sono piuttosto impressionanti e puoi arrampicarti su alcune rocce per dare un'occhiata più da vicino.",
+              "description": "Le cascate di Ravana, una delle cascate più ampie del paese. Le cascate sono piuttosto impressionanti e puoi arrampicarti su alcune rocce per dare un'occhiata più da vicino.",
               "image": "assets/img/onedayTour/ella/2.jpg"
             },
             {
@@ -269,7 +269,7 @@
       "highlights": [
         "Ponte dei Nove Archi",
         "Viaggi in treno a Ella",
-        "Il piccolo picco di Adams",
+        "Il Piccolo Picco di Adamo",
         "Cascata Ravana",
         "orfanotrofio degli elefanti Udawalawa"
       ]
@@ -679,7 +679,7 @@
         },
         {
           "day": 2,
-          "title": "Tour culturale di Hill Country e Kandy",
+          "title": "Tour culturale degli altopiani e di Kandy",
           "activities": [
             {
               "type": "Visita alla cascata",
@@ -688,7 +688,7 @@
                 "icon": "fa-water",
                 "color": "#3498db"
               },
-              "description": "Sosta alle Ramboda Falls, una splendida cascata immersa nella pittoresca zona collinare dello Sri Lanka.",
+              "description": "Sosta alle cascate di Ramboda, una splendida cascata immersa nella pittoresca zona collinare dello Sri Lanka.",
               "image": "assets/img/2daysTours/13.jpg"
             },
             {
@@ -728,7 +728,7 @@
         "Veicolo privato con aria condizionata",
         "Autista professionista di lingua inglese",
         "Vitto e alloggio dell'autista",
-        "Pickup e transfer aeroporto/hotel",
+        "Ritiro e transfer aeroporto/hotel",
         "Tariffe carburante e parcheggio",
         "Servizio 24 ore su 24",
         "Chilometraggio illimitato per l'intero tour"
@@ -777,7 +777,7 @@
       "duration": "2 giorni",
       "persons": "1-20 persone",
       "filecode": "2-day-ella-yala-private-tour-sri-lanka",
-      "overview": "Vivi un indimenticabile viaggio di 2 giorni che unisce le suggestive montagne di Ella all'avventura selvaggia del Parco Nazionale di Yala. Il primo giorno, esplora Ella: il ponte dei Nove Archi, il Piccolo Picco di Adamo, la zip line Flying Ravana e le cascate di Ravana, prima di pernottare in un hotel 4 stelle. Il secondo giorno, parti per un emozionante safari nel Parco Nazionale di Yala, celebre per la più alta concentrazione di leopardi al mondo, oltre a elefanti, coccodrilli e una fauna variegata. Questo tour privato termina all'aeroporto o al tuo hotel. Veicolo privato da hotel o aeroporto, autista guida di lingua inglese, e pagamento in Sri Lanka dopo la conferma. Due giorni concentrati su colline di Ella e jeep safari a Yala, con pernottamento in hotel selezionato e trasferimento privato da e verso la vostra base.",
+      "overview": "Vivi un indimenticabile viaggio di 2 giorni che unisce le suggestive montagne di Ella all'avventura selvaggia del Parco Nazionale di Yala. Il primo giorno, esplora Ella: il ponte dei Nove Archi, il Piccolo Picco di Adamo, la zipline Flying Ravana e le cascate di Ravana, prima di pernottare in un hotel 4 stelle. Il secondo giorno, parti per un emozionante safari nel Parco Nazionale di Yala, celebre per la più alta concentrazione di leopardi al mondo, oltre a elefanti, coccodrilli e una fauna variegata. Questo tour privato termina all'aeroporto o al tuo hotel. Veicolo privato da hotel o aeroporto, autista guida di lingua inglese, e pagamento in Sri Lanka dopo la conferma. Due giorni concentrati su colline di Ella e jeep safari a Yala, con pernottamento in hotel selezionato e trasferimento privato da e verso la vostra base.",
       "tourType": "Tour privato",
       "itinerary": [
         {
@@ -861,7 +861,7 @@
                 "icon": "fa-water",
                 "color": "#3498db"
               },
-              "description": "Ravana Falls è radicata nel mito e nel folklore. Si ritiene che il re demone Ravana, dell'epico Ramayan, abbia nascosto Sita nella grotta dietro la cascata dopo averla rapita e riportata indietro",
+              "description": "Le cascate di Ravana sono radicate nel mito e nel folklore. Si ritiene che il re demone Ravana, dell'epico Ramayana, abbia nascosto Sita nella grotta dietro la cascata dopo averla rapita e riportata indietro",
               "image": "assets/img/7dayschange/zauxzn86ulp9ddnrzlvw.jpg"
             }
           ]
@@ -871,7 +871,7 @@
         "Veicolo privato con aria condizionata",
         "Autista professionista di lingua inglese",
         "Vitto e alloggio dell'autista",
-        "Pickup e transfer aeroporto/hotel",
+        "Ritiro e transfer aeroporto/hotel",
         "Tariffe carburante e parcheggio",
         "Servizio 24 ore su 24",
         "Chilometraggio illimitato per l'intero tour"
@@ -964,13 +964,13 @@
                 "icon": "fa-mountain",
                 "color": "#8e44ad"
               },
-              "description": "Sosta al Kandy View Point per viste panoramiche della città di Kandy, del lago e delle colline circostanti.",
+              "description": "Sosta al belvedere di Kandy per viste panoramiche della città di Kandy, del lago e delle colline circostanti.",
               "image": "assets/img/5daysTours/476465443_947365727374414_5703532547629723678_n.jpg"
             },
             {
               "type": "Alloggio",
               "title": {
-                "title": "Pernottamento al Topez Hotel di Kandy",
+                "title": "Pernottamento al Topaz Hotel di Kandy",
                 "icon": "fa-hotel",
                 "color": "#16a085"
               },
@@ -1052,7 +1052,7 @@
                 "icon": "fa-water",
                 "color": "#3498db"
               },
-              "description": "Sosta alle Ravana Falls, una delle cascate più pittoresche dello Sri Lanka situata lungo la strada Ella Wellawaya.",
+              "description": "Sosta alle cascate di Ravana, una delle cascate più pittoresche dello Sri Lanka situata lungo la strada Ella Wellawaya.",
               "image": "assets/img/5daysTours/n0oxsxmicxgleixkq2rx.jpg"
             },
             {
@@ -1165,7 +1165,7 @@
         "Tempio della Reliquia del Sacro Dente",
         "Spettacolo di danza culturale di Kandy",
         "Punto di vista di Kandy",
-        "Pernottamento al Topez Hotel di Kandy",
+        "Pernottamento al Topaz Hotel di Kandy",
         "Giardini botanici reali Peradeniya"
       ]
     },
@@ -1701,7 +1701,7 @@
                 "icon": "fa-water",
                 "color": "#3498db"
               },
-              "description": "Ravana Falls è radicata nel mito e nel folklore. Si ritiene che il re demone Ravana, dell'epico Ramayan, abbia nascosto Sita nella grotta dietro la cascata dopo averla rapita e riportata indietro",
+              "description": "Le cascate di Ravana sono radicate nel mito e nel folklore. Si ritiene che il re demone Ravana, dell'epico Ramayana, abbia nascosto Sita nella grotta dietro la cascata dopo averla rapita e riportata indietro",
               "image": "assets/img/7dayschange/zauxzn86ulp9ddnrzlvw.jpg"
             },
             {
@@ -2081,7 +2081,7 @@
                 "icon": "fa-water",
                 "color": "#3498db"
               },
-              "description": "Ravana Falls è radicata nel mito e nel folklore. Si ritiene che il re demone Ravana, dell'epico Ramayan, abbia nascosto Sita nella grotta dietro la cascata dopo averla rapita e riportata indietro",
+              "description": "Le cascate di Ravana sono radicate nel mito e nel folklore. Si ritiene che il re demone Ravana, dell'epico Ramayana, abbia nascosto Sita nella grotta dietro la cascata dopo averla rapita e riportata indietro",
               "image": "assets/img/7dayschange/zauxzn86ulp9ddnrzlvw.jpg"
             },
             {

@@ -4,12 +4,12 @@ import { TranslocoModule, TranslocoService } from '@jsverse/transloco';
 import { SeoService } from '../../i18n/seo.service';
 import { LocalizedRouterService } from '../../i18n/localized-router.service';
 import { AppLang, isAppLang } from '../../i18n/language.constants';
-import { ElfsightReviewsComponent } from '../../ui/elfsight-reviews/elfsight-reviews.component';
+import { GuestReviewsComponent } from '../../ui/guest-reviews/guest-reviews.component';
 
 @Component({
   selector: 'app-testimonial',
   standalone: true,
-  imports: [CommonModule, TranslocoModule, ElfsightReviewsComponent],
+  imports: [CommonModule, TranslocoModule, GuestReviewsComponent],
   templateUrl: './testimonial.html',
   styleUrl: './testimonial.css',
 })

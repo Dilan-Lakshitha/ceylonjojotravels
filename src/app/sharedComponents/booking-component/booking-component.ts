@@ -3,6 +3,7 @@ import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { ActivatedRoute, Router } from '@angular/router';
 import { TourId, resolveTourIdFromSlug } from '../../i18n/tour-slug-map';
 import { LocalizedRouterService } from '../../i18n/localized-router.service';
+import { TranslocoModule } from '@jsverse/transloco';
 
 /**
  * Legacy booking URL handler — redirects to the tour detail booking section.
@@ -11,8 +12,8 @@ import { LocalizedRouterService } from '../../i18n/localized-router.service';
 @Component({
   selector: 'app-booking-component',
   standalone: true,
-  imports: [CommonModule],
-  template: `<p class="text-center p-5">Redirecting to tour booking…</p>`,
+  imports: [CommonModule, TranslocoModule],
+  template: `<p class="text-center p-5" *transloco="let t; scope: 'common'; prefix: 'common'">{{ t('redirect.booking') }}</p>`,
 })
 export class BookingComponent implements OnInit {
   private readonly route = inject(ActivatedRoute);

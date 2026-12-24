@@ -7,42 +7,9 @@
       <p class="tm__rating">{{ t('ratingNote') }}</p>
     </header>
 
-    <div class="tm__grid">
-      <article class="tm__card" itemscope itemtype="https://schema.org/Review">
-        <p class="tm__quote" itemprop="reviewBody">“{{ t('r1.quote') }}”</p>
-        <p class="tm__author" itemprop="author" itemscope itemtype="https://schema.org/Person">
-          <span itemprop="name">{{ t('r1.author') }}</span>
-        </p>
-        <p class="tm__meta">{{ t('r1.meta') }}</p>
-      </article>
 
-      <article class="tm__card" itemscope itemtype="https://schema.org/Review">
-        <p class="tm__quote" itemprop="reviewBody">“{{ t('r2.quote') }}”</p>
-        <p class="tm__author" itemprop="author" itemscope itemtype="https://schema.org/Person">
-          <span itemprop="name">{{ t('r2.author') }}</span>
-        </p>
-        <p class="tm__meta">{{ t('r2.meta') }}</p>
-      </article>
-
-      <article class="tm__card" itemscope itemtype="https://schema.org/Review">
-        <p class="tm__quote" itemprop="reviewBody">“{{ t('r3.quote') }}”</p>
-        <p class="tm__author" itemprop="author" itemscope itemtype="https://schema.org/Person">
-          <span itemprop="name">{{ t('r3.author') }}</span>
-        </p>
-        <p class="tm__meta">{{ t('r3.meta') }}</p>
-      </article>
-
-      <article class="tm__card" itemscope itemtype="https://schema.org/Review">
-        <p class="tm__quote" itemprop="reviewBody">“{{ t('r4.quote') }}”</p>
-        <p class="tm__author" itemprop="author" itemscope itemtype="https://schema.org/Person">
-          <span itemprop="name">{{ t('r4.author') }}</span>
-        </p>
-        <p class="tm__meta">{{ t('r4.meta') }}</p>
-      </article>
-    </div>
+    <app-guest-reviews [browsable]="true" [limit]="12" [showAllLink]="false" />
 
     <p class="tm__cta">{{ t('cta') }}</p>
-
-    <app-elfsight-reviews [flush]="true" />
   </div>
 </div>

@@ -255,9 +255,9 @@ export default async function handler(req, res) {
 
             <p style="font-size:14px;line-height:1.6;color:#555;">
               📞 WhatsApp: 
-              <a href="https://wa.me/447375612946" 
+              <a href="https://wa.me/94704293585" 
                 style="color:#1e3a8a;text-decoration:none;font-weight:bold;">
-                +44 73 75 612 946
+                +94 70 429 3585
               </a><br/>
               
               📧 Email: 

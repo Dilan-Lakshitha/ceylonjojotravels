@@ -38,7 +38,7 @@ export class GuideArticleComponent implements OnInit {
   contactLink: any[] = ['/', 'en', 'contact'];
   homeLabel = 'Home';
   guidesLabel = 'Travel guides';
-  whatsappHref = 'https://wa.me/447375612946';
+  whatsappHref = 'https://wa.me/94704293585';
 
   ngOnInit(): void {
     const lang = this.localizedRouter.currentLang();
