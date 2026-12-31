@@ -343,7 +343,7 @@
     </div>
   </section>
 
-  <app-book-direct [tourName]="tour?.title?.split('|')[0]?.trim() || ''"></app-book-direct>
+  <app-book-direct [tourName]="(tour.title.split('|')[0] ?? '').trim()"></app-book-direct>
   <app-guest-reviews [heading]="t('detail.reviews')" [tour]="tourId"></app-guest-reviews>
 
   <!-- Mobile sticky CTA -->
