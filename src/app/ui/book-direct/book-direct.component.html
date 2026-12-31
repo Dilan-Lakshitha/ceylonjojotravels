@@ -1,0 +1,30 @@
+<section class="bd" *transloco="let t; scope: 'common'; prefix: 'common'" aria-labelledby="bd-title">
+  <div class="bd__inner">
+    <div class="bd__intro">
+      <p class="bd__eyebrow">{{ t('direct.eyebrow') }}</p>
+      <h2 id="bd-title" class="bd__title">{{ t('direct.heading') }}</h2>
+      <p class="bd__sub">{{ t('direct.sub') }}</p>
+      <a class="bd__cta" [href]="whatsappHref(t('direct.waMessage'))" target="_blank" rel="noopener">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i> {{ t('direct.cta') }}
+      </a>
+    </div>
+
+    <ul class="bd__benefits">
+      <li class="bd__benefit" *ngFor="let b of benefits">
+        <span class="bd__icon" aria-hidden="true"><i class="fa" [ngClass]="b.icon"></i></span>
+        <div>
+          <h3 class="bd__benefit-title">{{ t('direct.' + b.key + '.t') }}</h3>
+          <p class="bd__benefit-text">{{ t('direct.' + b.key + '.d') }}</p>
+        </div>
+      </li>
+    </ul>
+
+    <div class="bd__pickup">
+      <h3 class="bd__pickup-title"><i class="fa fa-map-marker-alt" aria-hidden="true"></i> {{ t('direct.pickup.t') }}</h3>
+      <ul class="bd__areas">
+        <li *ngFor="let a of areas">{{ t('direct.pickup.' + a) }}</li>
+      </ul>
+      <p class="bd__pickup-note">{{ t('direct.pickup.note') }}</p>
+    </div>
+  </div>
+</section>

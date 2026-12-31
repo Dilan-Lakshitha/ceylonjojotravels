@@ -22,6 +22,7 @@ import { TourCardComponent } from '../../ui/tour-card/tour-card.component';
 import { TourBookingFormComponent } from '../../ui/tour-booking-form/tour-booking-form.component';
 import { AccordionPanelComponent } from '../../ui/accordion-panel/accordion-panel.component';
 import { GuestReviewsComponent } from '../../ui/guest-reviews/guest-reviews.component';
+import { BookDirectComponent } from '../../ui/book-direct/book-direct.component';
 import { CountryService } from '../../Services/country.service';
 import { TourPriceService } from '../../Services/tour-price.service';
 import { TourContentService, TourCatalogItem, TourDetailContent } from '../../i18n/tour-content.service';
@@ -68,6 +69,7 @@ const SWIPE_THRESHOLD_PX = 48;
     TourBookingFormComponent,
     AccordionPanelComponent,
     GuestReviewsComponent,
+    BookDirectComponent,
   ],
   templateUrl: './tour-detail-page.component.html',
   styleUrls: ['./tour-detail-page.component.css'],
@@ -151,6 +153,14 @@ export class TourDetailPageComponent implements OnInit, OnDestroy {
 
   trackByDay(_index: number, day: { day: number }): number {
     return day.day;
+  }
+
+  private sharedTourFaqs(): Array<{ question: string; answer: string }> {
+    const lang = this.transloco.getActiveLang() || 'en';
+    const common = (this.transloco.getTranslation(`common/${lang}`) || {}) as Record<string, string>;
+    return ['pickup', 'direct']
+      .map((k) => ({ question: common[`faq.${k}.q`], answer: common[`faq.${k}.a`] }))
+      .filter((f) => !!f.question && !!f.answer);
   }
 
   trackByIndex(index: number): number {
@@ -248,7 +258,7 @@ export class TourDetailPageComponent implements OnInit, OnDestroy {
     const meta = resolveTourCardMeta(tourId);
     const highlights =
       detail.highlights?.length ? detail.highlights : deriveHighlights(detail.itinerary);
-    const faq =
+    const baseFaq =
       detail.faq?.length
         ? detail.faq
         : defaultTourFaqs(
@@ -260,6 +270,8 @@ export class TourDetailPageComponent implements OnInit, OnDestroy {
             },
             (key, params) => this.transloco.translate(key, params ?? {}, 'common'),
           );
+    // Pickup areas and book-direct answers on every tour (also feeds the FAQPage schema).
+    const faq = [...baseFaq, ...this.sharedTourFaqs()];
 
 
     // Paint tour content immediately — never block first render on geo/price APIs.

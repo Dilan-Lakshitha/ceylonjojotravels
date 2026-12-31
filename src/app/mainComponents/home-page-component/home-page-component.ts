@@ -14,6 +14,7 @@ import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { RouterModule } from '@angular/router';
 import { ContactUsComponent } from '../../sharedComponents/contact-us-component/contact-us-component';
 import { GuestReviewsComponent } from '../../ui/guest-reviews/guest-reviews.component';
+import { BookDirectComponent } from '../../ui/book-direct/book-direct.component';
 import { TranslocoModule, TranslocoService } from '@jsverse/transloco';
 import { Subscription } from 'rxjs';
 import { CountryService } from '../../Services/country.service';
@@ -35,6 +36,7 @@ type PricedTour = TourCatalogItem & { price: number; link: any[] };
     RouterModule,
     ContactUsComponent,
     GuestReviewsComponent,
+    BookDirectComponent,
     TranslocoModule,
   ],
   templateUrl: './home-page-component.html',
