@@ -9,10 +9,10 @@
         "rating": 5,
         "filecode": "ella-day-tour",
         "image": "assets/img/onedayTour/ella/7.jpeg",
-        "routerLink": "/es/tours/excursion-ella",
+        "routerLink": "/es/tours/excursión-ella",
         "isBestseller": true,
         "isLimited": true,
-        "slug": "excursion-ella"
+        "slug": "excursión-ella"
       },
       {
         "id": "galle-day-tour",
@@ -22,10 +22,10 @@
         "rating": 5,
         "filecode": "galle-day-tour",
         "image": "assets/img/onedayTour/Galle/7.jpg",
-        "routerLink": "/es/tours/excursion-galle",
+        "routerLink": "/es/tours/excursión-galle",
         "isBestseller": true,
         "isLimited": false,
-        "slug": "excursion-galle"
+        "slug": "excursión-galle"
       },
       {
         "id": "kandy-day-tour",
@@ -35,10 +35,10 @@
         "rating": 5,
         "filecode": "kandy-day-tour",
         "image": "assets/img/onedayTour/kandy/3.jpg",
-        "routerLink": "/es/tours/excursion-kandy",
+        "routerLink": "/es/tours/excursión-kandy",
         "isBestseller": false,
         "isLimited": false,
-        "slug": "excursion-kandy"
+        "slug": "excursión-kandy"
       },
       {
         "id": "sigiriya-day-tour",
@@ -48,10 +48,10 @@
         "rating": 5,
         "filecode": "sigiriya-day-tour",
         "image": "assets/img/onedayTour/Sigiriya/3.jpg",
-        "routerLink": "/es/tours/excursion-sigiriya",
+        "routerLink": "/es/tours/excursión-sigiriya",
         "isBestseller": true,
         "isLimited": false,
-        "slug": "excursion-sigiriya"
+        "slug": "excursión-sigiriya"
       }
     ],
     "multiDayTours": [
@@ -63,10 +63,10 @@
         "rating": 5,
         "filecode": "2-day-ella-yala-private-tour-sri-lanka",
         "image": "assets/img/2daysTours/1.jpeg",
-        "routerLink": "/es/tours/tour-2-dias-ella-yala",
+        "routerLink": "/es/tours/tour-2-días-ella-yala",
         "isBestseller": true,
         "isLimited": true,
-        "slug": "tour-2-dias-ella-yala"
+        "slug": "tour-2-días-ella-yala"
       },
       {
         "id": "2-day-ella-kandy-private-tour-sri-lanka",
@@ -76,10 +76,10 @@
         "rating": 5,
         "filecode": "2-day-ella-kandy-private-tour-sri-lanka",
         "image": "assets/img/2daysTours/7.jpg",
-        "routerLink": "/es/tours/tour-2-dias-ella-kandy",
+        "routerLink": "/es/tours/tour-2-días-ella-kandy",
         "isBestseller": false,
         "isLimited": false,
-        "slug": "tour-2-dias-ella-kandy"
+        "slug": "tour-2-días-ella-kandy"
       },
       {
         "id": "4-day-sri-lanka-tour",
@@ -89,10 +89,10 @@
         "rating": 5,
         "filecode": "4-day-sri-lanka-tour",
         "image": "assets/img/5daysTours/fozjxf01vl9yehvucwn2.jpg",
-        "routerLink": "/es/tours/tour-sri-lanka-4-dias",
+        "routerLink": "/es/tours/tour-sri-lanka-4-días",
         "isBestseller": false,
         "isLimited": false,
-        "slug": "tour-sri-lanka-4-dias"
+        "slug": "tour-sri-lanka-4-días"
       },
       {
         "id": "5-day-sri-lanka-tour",
@@ -102,10 +102,10 @@
         "rating": 5,
         "filecode": "5-day-sri-lanka-tour",
         "image": "assets/img/5daysTours/beqnuxidbmckapjcag2m.jpg",
-        "routerLink": "/es/tours/tour-sri-lanka-5-dias",
+        "routerLink": "/es/tours/tour-sri-lanka-5-días",
         "isBestseller": false,
         "isLimited": true,
-        "slug": "tour-sri-lanka-5-dias"
+        "slug": "tour-sri-lanka-5-días"
       },
       {
         "id": "6-day-sri-lanka-private-tour",
@@ -115,10 +115,10 @@
         "rating": 5,
         "filecode": "6-day-sri-lanka-private-tour",
         "image": "assets/img/SixdaysTous/1.jpg",
-        "routerLink": "/es/tours/tour-privado-sri-lanka-6-dias",
+        "routerLink": "/es/tours/tour-privado-sri-lanka-6-días",
         "isBestseller": true,
         "isLimited": true,
-        "slug": "tour-privado-sri-lanka-6-dias"
+        "slug": "tour-privado-sri-lanka-6-días"
       },
       {
         "id": "7-day-sri-lanka-tour",
@@ -128,10 +128,10 @@
         "rating": 5,
         "filecode": "7-day-sri-lanka-tour",
         "image": "assets/img/7daystour/2024-07-27.jpg",
-        "routerLink": "/es/tours/tour-sri-lanka-7-dias",
+        "routerLink": "/es/tours/tour-sri-lanka-7-días",
         "isBestseller": true,
         "isLimited": true,
-        "slug": "tour-sri-lanka-7-dias"
+        "slug": "tour-sri-lanka-7-días"
       },
       {
         "id": "10-day-sri-lanka-tour",
@@ -141,10 +141,10 @@
         "rating": 5,
         "filecode": "10-day-sri-lanka-tour",
         "image": "assets/img/7daystour/lzurk0uk82qqjh6soonh.jpg",
-        "routerLink": "/es/tours/tour-sri-lanka-10-dias",
+        "routerLink": "/es/tours/tour-sri-lanka-10-días",
         "isBestseller": false,
         "isLimited": true,
-        "slug": "tour-sri-lanka-10-dias"
+        "slug": "tour-sri-lanka-10-días"
       },
       {
         "id": "8-day-sri-lanka-private-tour",
@@ -156,15 +156,15 @@
         "image": "assets/img/eightdaysTours/1.jpeg",
         "isBestseller": false,
         "isLimited": false,
-        "slug": "tour-privado-sri-lanka-8-dias",
-        "routerLink": "/es/tours/tour-privado-sri-lanka-8-dias"
+        "slug": "tour-privado-sri-lanka-8-días",
+        "routerLink": "/es/tours/tour-privado-sri-lanka-8-días"
       }
     ]
   },
   "details": {
     "ella-day-tour": {
       "id": "ella-day-tour",
-      "slug": "excursion-ella",
+      "slug": "excursión-ella",
       "title": "Tour 1 día Ella | Chófer privado Sri Lanka",
       "description": "Descubra la belleza de Ella en un día lleno de aventura, cultura y relajación.",
       "duration": "1 día",
@@ -276,7 +276,7 @@
     },
     "galle-day-tour": {
       "id": "galle-day-tour",
-      "slug": "excursion-galle",
+      "slug": "excursión-galle",
       "title": "Tour 1 día Galle | Chófer privado Sri Lanka",
       "description": "Disfrute de una excursión guiada de un día completo a Galle con atracciones costeras escénicas, lugares culturales emblemáticos y experiencias memorables.",
       "duration": "1 día",
@@ -384,7 +384,7 @@
     },
     "kandy-day-tour": {
       "id": "kandy-day-tour",
-      "slug": "excursion-kandy",
+      "slug": "excursión-kandy",
       "title": "Tour 1 día Kandy | Templo del Diente",
       "description": "Viva el corazón cultural de Sri Lanka con una excursión guiada de un día completo a Kandy, con elefantes, templos, té y vistas panorámicas.",
       "duration": "Un día",
@@ -503,7 +503,7 @@
     },
     "sigiriya-day-tour": {
       "id": "sigiriya-day-tour",
-      "slug": "excursion-sigiriya",
+      "slug": "excursión-sigiriya",
       "title": "Tour 1 día Sigiriya | Roca del León chófer privado",
       "description": "Descubra el patrimonio cultural y natural de Sri Lanka en una excursión de un día completo a Sigiriya, con templos, escalada de rocas y fauna salvaje.",
       "duration": "Un día",
@@ -612,7 +612,7 @@
     },
     "2-day-ella-kandy-private-tour-sri-lanka": {
       "id": "2-day-ella-kandy-private-tour-sri-lanka",
-      "slug": "tour-2-dias-ella-kandy",
+      "slug": "tour-2-días-ella-kandy",
       "title": "Tour 2 días Ella y Kandy | Chófer privado",
       "description": "Descubra la fauna, las escénicas montañas y el patrimonio cultural de Sri Lanka en este tour privado de 2 días que finaliza en el aeropuerto o en su hotel.",
       "duration": "2 días",
@@ -771,7 +771,7 @@
     },
     "2-day-ella-yala-private-tour-sri-lanka": {
       "id": "2-day-ella-yala-private-tour-sri-lanka",
-      "slug": "tour-2-dias-ella-yala",
+      "slug": "tour-2-días-ella-yala",
       "title": "Tour 2 días Ella y safari Yala | Chófer privado",
       "description": "Descubra la fauna salvaje, las escénicas montañas y un emocionante safari en Yala en este tour privado de 2 días que finaliza en el aeropuerto o en su hotel.",
       "duration": "2 días",
@@ -914,7 +914,7 @@
     },
     "4-day-sri-lanka-tour": {
       "id": "4-day-sri-lanka-tour",
-      "slug": "tour-sri-lanka-4-dias",
+      "slug": "tour-sri-lanka-4-días",
       "title": "Tour Sri Lanka 4 días | Chófer privado",
       "description": "Descubra Sri Lanka en 4 días inolvidables que incluyen el patrimonio cultural de Kandy, las montañas de Ella, la aventura del safari en Yala y la impresionante costa sur.",
       "duration": "4 días",
@@ -1171,7 +1171,7 @@
     },
     "5-day-sri-lanka-tour": {
       "id": "5-day-sri-lanka-tour",
-      "slug": "tour-sri-lanka-5-dias",
+      "slug": "tour-sri-lanka-5-días",
       "title": "Tour Sri Lanka 5 días | Chófer privado",
       "description": "Descubra Sri Lanka en 5 días inolvidables con ciudades antiguas, sitios Patrimonio de la Humanidad de la UNESCO, escénicas plantaciones de té, emocionantes safaris de fauna y relajantes experiencias costeras.",
       "duration": "5 días",
@@ -1442,7 +1442,7 @@
     },
     "6-day-sri-lanka-private-tour": {
       "id": "6-day-sri-lanka-private-tour",
-      "slug": "tour-privado-sri-lanka-6-dias",
+      "slug": "tour-privado-sri-lanka-6-días",
       "title": "Tour Sri Lanka 6 días | Chófer privado",
       "description": "Descubra Sri Lanka en 6 días inolvidables con ciudades antiguas, sitios Patrimonio de la Humanidad de la UNESCO, escénicas plantaciones de té, emocionantes safaris de fauna y relajantes experiencias costeras.",
       "duration": "6 días",
@@ -1811,7 +1811,7 @@
     },
     "7-day-sri-lanka-tour": {
       "id": "7-day-sri-lanka-tour",
-      "slug": "tour-sri-lanka-7-dias",
+      "slug": "tour-sri-lanka-7-días",
       "title": "Tour Sri Lanka 7 días | Chófer privado, safari y playa",
       "description": "Un inolvidable tour privado de 7 días por Sri Lanka que abarca el safari de Wilpattu, Anuradhapura, Sigiriya, Kandy, las aventuras de Ella y una relajante estancia en la playa del sur.",
       "duration": "7 días",
@@ -2186,7 +2186,7 @@
     },
     "8-day-sri-lanka-private-tour": {
       "id": "8-day-sri-lanka-private-tour",
-      "slug": "tour-privado-sri-lanka-8-dias",
+      "slug": "tour-privado-sri-lanka-8-días",
       "title": "Tour Sri Lanka 8 días | Chófer privado",
       "description": "Un inolvidable tour privado de 8 días por Sri Lanka que abarca el safari de Wilpattu, Anuradhapura, Sigiriya, Kandy, las aventuras de Ella y una relajante estancia en la playa del sur.",
       "duration": "8 días",
@@ -2571,7 +2571,7 @@
     },
     "10-day-sri-lanka-tour": {
       "id": "10-day-sri-lanka-tour",
-      "slug": "tour-sri-lanka-10-dias",
+      "slug": "tour-sri-lanka-10-días",
       "title": "Tour Sri Lanka 10 días | Chófer privado",
       "description": "Un inolvidable tour privado de 10 días por Sri Lanka que abarca el safari de Wilpattu, Anuradhapura, Sigiriya, Kandy, las aventuras de Ella y una relajante estancia en la playa del sur.",
       "duration": "10 días",

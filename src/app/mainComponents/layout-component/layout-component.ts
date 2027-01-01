@@ -52,6 +52,7 @@ export class LayoutComponent implements OnInit, OnDestroy {
     es: ['/', 'es'],
     pl: ['/', 'pl'],
     ru: ['/', 'ru'],
+    ar: ['/', 'ar'],
   };
 
   constructor(@Inject(PLATFORM_ID) private platformId: Object) {}
@@ -157,7 +158,9 @@ export class LayoutComponent implements OnInit, OnDestroy {
   }
 
   flagCode(lang: AppLang): string {
-    return lang === 'en' ? 'us' : lang;
+    if (lang === 'en') return 'us';
+    if (lang === 'ar') return 'sa';
+    return lang;
   }
 
   langTitle(lang: AppLang): string {
@@ -169,6 +172,7 @@ export class LayoutComponent implements OnInit, OnDestroy {
       es: 'Español',
       pl: 'Polski',
       ru: 'Русский',
+      ar: 'العربية',
     };
     return titles[lang];
   }

@@ -1,7 +1,7 @@
 <div *transloco="let t; scope: 'common'; prefix: 'common'">
   <app-page-header
     [title]="t('packages.header')"
-    [crumbs]="[{ label: t('nav.home'), link: homeLink }, { label: t('packages.header') }]">
+    [crumbs]="[{ label: t('nav.home'), link: homeLink }, { label: t('packages.header') }]" [titleAsH1]="false">
   </app-page-header>
 </div>
 

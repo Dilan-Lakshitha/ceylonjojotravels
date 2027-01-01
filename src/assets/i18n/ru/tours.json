@@ -9,10 +9,10 @@
         "rating": 5,
         "filecode": "ella-day-tour",
         "image": "assets/img/onedayTour/ella/7.jpeg",
-        "routerLink": "/ru/tury/odnodnevnyy-tur-ella",
+        "routerLink": "/ru/туры/однодневный-тур-элла",
         "isBestseller": true,
         "isLimited": true,
-        "slug": "odnodnevnyy-tur-ella"
+        "slug": "однодневный-тур-элла"
       },
       {
         "id": "galle-day-tour",
@@ -22,10 +22,10 @@
         "rating": 5,
         "filecode": "galle-day-tour",
         "image": "assets/img/onedayTour/Galle/7.jpg",
-        "routerLink": "/ru/tury/odnodnevnyy-tur-galle",
+        "routerLink": "/ru/туры/однодневный-тур-галле",
         "isBestseller": true,
         "isLimited": false,
-        "slug": "odnodnevnyy-tur-galle"
+        "slug": "однодневный-тур-галле"
       },
       {
         "id": "kandy-day-tour",
@@ -35,10 +35,10 @@
         "rating": 5,
         "filecode": "kandy-day-tour",
         "image": "assets/img/onedayTour/kandy/3.jpg",
-        "routerLink": "/ru/tury/odnodnevnyy-tur-kandy",
+        "routerLink": "/ru/туры/однодневный-тур-канди",
         "isBestseller": false,
         "isLimited": false,
-        "slug": "odnodnevnyy-tur-kandy"
+        "slug": "однодневный-тур-канди"
       },
       {
         "id": "sigiriya-day-tour",
@@ -48,10 +48,10 @@
         "rating": 5,
         "filecode": "sigiriya-day-tour",
         "image": "assets/img/onedayTour/Sigiriya/3.jpg",
-        "routerLink": "/ru/tury/odnodnevnyy-tur-sigiriya",
+        "routerLink": "/ru/туры/однодневный-тур-сигирия",
         "isBestseller": true,
         "isLimited": false,
-        "slug": "odnodnevnyy-tur-sigiriya"
+        "slug": "однодневный-тур-сигирия"
       }
     ],
     "multiDayTours": [
@@ -63,10 +63,10 @@
         "rating": 5,
         "filecode": "2-day-ella-yala-private-tour-sri-lanka",
         "image": "assets/img/2daysTours/1.jpeg",
-        "routerLink": "/ru/tury/2-dnya-ella-yala",
+        "routerLink": "/ru/туры/2-дня-элла-яла",
         "isBestseller": true,
         "isLimited": true,
-        "slug": "2-dnya-ella-yala"
+        "slug": "2-дня-элла-яла"
       },
       {
         "id": "2-day-ella-kandy-private-tour-sri-lanka",
@@ -76,10 +76,10 @@
         "rating": 5,
         "filecode": "2-day-ella-kandy-private-tour-sri-lanka",
         "image": "assets/img/2daysTours/7.jpg",
-        "routerLink": "/ru/tury/2-dnya-ella-kandy",
+        "routerLink": "/ru/туры/2-дня-элла-канди",
         "isBestseller": false,
         "isLimited": false,
-        "slug": "2-dnya-ella-kandy"
+        "slug": "2-дня-элла-канди"
       },
       {
         "id": "4-day-sri-lanka-tour",
@@ -89,10 +89,10 @@
         "rating": 5,
         "filecode": "4-day-sri-lanka-tour",
         "image": "assets/img/5daysTours/fozjxf01vl9yehvucwn2.jpg",
-        "routerLink": "/ru/tury/4-dnya-shri-lanka",
+        "routerLink": "/ru/туры/4-дня-шри-ланка",
         "isBestseller": false,
         "isLimited": false,
-        "slug": "4-dnya-shri-lanka"
+        "slug": "4-дня-шри-ланка"
       },
       {
         "id": "5-day-sri-lanka-tour",
@@ -102,10 +102,10 @@
         "rating": 5,
         "filecode": "5-day-sri-lanka-tour",
         "image": "assets/img/5daysTours/beqnuxidbmckapjcag2m.jpg",
-        "routerLink": "/ru/tury/5-dney-shri-lanka",
+        "routerLink": "/ru/туры/5-дней-шри-ланка",
         "isBestseller": false,
         "isLimited": true,
-        "slug": "5-dney-shri-lanka"
+        "slug": "5-дней-шри-ланка"
       },
       {
         "id": "6-day-sri-lanka-private-tour",
@@ -115,10 +115,10 @@
         "rating": 5,
         "filecode": "6-day-sri-lanka-private-tour",
         "image": "assets/img/SixdaysTous/1.jpg",
-        "routerLink": "/ru/tury/6-dney-shri-lanka",
+        "routerLink": "/ru/туры/6-дней-шри-ланка",
         "isBestseller": true,
         "isLimited": true,
-        "slug": "6-dney-shri-lanka"
+        "slug": "6-дней-шри-ланка"
       },
       {
         "id": "7-day-sri-lanka-tour",
@@ -128,10 +128,10 @@
         "rating": 5,
         "filecode": "7-day-sri-lanka-tour",
         "image": "assets/img/7daystour/2024-07-27.jpg",
-        "routerLink": "/ru/tury/7-dney-shri-lanka",
+        "routerLink": "/ru/туры/7-дней-шри-ланка",
         "isBestseller": true,
         "isLimited": true,
-        "slug": "7-dney-shri-lanka"
+        "slug": "7-дней-шри-ланка"
       },
       {
         "id": "10-day-sri-lanka-tour",
@@ -141,10 +141,10 @@
         "rating": 5,
         "filecode": "10-day-sri-lanka-tour",
         "image": "assets/img/7daystour/lzurk0uk82qqjh6soonh.jpg",
-        "routerLink": "/ru/tury/10-dney-shri-lanka",
+        "routerLink": "/ru/туры/10-дней-шри-ланка",
         "isBestseller": false,
         "isLimited": true,
-        "slug": "10-dney-shri-lanka"
+        "slug": "10-дней-шри-ланка"
       },
       {
         "id": "8-day-sri-lanka-private-tour",
@@ -156,15 +156,15 @@
         "image": "assets/img/eightdaysTours/1.jpeg",
         "isBestseller": false,
         "isLimited": false,
-        "slug": "8-dney-shri-lanka",
-        "routerLink": "/ru/tury/8-dney-shri-lanka"
+        "slug": "8-дней-шри-ланка",
+        "routerLink": "/ru/туры/8-дней-шри-ланка"
       }
     ]
   },
   "details": {
     "ella-day-tour": {
       "id": "ella-day-tour",
-      "slug": "odnodnevnyy-tur-ella",
+      "slug": "однодневный-тур-элла",
       "title": "Однодневный тур в Эллу | Частный водитель Шри-Ланка",
       "description": "Откройте для себя красоту Эллы за один день, полный приключений, культуры и отдыха.",
       "duration": "1 день",
@@ -276,7 +276,7 @@
     },
     "galle-day-tour": {
       "id": "galle-day-tour",
-      "slug": "odnodnevnyy-tur-galle",
+      "slug": "однодневный-тур-галле",
       "title": "Однодневный тур в Галле | Частный водитель Шри-Ланка",
       "description": "Насладитесь целодневной экскурсией с гидом в Галле с живописными прибрежными достопримечательностями, культурными памятниками и незабываемыми впечатлениями.",
       "duration": "1 день",
@@ -384,7 +384,7 @@
     },
     "kandy-day-tour": {
       "id": "kandy-day-tour",
-      "slug": "odnodnevnyy-tur-kandy",
+      "slug": "однодневный-тур-канди",
       "title": "Однодневный тур в Канди | Храм Зуба",
       "description": "Познакомьтесь с культурным сердцем Шри-Ланки во время целодневной экскурсии с гидом в Канди, включающей слонов, храмы, чай и живописные виды.",
       "duration": "Один день",
@@ -503,7 +503,7 @@
     },
     "sigiriya-day-tour": {
       "id": "sigiriya-day-tour",
-      "slug": "odnodnevnyy-tur-sigiriya",
+      "slug": "однодневный-тур-сигирия",
       "title": "Тур в Сигирию | Львиная скала частный водитель",
       "description": "Откройте для себя культурное и природное наследие Шри-Ланки во время целодневного тура в Сигирию, включающего храмы, восхождение на скалу и дикую природу.",
       "duration": "Один день",
@@ -612,7 +612,7 @@
     },
     "2-day-ella-kandy-private-tour-sri-lanka": {
       "id": "2-day-ella-kandy-private-tour-sri-lanka",
-      "slug": "2-dnya-ella-kandy",
+      "slug": "2-дня-элла-канди",
       "title": "2 дня Элла и Канди | Частный водитель",
       "description": "Откройте для себя дикую природу, живописные горные районы и культурное наследие Шри-Ланки в этом 2-дневном частном туре, завершающемся в аэропорту или в вашем отеле.",
       "duration": "2 дня",
@@ -771,7 +771,7 @@
     },
     "2-day-ella-yala-private-tour-sri-lanka": {
       "id": "2-day-ella-yala-private-tour-sri-lanka",
-      "slug": "2-dnya-ella-yala",
+      "slug": "2-дня-элла-яла",
       "title": "2 дня Элла и сафари Яла | Частный водитель",
       "description": "Откройте для себя дикую природу, живописные горные районы и захватывающее сафари в Яле в этом 2-дневном частном туре, завершающемся в аэропорту или в вашем отеле.",
       "duration": "2 дня",
@@ -914,7 +914,7 @@
     },
     "4-day-sri-lanka-tour": {
       "id": "4-day-sri-lanka-tour",
-      "slug": "4-dnya-shri-lanka",
+      "slug": "4-дня-шри-ланка",
       "title": "Тур 4 дня Шри-Ланка | Частный водитель",
       "description": "Исследуйте Шри-Ланку за 4 незабываемых дня, включающих культурное наследие Канди, горные районы Эллы, приключение на сафари в Яле и потрясающее южное побережье.",
       "duration": "4 дня",
@@ -1171,7 +1171,7 @@
     },
     "5-day-sri-lanka-tour": {
       "id": "5-day-sri-lanka-tour",
-      "slug": "5-dney-shri-lanka",
+      "slug": "5-дней-шри-ланка",
       "title": "Тур 5 дней Шри-Ланка | Частный водитель",
       "description": "Исследуйте Шри-Ланку за 5 незабываемых дней с древними городами, объектами наследия ЮНЕСКО, живописными чайными плантациями, захватывающими сафари и расслабляющим отдыхом на побережье.",
       "duration": "5 дней",
@@ -1442,7 +1442,7 @@
     },
     "6-day-sri-lanka-private-tour": {
       "id": "6-day-sri-lanka-private-tour",
-      "slug": "6-dney-shri-lanka",
+      "slug": "6-дней-шри-ланка",
       "title": "Тур 6 дней Шри-Ланка | Частный водитель",
       "description": "Исследуйте Шри-Ланку за 6 незабываемых дней с древними городами, объектами наследия ЮНЕСКО, живописными чайными плантациями, захватывающими сафари и расслабляющим отдыхом на побережье.",
       "duration": "6 дней",
@@ -1811,7 +1811,7 @@
     },
     "7-day-sri-lanka-tour": {
       "id": "7-day-sri-lanka-tour",
-      "slug": "7-dney-shri-lanka",
+      "slug": "7-дней-шри-ланка",
       "title": "Тур 7 дней Шри-Ланка | Частный водитель, сафари и пляж",
       "description": "Незабываемый 7-дневный частный тур по Шри-Ланке, охватывающий сафари в Вилпатту, Анурадхапуру, Сигирию, Канди, приключения в Элле и расслабляющий отдых на южном пляже.",
       "duration": "7 дней",
@@ -2186,7 +2186,7 @@
     },
     "8-day-sri-lanka-private-tour": {
       "id": "8-day-sri-lanka-private-tour",
-      "slug": "8-dney-shri-lanka",
+      "slug": "8-дней-шри-ланка",
       "title": "Тур 8 дней Шри-Ланка | Частный водитель",
       "description": "Незабываемый 8-дневный частный тур по Шри-Ланке, охватывающий сафари в Вилпатту, Анурадхапуру, Сигирию, Канди, приключения в Элле и расслабляющий отдых на южном пляже.",
       "duration": "8 дней",
@@ -2571,7 +2571,7 @@
     },
     "10-day-sri-lanka-tour": {
       "id": "10-day-sri-lanka-tour",
-      "slug": "10-dney-shri-lanka",
+      "slug": "10-дней-шри-ланка",
       "title": "Тур 10 дней Шри-Ланка | Частный водитель",
       "description": "Незабываемый 10-дневный частный тур по Шри-Ланке, охватывающий сафари в Вилпатту, Анурадхапуру, Сигирию, Канди, приключения в Элле и расслабляющий отдых на южном пляже.",
       "duration": "10 дней",

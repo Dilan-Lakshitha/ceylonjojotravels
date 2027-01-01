@@ -18,4 +18,6 @@ export interface BreadcrumbItem {
 export class PageHeaderComponent {
   @Input() title = '';
   @Input() crumbs: BreadcrumbItem[] = [];
+  /** False when the page has its own <h1> (e.g. guide articles) to keep one H1 per page. */
+  @Input() titleAsH1 = true;
 }

@@ -114,7 +114,7 @@ export class GuestReviewsComponent implements OnInit, OnChanges {
 
   score(v: number): string {
     const txt = v.toFixed(1);
-    return this.lang === 'en' ? txt : txt.replace('.', ',');
+    return this.lang === 'en' || this.lang === 'ar' ? txt : txt.replace('.', ',');
   }
 
   trackById(_: number, r: ReviewView): string {

@@ -2,7 +2,7 @@
 
 > Private Sri Lanka tours with local chauffeur drivers, custom itineraries, and holiday packages.
 
-Ceylon JOJO Travels is a family run Sri Lanka tour operator based in Kalutara. We offer private day tours and multi day round tours with hotel stays and private transportation. Guests book in English, German, French, Italian, Spanish, Polish, or Russian.
+Ceylon JOJO Travels is a family run Sri Lanka tour operator based in Kalutara. We offer private day tours and multi day round tours with hotel stays and private transportation. Guests book in English, German, French, Italian, Spanish, Polish, Russian or Arabic (the website is in all eight languages; drivers speak English, with German, Russian or Polish on request).
 
 ## Who we are
 
@@ -47,7 +47,7 @@ Ceylon JOJO Travels ist ein familiengeführter Reiseveranstalter aus Kalutara, S
 - Rundreisen und Touren: https://ceylonjojotravels.com/de/touren
 - Privater Fahrer / Leistungen: https://ceylonjojotravels.com/de/leistungen
 - Kontakt: https://ceylonjojotravels.com/de/kontakt
-- Beste Reisezeit für Sri Lanka: https://ceylonjojotravels.com/de/reisefuehrer/beste-reisezeit-sri-lanka
+- Beste Reisezeit für Sri Lanka: https://ceylonjojotravels.com/de/reiseführer/beste-reisezeit-sri-lanka
 
 ### Français (France, Belgique, Suisse)
 Ceylon JOJO Travels est une agence locale familiale basée à Kalutara, au Sri Lanka. Excursions privées à la journée (Galle, Kandy, Ella, Sigiriya) et circuits privés avec chauffeur de 2 à 10 jours, hôtels compris. Paiement sur place au Sri Lanka après confirmation écrite. Demandes en français par WhatsApp ou e-mail.
@@ -71,23 +71,32 @@ Ceylon JOJO Travels es un operador local y familiar con sede en Kalutara, Sri La
 - Tours: https://ceylonjojotravels.com/es/tours
 - Chófer privado / servicios: https://ceylonjojotravels.com/es/servicios
 - Contacto: https://ceylonjojotravels.com/es/contacto
-- Mejor época para viajar a Sri Lanka: https://ceylonjojotravels.com/es/guias-viaje/mejor-epoca-para-viajar-a-sri-lanka
+- Mejor época para viajar a Sri Lanka: https://ceylonjojotravels.com/es/guías-viaje/mejor-época-para-viajar-a-sri-lanka
 
 ### Polski
 Ceylon JOJO Travels to rodzinne, lokalne biuro podróży z Kalutary na Sri Lance. Prywatne wycieczki jednodniowe (Galle, Kandy, Ella, Sigiriya) oraz prywatne objazdy Sri Lanki z kierowcą na 2–10 dni z hotelami. Płatność na Sri Lance po pisemnym potwierdzeniu. Zapytania po polsku przez WhatsApp lub e-mail.
 - Strona główna: https://ceylonjojotravels.com/pl
 - Wycieczki: https://ceylonjojotravels.com/pl/wycieczki
-- Prywatny kierowca / usługi: https://ceylonjojotravels.com/pl/uslugi
+- Prywatny kierowca / usługi: https://ceylonjojotravels.com/pl/usługi
 - Kontakt: https://ceylonjojotravels.com/pl/kontakt
-- Kiedy jechać na Sri Lankę: https://ceylonjojotravels.com/pl/przewodniki/kiedy-jechac-na-sri-lanke
+- Kiedy jechać na Sri Lankę: https://ceylonjojotravels.com/pl/przewodniki/kiedy-jechać-na-sri-lankę
 
 ### Русский
 Ceylon JOJO Travels — семейный местный туроператор из Калутары, Шри-Ланка. Индивидуальные однодневные экскурсии (Галле, Канди, Элла, Сигирия) и частные туры по Шри-Ланке с водителем на 2–10 дней с отелями. Оплата на Шри-Ланке после письменного подтверждения. Запросы на русском в WhatsApp или по электронной почте.
 - Главная: https://ceylonjojotravels.com/ru
-- Туры и экскурсии: https://ceylonjojotravels.com/ru/tury
-- Частный водитель / услуги: https://ceylonjojotravels.com/ru/uslugi
-- Контакты: https://ceylonjojotravels.com/ru/kontakty
-- Когда лучше ехать на Шри-Ланку: https://ceylonjojotravels.com/ru/putevoditeli/kogda-luchshe-ekhat-na-shri-lanku
+- Туры и экскурсии: https://ceylonjojotravels.com/ru/туры
+- Частный водитель / услуги: https://ceylonjojotravels.com/ru/услуги
+- Контакты: https://ceylonjojotravels.com/ru/контакты
+- Когда лучше ехать на Шри-Ланку: https://ceylonjojotravels.com/ru/путеводители/когда-лучше-ехать-на-шри-ланку
+
+### العربية
+Ceylon JOJO Travels شركة سياحة عائلية محلية في كالوتارا، سريلانكا. رحلات يومية خاصة (غالي وكاندي وإيلا وسيجيريا) وبرامج سياحية خاصة في سريلانكا من يومين إلى 10 أيام مع سائق مرشد وفنادق، مناسبة للعائلات ورحلات شهر العسل. استقبال مجاني من المطار والفندق، والدفع في سريلانكا بعد التأكيد الكتابي، والحجز المباشر أرخص من مواقع الحجز. السائقون يتحدثون الإنجليزية، والتواصل عبر واتساب ‎+94 70 429 3585.
+- الرئيسية: https://ceylonjojotravels.com/ar
+- الجولات والبرامج السياحية: https://ceylonjojotravels.com/ar/جولات
+- برنامج سياحي في سريلانكا 7 أيام: https://ceylonjojotravels.com/ar/جولات/برنامج-سياحي-سريلانكا-7-أيام
+- سائق خاص في سريلانكا / الخدمات: https://ceylonjojotravels.com/ar/خدماتنا
+- اتصل بنا: https://ceylonjojotravels.com/ar/اتصل-بنا
+- أفضل وقت لزيارة سريلانكا: https://ceylonjojotravels.com/ar/أدلة-السفر/أفضل-وقت-لزيارة-سريلانكا
 
 ## Popular tours (English URLs; each has localized alternates)
 
@@ -103,7 +112,9 @@ Ceylon JOJO Travels — семейный местный туроператор �
 ## Canonical language examples (do not invent spaced URLs)
 
 - French 2 day Ella Kandy: https://ceylonjojotravels.com/fr/circuits/circuit-2-jours-ella-kandy
-- Russian Kandy day tour: https://ceylonjojotravels.com/ru/tury/odnodnevnyy-tur-kandy
+- Russian Kandy day tour: https://ceylonjojotravels.com/ru/туры/однодневный-тур-канди
+- Arabic Kandy day tour: https://ceylonjojotravels.com/ar/جولات/رحلة-يومية-إلى-كاندي
+- URLs with accents or non-Latin letters (über, guías, usługi, Russian, Arabic) may appear percent-encoded; both forms are the same page.
 
 ## Contact
 

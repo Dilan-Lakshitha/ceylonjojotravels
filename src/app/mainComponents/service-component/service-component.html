@@ -1,7 +1,7 @@
 <ng-container *transloco="let t; scope: 'services'; prefix: 'services'">
     <app-page-header
         [title]="t('header.title')"
-        [crumbs]="[{ label: homeLabel, link: homeLink }, { label: t('header.title') }]">
+        [crumbs]="[{ label: homeLabel, link: homeLink }, { label: t('header.title') }]" [titleAsH1]="false">
     </app-page-header>
 
 <div class="container-fluid py-5">

@@ -15,150 +15,22 @@
 const fs = require('fs');
 const path = require('path');
 
-const ROUTE_MAP = {
-  about: { en: 'about-us', de: 'uber-uns', fr: 'a-propos', it: 'chi-siamo', es: 'sobre-nosotros', pl: 'o-nas', ru: 'o-nas' },
-  services: { en: 'our-services', de: 'leistungen', fr: 'services', it: 'servizi', es: 'servicios', pl: 'uslugi', ru: 'uslugi' },
-  tours: { en: 'tours', de: 'touren', fr: 'circuits', it: 'tour', es: 'tours', pl: 'wycieczki', ru: 'tury' },
-  destinations: { en: 'destinations', de: 'reiseziele', fr: 'destinations', it: 'destinazioni', es: 'destinos', pl: 'destynacje', ru: 'napravleniya' },
-  contact: { en: 'contact', de: 'kontakt', fr: 'contact', it: 'contatti', es: 'contacto', pl: 'kontakt', ru: 'kontakty' },
-  testimonials: { en: 'customer-testimonials', de: 'kundenbewertungen', fr: 'temoignages', it: 'recensioni', es: 'opiniones', pl: 'opinie', ru: 'otzyvy' },
-  guides: { en: 'travel-guides', de: 'reisefuehrer', fr: 'guides-voyage', it: 'guide-di-viaggio', es: 'guias-viaje', pl: 'przewodniki', ru: 'putevoditeli' },
-  booking: { en: 'booking', de: 'buchung', fr: 'reservation', it: 'prenotazione', es: 'reserva', pl: 'rezerwacja', ru: 'bronirovanie' },
-};
-
-/** Must match src/app/i18n/guide-slug-map.ts (empty slug = incomplete locale). */
-const GUIDE_SLUG_MAP = {
-  'best-time-to-visit-sri-lanka': {
-    en: 'best-time-to-visit-sri-lanka',
-    de: 'beste-reisezeit-sri-lanka',
-    fr: 'quand-partir-au-sri-lanka',
-    it: 'quando-andare-in-sri-lanka',
-    es: 'mejor-epoca-para-viajar-a-sri-lanka',
-    pl: 'kiedy-jechac-na-sri-lanke',
-    ru: 'kogda-luchshe-ekhat-na-shri-lanku',
-  },
-};
-
-/** Must match GUIDE_APPROVED in guide-slug-map.ts */
-const GUIDE_APPROVED = {
-  'best-time-to-visit-sri-lanka': true,
-};
-
-/** Must match src/app/i18n/tour-slug-map.ts */
-const TOUR_SLUG_MAP = {
-  'ella-day-tour': {
-    en: 'ella-day-tour',
-    de: 'ella-tagesausflug',
-    fr: 'excursion-ella',
-    it: 'escursione-ella',
-    es: 'excursion-ella',
-    pl: 'wycieczka-ella',
-    ru: 'odnodnevnyy-tur-ella',
-  },
-  'galle-day-tour': {
-    en: 'galle-day-tour',
-    de: 'galle-tagesausflug',
-    fr: 'excursion-galle',
-    it: 'escursione-galle',
-    es: 'excursion-galle',
-    pl: 'wycieczka-galle',
-    ru: 'odnodnevnyy-tur-galle',
-  },
-  'kandy-day-tour': {
-    en: 'kandy-day-tour',
-    de: 'kandy-tagesausflug',
-    fr: 'excursion-kandy',
-    it: 'escursione-kandy',
-    es: 'excursion-kandy',
-    pl: 'wycieczka-kandy',
-    ru: 'odnodnevnyy-tur-kandy',
-  },
-  'sigiriya-day-tour': {
-    en: 'sigiriya-day-tour',
-    de: 'sigiriya-tagesausflug',
-    fr: 'excursion-sigiriya',
-    it: 'escursione-sigiriya',
-    es: 'excursion-sigiriya',
-    pl: 'wycieczka-sigiriya',
-    ru: 'odnodnevnyy-tur-sigiriya',
-  },
-  '2-day-ella-kandy-private-tour-sri-lanka': {
-    en: '2-day-ella-kandy-private-tour',
-    de: '2-tage-ella-kandy-privattour',
-    fr: 'circuit-2-jours-ella-kandy',
-    it: 'tour-2-giorni-ella-kandy',
-    es: 'tour-2-dias-ella-kandy',
-    pl: '2-dni-ella-kandy',
-    ru: '2-dnya-ella-kandy',
-  },
-  '2-day-ella-yala-private-tour-sri-lanka': {
-    en: '2-day-ella-yala-safari',
-    de: '2-tage-ella-yala-safari',
-    fr: 'circuit-2-jours-ella-yala',
-    it: 'tour-2-giorni-ella-yala',
-    es: 'tour-2-dias-ella-yala',
-    pl: '2-dni-ella-yala',
-    ru: '2-dnya-ella-yala',
-  },
-  '4-day-sri-lanka-tour': {
-    en: '4-day-sri-lanka-tour',
-    de: '4-tage-sri-lanka-rundreise',
-    fr: 'circuit-sri-lanka-4-jours',
-    it: 'tour-sri-lanka-4-giorni',
-    es: 'tour-sri-lanka-4-dias',
-    pl: '4-dni-sri-lanka',
-    ru: '4-dnya-shri-lanka',
-  },
-  '5-day-sri-lanka-tour': {
-    en: '5-day-sri-lanka-tour',
-    de: '5-tage-sri-lanka-rundreise',
-    fr: 'circuit-sri-lanka-5-jours',
-    it: 'tour-sri-lanka-5-giorni',
-    es: 'tour-sri-lanka-5-dias',
-    pl: '5-dni-sri-lanka',
-    ru: '5-dney-shri-lanka',
-  },
-  '6-day-sri-lanka-private-tour': {
-    en: '6-day-sri-lanka-private-tour',
-    de: '6-tage-sri-lanka-privattour',
-    fr: 'circuit-prive-sri-lanka-6-jours',
-    it: 'tour-privato-sri-lanka-6-giorni',
-    es: 'tour-privado-sri-lanka-6-dias',
-    pl: '6-dni-prywatny-sri-lanka',
-    ru: '6-dney-shri-lanka',
-  },
-  '7-day-sri-lanka-tour': {
-    en: '7-day-sri-lanka-tour',
-    de: '7-tage-sri-lanka-rundreise',
-    fr: 'circuit-sri-lanka-7-jours',
-    it: 'tour-sri-lanka-7-giorni',
-    es: 'tour-sri-lanka-7-dias',
-    pl: '7-dni-sri-lanka',
-    ru: '7-dney-shri-lanka',
-  },
-  '8-day-sri-lanka-private-tour': {
-    en: '8-day-sri-lanka-private-tour',
-    de: '8-tage-sri-lanka-privattour',
-    fr: 'circuit-prive-sri-lanka-8-jours',
-    it: 'tour-privato-sri-lanka-8-giorni',
-    es: 'tour-privado-sri-lanka-8-dias',
-    pl: '8-dni-prywatny-sri-lanka',
-    ru: '8-dney-shri-lanka',
-  },
-  '10-day-sri-lanka-tour': {
-    en: '10-day-sri-lanka-tour',
-    de: '10-tage-sri-lanka-rundreise',
-    fr: 'circuit-sri-lanka-10-jours',
-    it: 'tour-sri-lanka-10-giorni',
-    es: 'tour-sri-lanka-10-dias',
-    pl: '10-dni-sri-lanka',
-    ru: '10-dney-shri-lanka',
-  },
-};
+const {
+  LANGS,
+  ROUTE_MAP,
+  TOUR_SLUG_MAP,
+  GUIDE_SLUG_MAP,
+  GUIDE_APPROVED,
+  LEGACY_SEGMENTS_BY_LANG,
+  LEGACY_TOUR_SLUGS_BY_LANG,
+  LEGACY_GUIDE_SLUGS_BY_LANG,
+  isAscii,
+  encodePath,
+} = require('./i18n-maps');
 
 const INDEXED_ROUTES = ['about', 'services', 'tours', 'destinations', 'contact', 'testimonials', 'guides'];
 
-const langs = ['en', 'de', 'fr', 'it', 'es', 'pl', 'ru'];
+const langs = [...LANGS];
 const origin = 'https://ceylonjojotravels.com';
 const lastmod = new Date().toISOString().slice(0, 10);
 const root = path.resolve(__dirname, '..');
@@ -315,42 +187,42 @@ const MALFORMED_TOUR_REDIRECTS = [
   // GSC: Duplicate without user-selected canonical (spaced RU slug)
   {
     source: '/ru/tury/odnodnevnyy tur kandy',
-    destination: '/ru/tury/odnodnevnyy-tur-kandy',
+    destination: `/ru/${ROUTE_MAP.tours.ru}/${TOUR_SLUG_MAP['kandy-day-tour'].ru}`,
     permanent: true,
   },
   {
     source: '/ru/tury/odnodnevnyy%20tur%20kandy',
-    destination: '/ru/tury/odnodnevnyy-tur-kandy',
+    destination: `/ru/${ROUTE_MAP.tours.ru}/${TOUR_SLUG_MAP['kandy-day-tour'].ru}`,
     permanent: true,
   },
   {
     source: '/ru/tury/odnodnevnyy tur ella',
-    destination: '/ru/tury/odnodnevnyy-tur-ella',
+    destination: `/ru/${ROUTE_MAP.tours.ru}/${TOUR_SLUG_MAP['ella-day-tour'].ru}`,
     permanent: true,
   },
   {
     source: '/ru/tury/odnodnevnyy%20tur%20ella',
-    destination: '/ru/tury/odnodnevnyy-tur-ella',
+    destination: `/ru/${ROUTE_MAP.tours.ru}/${TOUR_SLUG_MAP['ella-day-tour'].ru}`,
     permanent: true,
   },
   {
     source: '/ru/tury/odnodnevnyy tur galle',
-    destination: '/ru/tury/odnodnevnyy-tur-galle',
+    destination: `/ru/${ROUTE_MAP.tours.ru}/${TOUR_SLUG_MAP['galle-day-tour'].ru}`,
     permanent: true,
   },
   {
     source: '/ru/tury/odnodnevnyy%20tur%20galle',
-    destination: '/ru/tury/odnodnevnyy-tur-galle',
+    destination: `/ru/${ROUTE_MAP.tours.ru}/${TOUR_SLUG_MAP['galle-day-tour'].ru}`,
     permanent: true,
   },
   {
     source: '/ru/tury/odnodnevnyy tur sigiriya',
-    destination: '/ru/tury/odnodnevnyy-tur-sigiriya',
+    destination: `/ru/${ROUTE_MAP.tours.ru}/${TOUR_SLUG_MAP['sigiriya-day-tour'].ru}`,
     permanent: true,
   },
   {
     source: '/ru/tury/odnodnevnyy%20tur%20sigiriya',
-    destination: '/ru/tury/odnodnevnyy-tur-sigiriya',
+    destination: `/ru/${ROUTE_MAP.tours.ru}/${TOUR_SLUG_MAP['sigiriya-day-tour'].ru}`,
     permanent: true,
   },
 ];
@@ -476,11 +348,78 @@ function buildCanonicalRedirects() {
   return redirects;
 }
 
+/**
+ * Retired localized URLs → current ones, one hop. Covers Russian moving from
+ * Latin transliteration to Cyrillic and de/fr/es/pl gaining proper accents
+ * (/es/guias-viaje → /es/guías-viaje, /es/tours/tour-sri-lanka-4-dias → …-días).
+ * Old slugs are redirected under both the old and the current section segment.
+ */
+function buildLegacyLocalizedRedirects() {
+  const redirects = [];
+  for (const lang of langs) {
+    const segByRoute = LEGACY_SEGMENTS_BY_LANG[lang] || {};
+    const tourSlugs = LEGACY_TOUR_SLUGS_BY_LANG[lang] || {};
+    const guideSlugs = LEGACY_GUIDE_SLUGS_BY_LANG[lang] || {};
+    const toursSegs = [ROUTE_MAP.tours[lang], ...(segByRoute.tours || [])];
+    const guidesSegs = [ROUTE_MAP.guides[lang], ...(segByRoute.guides || [])];
+
+    for (const seg of toursSegs) {
+      for (const [oldSlug, tourId] of Object.entries(tourSlugs)) {
+        redirects.push({
+          source: `/${lang}/${seg}/${oldSlug}`,
+          destination: `/${lang}/${ROUTE_MAP.tours[lang]}/${TOUR_SLUG_MAP[tourId][lang]}`,
+          permanent: true,
+        });
+      }
+    }
+    for (const seg of guidesSegs) {
+      for (const [oldSlug, guideId] of Object.entries(guideSlugs)) {
+        redirects.push({
+          source: `/${lang}/${seg}/${oldSlug}`,
+          destination: `/${lang}/${ROUTE_MAP.guides[lang]}/${GUIDE_SLUG_MAP[guideId][lang]}`,
+          permanent: true,
+        });
+      }
+    }
+    for (const [routeId, oldSegs] of Object.entries(segByRoute)) {
+      const current = ROUTE_MAP[routeId]?.[lang];
+      if (!current) continue;
+      for (const oldSeg of oldSegs) {
+        if (oldSeg === current) continue;
+        redirects.push({ source: `/${lang}/${oldSeg}`, destination: `/${lang}/${current}`, permanent: true });
+        if (['tours', 'guides', 'booking'].includes(routeId)) {
+          redirects.push({
+            source: `/${lang}/${oldSeg}/:slug`,
+            destination: `/${lang}/${current}/:slug`,
+            permanent: true,
+          });
+        }
+      }
+    }
+  }
+  // Old slugs at the site root (GSC duplicates) straight to the new page.
+  for (const lang of langs) {
+    for (const [oldSlug, tourId] of Object.entries(LEGACY_TOUR_SLUGS_BY_LANG[lang] || {})) {
+      // Skip when another language still uses this slug (e.g. fr excursion-ella).
+      const stillCurrent = Object.values(TOUR_SLUG_MAP).some((s) => Object.values(s).includes(oldSlug));
+      if (stillCurrent) continue;
+      redirects.push({
+        source: `/${oldSlug}`,
+        destination: `/${lang}/${ROUTE_MAP.tours[lang]}/${TOUR_SLUG_MAP[tourId][lang]}`,
+        permanent: true,
+      });
+    }
+  }
+  return redirects;
+}
+
+const legacyLocalizedRedirects = buildLegacyLocalizedRedirects();
 const rootSlugRedirects = buildRootLocalizedSlugRedirects();
 const canonicalRedirects = buildCanonicalRedirects();
 const apexBodyRedirects = [
   ...APEX_STATIC_REDIRECTS,
   ...MALFORMED_TOUR_REDIRECTS,
+  ...legacyLocalizedRedirects,
   ...buildTourTypeQueryRedirects(),
   ...rootSlugRedirects,
   ...canonicalRedirects,
@@ -550,7 +489,36 @@ function dedupeRedirects(list) {
   return out;
 }
 
-const redirects = dedupeRedirects(redirectsRaw);
+/**
+ * Non-Latin paths (Cyrillic, Arabic):
+ * - Destinations are always percent-encoded (HTTP Location must be ASCII).
+ * - Sources with non-ASCII text are kept only for the ?type= filter cleanup
+ *   (emitted in both raw and encoded form); the wrong-language slug matrix
+ *   for non-Latin slugs is dropped — nobody types those, and it would blow
+ *   Vercel's redirect limit. The Angular canonical guard still fixes them.
+ */
+function applyUnicodePolicy(list) {
+  const out = [];
+  for (const rule of list) {
+    const dest = encodePath(rule.destination.startsWith('http')
+      ? rule.destination.replace(/^(https?:\/\/[^/]+)/, '')
+      : rule.destination);
+    const destination = rule.destination.startsWith('http')
+      ? rule.destination.match(/^(https?:\/\/[^/]+)/)[1] + dest
+      : dest;
+    if (isAscii(rule.source)) {
+      out.push({ ...rule, destination });
+      continue;
+    }
+    const isQueryCleanup = Array.isArray(rule.has) && rule.has.some((h) => h.type === 'query');
+    if (!isQueryCleanup) continue;
+    out.push({ ...rule, source: encodePath(rule.source), destination });
+    out.push({ ...rule, destination });
+  }
+  return out;
+}
+
+const redirects = dedupeRedirects(applyUnicodePolicy(redirectsRaw));
 
 let existingVercel = {};
 if (fs.existsSync(vercelPath)) {
@@ -595,7 +563,7 @@ function buildUrlEntry(loc, pathByLang, priority, changefreq = 'weekly') {
 `;
   for (const alt of availableLangs) {
     const altSuffix = pathByLang[alt] ? `/${pathByLang[alt]}` : '';
-    entry += `    <xhtml:link rel="alternate" hreflang="${alt}" href="${escapeXml(`${origin}/${alt}${altSuffix}`)}" />
+    entry += `    <xhtml:link rel="alternate" hreflang="${alt}" href="${escapeXml(`${origin}${encodePath(`/${alt}${altSuffix}`)}`)}" />
 `;
   }
   const xSuffix = pathByLang.en ? `/${pathByLang.en}` : '';
@@ -674,7 +642,7 @@ for (const lang of langs) {
   for (const item of allItems) {
     if (!Object.prototype.hasOwnProperty.call(item.pathByLang, lang)) continue;
     const suffix = item.pathByLang[lang] ? `/${item.pathByLang[lang]}` : '';
-    const loc = `${origin}/${lang}${suffix}`;
+    const loc = `${origin}${encodePath(`/${lang}${suffix}`)}`;
     xml += buildUrlEntry(loc, item.pathByLang, item.priority, item.changefreq);
   }
   xml += '</urlset>\n';
@@ -696,7 +664,12 @@ fs.writeFileSync(path.join(publicDir, 'sitemap-index.xml'), indexXml);
 fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), indexXml);
 
 const bookingDisallows = langs
-  .map((lang) => `Disallow: /${lang}/${ROUTE_MAP.booking[lang]}/`)
+  .map((lang) => `Disallow: ${encodePath(`/${lang}/${ROUTE_MAP.booking[lang]}`)}/`)
+  .concat(
+    Object.entries(LEGACY_SEGMENTS_BY_LANG).flatMap(([lang, byRoute]) =>
+      (byRoute.booking || []).map((seg) => `Disallow: /${lang}/${seg}/`),
+    ),
+  )
   .join('\n');
 
 fs.writeFileSync(

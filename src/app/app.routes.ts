@@ -11,10 +11,10 @@ import {
 } from './i18n/route-matchers';
 import { tourIdResolver } from './i18n/tour-id.resolver';
 import { LEGACY_TOUR_PATHS, TOUR_IDS, slugForTour } from './i18n/tour-slug-map';
-import { GUIDE_IDS, isGuideReady, slugForGuide } from './i18n/guide-slug-map';
+import { GUIDE_IDS, LEGACY_GUIDE_SLUGS_BY_LANG, isGuideReady, slugForGuide } from './i18n/guide-slug-map';
 import { homeI18nResolver, pageI18nResolver } from './i18n/page-i18n.resolver';
 import { AVAILABLE_LANGS } from './i18n/language.constants';
-import { ROUTE_MAP, RouteId } from './i18n/route-map';
+import { LEGACY_SEGMENTS_BY_LANG, ROUTE_MAP, RouteId } from './i18n/route-map';
 
 /** Flat / legacy tour paths → lang-correct canonicals (SPA backup for edge 301s). */
 const legacyTourRedirects: Routes = (() => {
@@ -70,6 +70,38 @@ const guideArticleRoutes: Routes = AVAILABLE_LANGS.flatMap((lang) =>
     data: { routeId: 'guides' as const, guideId },
   })),
 );
+
+/**
+ * Retired guide paths (Russian Latin → Cyrillic; es/de/pl accents) → current
+ * ones. Edge 301s in vercel.json do the real work; this covers client
+ * navigation and the SPA fallback. Guides have no segment matcher.
+ */
+const legacyGuideRedirects: Routes = AVAILABLE_LANGS.flatMap((lang) => {
+  const oldSegs = LEGACY_SEGMENTS_BY_LANG[lang]?.guides ?? [];
+  const oldSlugs = Object.entries(LEGACY_GUIDE_SLUGS_BY_LANG[lang] ?? {});
+  const currentSeg = ROUTE_MAP.guides[lang];
+  const rules: Routes = [];
+  for (const seg of [currentSeg, ...oldSegs]) {
+    for (const [oldSlug, guideId] of oldSlugs) {
+      rules.push({
+        path: `${seg}/${oldSlug}`,
+        redirectTo: `/${lang}/${currentSeg}/${slugForGuide(guideId, lang)}`,
+        pathMatch: 'full' as const,
+      });
+    }
+  }
+  for (const seg of oldSegs) {
+    for (const guideId of GUIDE_IDS) {
+      rules.push({
+        path: `${seg}/${slugForGuide(guideId, lang)}`,
+        redirectTo: `/${lang}/${currentSeg}/${slugForGuide(guideId, lang)}`,
+        pathMatch: 'full' as const,
+      });
+    }
+    rules.push({ path: seg, redirectTo: `/${lang}/${currentSeg}`, pathMatch: 'full' as const });
+  }
+  return rules;
+});
 
 const guidesRoutes = explicitSegmentRoutes('guides', ['common', 'seo', 'guides'], () =>
   import('./sharedComponents/travel-guides/travel-guides').then((m) => m.TravelGuides),
@@ -246,6 +278,7 @@ export const routes: Routes = [
         resolve: { i18n: pageI18nResolver(['common', 'seo', 'testimonials']) },
         data: { routeId: 'testimonials' },
       },
+      ...legacyGuideRedirects,
       ...guideArticleRoutes,
       ...guidesRoutes,
       {

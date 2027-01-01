@@ -115,10 +115,10 @@
         "rating": 5,
         "filecode": "6-day-sri-lanka-private-tour",
         "image": "assets/img/SixdaysTous/1.jpg",
-        "routerLink": "/fr/circuits/circuit-prive-sri-lanka-6-jours",
+        "routerLink": "/fr/circuits/circuit-privé-sri-lanka-6-jours",
         "isBestseller": true,
         "isLimited": true,
-        "slug": "circuit-prive-sri-lanka-6-jours"
+        "slug": "circuit-privé-sri-lanka-6-jours"
       },
       {
         "id": "7-day-sri-lanka-tour",
@@ -156,8 +156,8 @@
         "image": "assets/img/eightdaysTours/1.jpeg",
         "isBestseller": false,
         "isLimited": false,
-        "slug": "circuit-prive-sri-lanka-8-jours",
-        "routerLink": "/fr/circuits/circuit-prive-sri-lanka-8-jours"
+        "slug": "circuit-privé-sri-lanka-8-jours",
+        "routerLink": "/fr/circuits/circuit-privé-sri-lanka-8-jours"
       }
     ]
   },
@@ -1442,7 +1442,7 @@
     },
     "6-day-sri-lanka-private-tour": {
       "id": "6-day-sri-lanka-private-tour",
-      "slug": "circuit-prive-sri-lanka-6-jours",
+      "slug": "circuit-privé-sri-lanka-6-jours",
       "title": "Circuit Sri Lanka 6 jours | Chauffeur privé",
       "description": "Explorez le Sri Lanka en 6 jours inoubliables avec des cités anciennes, des sites du patrimoine de l'UNESCO, des plantations de thé pittoresques, des safaris palpitants et des expériences côtières relaxantes.",
       "duration": "6 jours",
@@ -2186,7 +2186,7 @@
     },
     "8-day-sri-lanka-private-tour": {
       "id": "8-day-sri-lanka-private-tour",
-      "slug": "circuit-prive-sri-lanka-8-jours",
+      "slug": "circuit-privé-sri-lanka-8-jours",
       "title": "Circuit Sri Lanka 8 jours | Chauffeur privé",
       "description": "Un circuit privé inoubliable de 8 jours au Sri Lanka couvrant le safari de Wilpattu, Anuradhapura, Sigiriya, Kandy, les aventures d'Ella et un séjour balnéaire relaxant dans le sud.",
       "duration": "8 jours",

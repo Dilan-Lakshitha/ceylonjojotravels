@@ -113,7 +113,14 @@ export class TourContentService {
     };
   }
 
-  getTour(tourId: TourId): Observable<TourDetailContent | null> {
+  /**
+   * Tour detail in `lang` when given (the URL language, so a fast language
+   * switch never shows the previous locale), else the active language.
+   */
+  getTour(tourId: TourId, lang?: string): Observable<TourDetailContent | null> {
+    if (lang) {
+      return this.loadScope(lang).pipe(map((scope) => scope.details?.[tourId] ?? null));
+    }
     return this.activeLang$().pipe(
       switchMap((lang) => this.loadScope(lang)),
       map((scope) => scope.details?.[tourId] ?? null),

@@ -1,6 +1,7 @@
 <div class="container-fluid page-header ph">
   <div class="container ph__inner">
-    <p class="ph__title">{{ title }}</p>
+    <h1 class="ph__title" *ngIf="titleAsH1; else plainTitle">{{ title }}</h1>
+    <ng-template #plainTitle><p class="ph__title">{{ title }}</p></ng-template>
     <ng-container *transloco="let t; scope: 'common'; prefix: 'common'">
     <nav class="ph__crumbs" [attr.aria-label]="t('a11y.breadcrumb')" *ngIf="crumbs?.length">
       <ng-container *ngFor="let crumb of crumbs; let last = last">

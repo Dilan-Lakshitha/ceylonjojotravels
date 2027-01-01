@@ -13,7 +13,16 @@ import {
 import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { ActivatedRoute, RouterModule } from '@angular/router';
 import { TranslocoModule, TranslocoService } from '@jsverse/transloco';
-import { Subscription, catchError, combineLatest, firstValueFrom, from, of, switchMap } from 'rxjs';
+import {
+  Subscription,
+  catchError,
+  combineLatest,
+  distinctUntilChanged,
+  firstValueFrom,
+  from,
+  of,
+  switchMap,
+} from 'rxjs';
 import {
   Activity,
   TourDetails,
@@ -99,6 +108,8 @@ export class TourDetailPageComponent implements OnInit, OnDestroy {
   userCountry = 'US';
   price = 0;
   tourId: TourId | null = null;
+  /** Increments per hydrate; a slower, older hydrate must not overwrite a newer one. */
+  private hydrateSeq = 0;
   tour: TourDetailView | null = null;
   expandedDays: Record<number, boolean> = {};
   expandedFaq: number | null = null;
@@ -194,7 +205,8 @@ export class TourDetailPageComponent implements OnInit, OnDestroy {
     this.sub = combineLatest([
       this.route.data,
       this.route.parent!.paramMap,
-      this.transloco.langChanges$,
+      // Transloco re-emits on every setActiveLang call, even for the same language.
+      this.transloco.langChanges$.pipe(distinctUntilChanged()),
     ])
       .pipe(
         switchMap(([data, parentParams]) => {
@@ -212,7 +224,7 @@ export class TourDetailPageComponent implements OnInit, OnDestroy {
           this.expandedDays = {};
           this.expandedFaq = null;
 
-          return this.tourContent.getTour(this.tourId).pipe(
+          return this.tourContent.getTour(this.tourId, lang).pipe(
             switchMap((detail) => {
               if (!detail || !this.tourId) {
                 return of(null);
@@ -241,13 +253,18 @@ export class TourDetailPageComponent implements OnInit, OnDestroy {
     lang: AppLang,
     tourId: TourId,
   ): Promise<void> {
+    const seq = ++this.hydrateSeq;
+    const stale = () => seq !== this.hydrateSeq;
     // Ensure FAQ copy is in the page language (AEO), not the EN fallback shell.
     try {
-      this.transloco.setActiveLang(lang);
+      if (this.transloco.getActiveLang() !== lang) {
+        this.transloco.setActiveLang(lang);
+      }
       await firstValueFrom(this.transloco.load(`common/${lang}`));
     } catch {
       /* keep going with whatever is already loaded */
     }
+    if (stale()) return;
 
     // SSR/prerender: seed the static US party-of-2 total so the HTML Google
     // crawls carries a real price (Product offers + FAQ answer) instead of 0.
@@ -297,10 +314,12 @@ export class TourDetailPageComponent implements OnInit, OnDestroy {
     if (isPlatformBrowser(this.platformId)) {
       try {
         this.userCountry = await this.countryService.detectCountry();
-        this.price = await this.tourPrice.getPersonPrice(
+        const price = await this.tourPrice.getPersonPrice(
           detail.filecode || tourId,
           this.userCountry,
         );
+        if (stale()) return;
+        this.price = price;
         if (this.tour) {
           this.tour = { ...this.tour, price: this.price };
         }
@@ -310,6 +329,7 @@ export class TourDetailPageComponent implements OnInit, OnDestroy {
       }
     }
 
+    if (stale()) return;
     const seoTitle = `${detail.title} | Ceylon JOJO Travels`;
     const seoDescription = (detail.description || detail.overview || '')
       .replace(/\s+/g, ' ')
@@ -338,6 +358,7 @@ export class TourDetailPageComponent implements OnInit, OnDestroy {
       /* SEO must not block the page */
     }
 
+    if (stale()) return;
     try {
       await this.loadRelated(tourId);
     } catch {

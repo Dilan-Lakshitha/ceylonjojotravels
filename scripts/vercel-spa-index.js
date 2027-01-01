@@ -20,6 +20,51 @@ if (!fs.existsSync(csrIndex)) {
 fs.copyFileSync(csrIndex, spaIndex);
 console.log('[vercel-spa-index] Copied index.csr.html → index.html (SPA fallback)');
 
+/**
+ * Non-Latin URLs (Russian Cyrillic, Arabic): browsers and Googlebot request
+ * them percent-encoded (/ru/%D1%82%D1%83%D1%80%D1%8B/…). Make every
+ * prerendered page exist under BOTH the readable folder name and the
+ * percent-encoded one, so the static file is found whichever form the CDN
+ * looks up — otherwise the request would fall through to the empty SPA shell.
+ */
+function mirrorUnicodePages(dir) {
+  const pages = [];
+  const walk = (d) => {
+    for (const entry of fs.readdirSync(d, { withFileTypes: true })) {
+      const full = path.join(d, entry.name);
+      if (entry.isDirectory()) walk(full);
+      else if (entry.name === 'index.html') pages.push(path.relative(dir, full));
+    }
+  };
+  walk(dir);
+  const isAscii = (s) => /^[\x00-\x7F]*$/.test(s);
+  const safeDecode = (s) => {
+    try {
+      return decodeURIComponent(s);
+    } catch {
+      return s;
+    }
+  };
+  let made = 0;
+  for (const rel of pages) {
+    const segs = rel.split(path.sep);
+    const raw = segs.map((s) => safeDecode(s).normalize('NFC'));
+    const enc = raw.map((s) => (isAscii(s) ? s : encodeURIComponent(s)));
+    for (const variant of [raw, enc]) {
+      const target = path.join(dir, ...variant);
+      if (fs.existsSync(target)) continue;
+      fs.mkdirSync(path.dirname(target), { recursive: true });
+      fs.copyFileSync(path.join(dir, rel), target);
+      made++;
+    }
+  }
+  const nonAscii = pages.filter((p) => !isAscii(safeDecode(p))).length;
+  console.log(
+    `[vercel-spa-index] Non-Latin pages: ${nonAscii} prerendered, ${made} mirror copies written (readable + %-encoded)`,
+  );
+}
+mirrorUnicodePages(browserDir);
+
 // Sanity check: prerendered English home should exist after build.
 const enIndex = path.join(browserDir, 'en', 'index.html');
 if (fs.existsSync(enIndex)) {
@@ -103,16 +148,12 @@ if (fs.existsSync(toursDe)) {
   console.warn('[vercel-spa-index] WARN: missing prerendered /de/touren/index.html');
 }
 
-const kandyRu = path.join(
-  browserDir,
-  'ru',
-  'tury',
-  'odnodnevnyy-tur-kandy',
-  'index.html',
-);
+const kandyRu = path.join(browserDir, 'ru', 'туры', 'однодневный-тур-канди', 'index.html');
 if (fs.existsSync(kandyRu)) {
   const html = fs.readFileSync(kandyRu, 'utf8');
-  const canonicalOk = html.includes('rel="canonical"') && html.includes('odnodnevnyy-tur-kandy');
+  const canonicalOk =
+    html.includes('rel="canonical"') &&
+    html.includes(encodeURIComponent('однодневный-тур-канди'));
   const titleOk = !html.includes('Sri Lanka Tours 2026 | Private Driver');
   console.log(
     canonicalOk && titleOk
@@ -120,5 +161,18 @@ if (fs.existsSync(kandyRu)) {
       : '[vercel-spa-index] WARN: RU Kandy tour HTML missing canonical/tour title',
   );
 } else {
-  console.warn('[vercel-spa-index] WARN: missing prerendered /ru/tury/odnodnevnyy-tur-kandy/index.html');
+  console.warn('[vercel-spa-index] WARN: missing prerendered /ru/туры/однодневный-тур-канди/index.html');
+}
+
+const arHome = path.join(browserDir, 'ar', 'index.html');
+if (fs.existsSync(arHome)) {
+  const html = fs.readFileSync(arHome, 'utf8');
+  const ok = /<html[^>]*lang="ar"/.test(html) && /<html[^>]*dir="rtl"/.test(html);
+  console.log(
+    ok
+      ? '[vercel-spa-index] OK: prerendered /ar is lang="ar" dir="rtl"'
+      : '[vercel-spa-index] WARN: /ar/index.html missing lang="ar" / dir="rtl"',
+  );
+} else {
+  console.warn('[vercel-spa-index] WARN: missing prerendered /ar/index.html');
 }

@@ -15,9 +15,10 @@ export const GUIDE_SLUG_MAP: GuideSlugMap = {
     de: 'beste-reisezeit-sri-lanka',
     fr: 'quand-partir-au-sri-lanka',
     it: 'quando-andare-in-sri-lanka',
-    es: 'mejor-epoca-para-viajar-a-sri-lanka',
-    pl: 'kiedy-jechac-na-sri-lanke',
-    ru: 'kogda-luchshe-ekhat-na-shri-lanku',
+    es: 'mejor-época-para-viajar-a-sri-lanka',
+    pl: 'kiedy-jechać-na-sri-lankę',
+    ru: 'когда-лучше-ехать-на-шри-ланку',
+    ar: 'أفضل-وقت-لزيارة-سريلانكا',
   },
 };
 
@@ -36,7 +37,23 @@ export function isGuideReady(guideId: GuideId, lang: AppLang): boolean {
   return Boolean(GUIDE_APPROVED[guideId] && slugForGuide(guideId, lang));
 }
 
+/** Retired guide slugs per language → guide id (Russian → Cyrillic; es/pl accents). */
+export const LEGACY_GUIDE_SLUGS_BY_LANG: Partial<Record<AppLang, Record<string, GuideId>>> = {
+  ru: { 'kogda-luchshe-ekhat-na-shri-lanku': 'best-time-to-visit-sri-lanka' },
+  es: { 'mejor-epoca-para-viajar-a-sri-lanka': 'best-time-to-visit-sri-lanka' },
+  pl: { 'kiedy-jechac-na-sri-lanke': 'best-time-to-visit-sri-lanka' },
+};
+
+/** Flat retired guide slug → guide id (any language). */
+export const LEGACY_GUIDE_SLUGS: Record<string, GuideId> = Object.assign(
+  {},
+  ...Object.values(LEGACY_GUIDE_SLUGS_BY_LANG),
+);
+
 export function resolveGuideIdFromSlug(slug: string): GuideId | null {
+  if (LEGACY_GUIDE_SLUGS[slug]) {
+    return LEGACY_GUIDE_SLUGS[slug];
+  }
   for (const id of GUIDE_IDS) {
     for (const lang of Object.keys(GUIDE_SLUG_MAP[id]) as AppLang[]) {
       if (GUIDE_SLUG_MAP[id][lang] === slug) {

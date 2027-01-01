@@ -2,7 +2,7 @@ import { Injectable, inject, DOCUMENT } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
 import { TranslocoService } from '@jsverse/transloco';
 import { firstValueFrom } from 'rxjs';
-import { AVAILABLE_LANGS, AppLang } from './language.constants';
+import { AVAILABLE_LANGS, AppLang, isRtlLang } from './language.constants';
 import { LocalizedRouterService } from './localized-router.service';
 import { RouteId } from './route-map';
 import { TourId } from './tour-slug-map';
@@ -484,6 +484,7 @@ export class SeoService {
 
   private setHtmlLang(lang: AppLang): void {
     this.document.documentElement.lang = lang;
+    this.document.documentElement.dir = isRtlLang(lang) ? 'rtl' : 'ltr';
     this.meta.updateTag({ httpEquiv: 'content-language', content: lang });
   }
 
@@ -568,6 +569,7 @@ export class SeoService {
       es: 'es_ES',
       pl: 'pl_PL',
       ru: 'ru_RU',
+      ar: 'ar_AR',
     };
     return map[lang];
   }

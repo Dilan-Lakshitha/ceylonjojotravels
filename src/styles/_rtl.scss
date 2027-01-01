@@ -1,0 +1,209 @@
+/*
+ * Right-to-left support (Arabic). Activated by <html lang="ar" dir="rtl">,
+ * which the lang guard and SeoService set for RTL languages.
+ *
+ * Kept global (not in component CSS) so component style budgets stay small.
+ * Selectors use an extra class level where they must beat component styles
+ * (component rules compile to `.class[_ngcontent-x]`).
+ */
+
+/* ---- Base direction ---------------------------------------------------- */
+
+/* Bootstrap 4 reboot hard-codes body { text-align: left }. */
+[dir='rtl'] body {
+  text-align: right;
+}
+
+/* Arabic script: joined letters break with letter-spacing; needs more leading. */
+[lang='ar'] body {
+  line-height: 1.75;
+}
+
+[lang='ar'] *,
+[lang='ar'] *::before,
+[lang='ar'] *::after {
+  letter-spacing: 0 !important;
+}
+
+[lang='ar'] h1,
+[lang='ar'] h2,
+[lang='ar'] h3,
+[lang='ar'] h4,
+[lang='ar'] h5,
+[lang='ar'] h6 {
+  line-height: 1.45;
+}
+
+/* ---- Bootstrap 4 directional utilities --------------------------------- */
+
+$rtl-spacers: (
+  0: 0,
+  1: 0.25rem,
+  2: 0.5rem,
+  3: 1rem,
+  4: 1.5rem,
+  5: 3rem,
+);
+
+$rtl-breakpoints: (
+  '': null,
+  '-sm': 576px,
+  '-md': 768px,
+  '-lg': 992px,
+  '-xl': 1200px,
+);
+
+@mixin rtl-utilities($infix) {
+  [dir='rtl'] .text#{$infix}-left {
+    text-align: right !important;
+  }
+  [dir='rtl'] .text#{$infix}-right {
+    text-align: left !important;
+  }
+  [dir='rtl'] .float#{$infix}-left {
+    float: right !important;
+  }
+  [dir='rtl'] .float#{$infix}-right {
+    float: left !important;
+  }
+  [dir='rtl'] .ml#{$infix}-auto {
+    margin-left: 0 !important;
+    margin-right: auto !important;
+  }
+  [dir='rtl'] .mr#{$infix}-auto {
+    margin-right: 0 !important;
+    margin-left: auto !important;
+  }
+  @each $key, $size in $rtl-spacers {
+    [dir='rtl'] .ml#{$infix}-#{$key} {
+      margin-left: 0 !important;
+      margin-right: $size !important;
+    }
+    [dir='rtl'] .mr#{$infix}-#{$key} {
+      margin-right: 0 !important;
+      margin-left: $size !important;
+    }
+    [dir='rtl'] .pl#{$infix}-#{$key} {
+      padding-left: 0 !important;
+      padding-right: $size !important;
+    }
+    [dir='rtl'] .pr#{$infix}-#{$key} {
+      padding-right: 0 !important;
+      padding-left: $size !important;
+    }
+  }
+}
+
+@each $infix, $min in $rtl-breakpoints {
+  @if $min {
+    @media (min-width: $min) {
+      @include rtl-utilities($infix);
+    }
+  } @else {
+    @include rtl-utilities($infix);
+  }
+}
+
+
+
+/* ---- Direction-dependent icons ----------------------------------------- */
+
+[dir='rtl'] .fa-arrow-right,
+[dir='rtl'] .fa-arrow-left,
+[dir='rtl'] .fa-long-arrow-alt-right,
+[dir='rtl'] .fa-long-arrow-alt-left,
+[dir='rtl'] .fa-angle-right,
+[dir='rtl'] .fa-angle-left,
+[dir='rtl'] .fa-angle-double-right,
+[dir='rtl'] .fa-angle-double-left,
+[dir='rtl'] .fa-chevron-right,
+[dir='rtl'] .fa-chevron-left,
+[dir='rtl'] .fa-caret-right,
+[dir='rtl'] .fa-caret-left,
+[dir='rtl'] .fa-arrow-circle-right,
+[dir='rtl'] .fa-arrow-circle-left {
+  transform: scaleX(-1);
+}
+
+/* ---- Content that stays left to right ---------------------------------- */
+
+/* Phone numbers, emails and form fields for them read LTR in any language. */
+[dir='rtl'] a[href^='tel:'],
+[dir='rtl'] a[href^='mailto:'],
+[dir='rtl'] a.team-whatsapp {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+[dir='rtl'] input[type='email'],
+[dir='rtl'] input[type='tel'],
+[dir='rtl'] input[type='number'],
+[dir='rtl'] input[type='url'] {
+  direction: ltr;
+  text-align: right;
+}
+
+/* Dialling-code dropdowns (name="countryCode") show "+94", not "94+". */
+[dir='rtl'] select[name='countryCode'] {
+  direction: ltr;
+}
+
+/* Guest reviews are shown in the language the guest wrote them in. */
+[dir='rtl'] .gr .gr__headline,
+[dir='rtl'] .gr .gr__text,
+[dir='rtl'] .gr .gr__author,
+[dir='rtl'] .gr .gr__translated {
+  unicode-bidi: plaintext;
+  text-align: start;
+}
+
+/* ---- Component mirrors (decorations pinned to the left in LTR) ---------- */
+
+[dir='rtl'] .sf .sf__heading::after {
+  left: auto;
+  right: 0;
+}
+
+[dir='rtl'] .bd .bd__areas li {
+  padding-left: 0;
+  padding-right: 1.1rem;
+}
+
+[dir='rtl'] .bd .bd__areas li::before {
+  left: auto;
+  right: 0;
+}
+
+[dir='rtl'] .site-nav .site-nav__actions {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+[dir='rtl'] .gr .gr__date {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+[dir='rtl'] .td .td__crumbs-list li:not(:last-child)::after {
+  margin-left: 0;
+  margin-right: 0.45rem;
+}
+
+[dir='rtl'] .td .td__extras {
+  padding-left: 0;
+  padding-right: 1.1rem;
+}
+
+/* Lists keep their bullets on the reading side. */
+[dir='rtl'] ul,
+[dir='rtl'] ol {
+  padding-right: 2rem;
+  padding-left: 0;
+}
+
+[dir='rtl'] ul.list-unstyled,
+[dir='rtl'] ul.list-inline,
+[dir='rtl'] nav ul,
+[dir='rtl'] footer ul {
+  padding-right: 0;
+}

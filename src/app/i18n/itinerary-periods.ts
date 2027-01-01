@@ -11,7 +11,11 @@ function isOvernight(activity: Activity): boolean {
   const type = (activity.type || '').toLowerCase();
   const title = (activity.title?.title || '').toLowerCase();
   const desc = (activity.description || '').toLowerCase();
+  // The hotel icon is language-neutral; `type` is translated in every locale.
+  const icon = ((activity.title as { icon?: string } | undefined)?.icon || '').toLowerCase();
   return (
+    icon === 'fa-hotel' ||
+    icon === 'fa-bed' ||
     type === 'accommodation' ||
     title.includes('overnight') ||
     desc.includes('overnight stay') ||

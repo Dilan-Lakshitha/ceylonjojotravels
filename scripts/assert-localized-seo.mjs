@@ -1,3 +1,4 @@
+import { createRequire } from 'node:module';
 /**
  * Assert localized SEO invariants for every public route × locale.
  *
@@ -15,40 +16,16 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, '..');
 const origin = 'https://ceylonjojotravels.com';
-const langs = ['en', 'de', 'fr', 'it', 'es', 'pl', 'ru'];
+const require = createRequire(import.meta.url);
+const maps = require('./i18n-maps.js');
+const langs = [...maps.LANGS];
 const UA = 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)';
-
-const ROUTE_MAP = {
-  about: { en: 'about-us', de: 'uber-uns', fr: 'a-propos', it: 'chi-siamo', es: 'sobre-nosotros', pl: 'o-nas', ru: 'o-nas' },
-  services: { en: 'our-services', de: 'leistungen', fr: 'services', it: 'servizi', es: 'servicios', pl: 'uslugi', ru: 'uslugi' },
-  tours: { en: 'tours', de: 'touren', fr: 'circuits', it: 'tour', es: 'tours', pl: 'wycieczki', ru: 'tury' },
-  destinations: { en: 'destinations', de: 'reiseziele', fr: 'destinations', it: 'destinazioni', es: 'destinos', pl: 'destynacje', ru: 'napravleniya' },
-  contact: { en: 'contact', de: 'kontakt', fr: 'contact', it: 'contatti', es: 'contacto', pl: 'kontakt', ru: 'kontakty' },
-  testimonials: { en: 'customer-testimonials', de: 'kundenbewertungen', fr: 'temoignages', it: 'recensioni', es: 'opiniones', pl: 'opinie', ru: 'otzyvy' },
-  guides: { en: 'travel-guides', de: 'reisefuehrer', fr: 'guides-voyage', it: 'guide-di-viaggio', es: 'guias-viaje', pl: 'przewodniki', ru: 'putevoditeli' },
-};
-
-function parseExportedMap(constName) {
-  const src = fs.readFileSync(path.join(root, 'scripts/generate-i18n-seo.js'), 'utf8');
-  const start = src.indexOf(`const ${constName} = `);
-  if (start < 0) return null;
-  const brace = src.indexOf('{', start);
-  let depth = 0;
-  for (let i = brace; i < src.length; i++) {
-    if (src[i] === '{') depth++;
-    else if (src[i] === '}') {
-      depth--;
-      if (depth === 0) {
-        return new Function(`return (${src.slice(brace, i + 1)})`)();
-      }
-    }
-  }
-  return null;
-}
-
-const TOUR_SLUG_MAP = parseExportedMap('TOUR_SLUG_MAP');
-const GUIDE_SLUG_MAP = parseExportedMap('GUIDE_SLUG_MAP') || {};
-const GUIDE_APPROVED = parseExportedMap('GUIDE_APPROVED') || {};
+const ROUTE_MAP = Object.fromEntries(
+  ['about', 'services', 'tours', 'destinations', 'contact', 'testimonials', 'guides'].map((k) => [k, maps.ROUTE_MAP[k]]),
+);
+const TOUR_SLUG_MAP = maps.TOUR_SLUG_MAP;
+const GUIDE_SLUG_MAP = maps.GUIDE_SLUG_MAP;
+const GUIDE_APPROVED = maps.GUIDE_APPROVED;
 
 const args = process.argv.slice(2);
 const live = args.includes('--live');
@@ -150,7 +127,7 @@ function assertSitemaps(routes) {
     warn('could not parse vercel.json for redirect cross-check');
   }
 
-  const expected = new Set(routes.map((r) => `${origin}${r.path}`));
+  const expected = new Set(routes.map((r) => `${origin}${maps.encodePath(r.path)}`));
   const found = new Set();
 
   for (const lang of langs) {
@@ -232,7 +209,8 @@ function assertVercelRootSlugs() {
     ['/5-day-sri-lanka-tour', '/en/tours/5-day-sri-lanka-tour'],
     ['/ella-day-tour', '/en/tours/ella-day-tour'],
     ['/wycieczka-ella', '/pl/wycieczki/wycieczka-ella'],
-    ['/odnodnevnyy-tur-ella', '/ru/tury/odnodnevnyy-tur-ella'],
+    ['/odnodnevnyy-tur-ella', maps.encodePath(`/ru/${maps.ROUTE_MAP.tours.ru}/${maps.TOUR_SLUG_MAP['ella-day-tour'].ru}`)],
+    ['/ru/tury/odnodnevnyy-tur-kandy', maps.encodePath(`/ru/${maps.ROUTE_MAP.tours.ru}/${maps.TOUR_SLUG_MAP['kandy-day-tour'].ru}`)],
   ];
   for (const [source, expected] of pageWithRedirectSamples) {
     const dest = String(apexBySource.get(source) || '');
@@ -311,7 +289,7 @@ async function assertLiveHtml(routes) {
     const canonical =
       html.match(/rel=["']canonical["'][^>]*href=["']([^"']+)["']/i)?.[1] ||
       html.match(/href=["']([^"']+)["'][^>]*rel=["']canonical["']/i)?.[1];
-    const expectedCanon = `${origin}${route.path}`;
+    const expectedCanon = `${origin}${maps.encodePath(route.path)}`;
     if (!canonical) fail(`${url} missing canonical`);
     else if (canonical !== expectedCanon) fail(`${url} canonical ${canonical} ≠ ${expectedCanon}`);
 
