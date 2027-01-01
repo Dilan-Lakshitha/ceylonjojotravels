@@ -1,3 +1,4 @@
+import { PriceSymbolPipe } from '../../i18n/price-symbol.pipe';
 import { Component, Inject, OnInit, PLATFORM_ID, inject } from '@angular/core';
 import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { Router, RouterModule } from '@angular/router';
@@ -9,7 +10,7 @@ import { AppLang, isAppLang } from '../../i18n/language.constants';
 @Component({
   selector: 'app-booking-success-page',
   standalone: true,
-  imports: [CommonModule, RouterModule, TranslocoModule],
+  imports: [PriceSymbolPipe, CommonModule, RouterModule, TranslocoModule],
   templateUrl: './booking-success-page.component.html',
   styleUrl: './booking-success-page.component.css',
 })

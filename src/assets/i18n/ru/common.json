@@ -54,6 +54,7 @@
     "label.priceBasedOn2":  "на 2 человек",
     "label.tourType":  "Тип тура",
     "label.day":  "День",
+    "label.dayN":  "День {{n}}",
     "packages.homeTitle":  "Откройте наши лучшие туры",
     "packages.homeSubtitle":  "Выберите популярные пакеты по Шри-Ланке или составьте частный тур с водителем.",
     "packages.trusted":  "Нам доверяют путешественники по всему миру",

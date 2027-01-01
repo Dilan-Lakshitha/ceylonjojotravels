@@ -1,0 +1,3035 @@
+{
+  "catalog": {
+    "dayTours": [
+      {
+        "id": "ella-day-tour",
+        "title": "エッラ日帰りツアー｜スリランカ専属ドライバー",
+        "days": "1日",
+        "persons": "1〜20名",
+        "rating": 5,
+        "filecode": "ella-day-tour",
+        "image": "assets/img/onedayTour/ella/7.jpeg",
+        "routerLink": "/ja/ツアー/エッラ日帰りツアー",
+        "isBestseller": true,
+        "isLimited": true,
+        "slug": "エッラ日帰りツアー"
+      },
+      {
+        "id": "galle-day-tour",
+        "title": "ゴール日帰りツアー｜スリランカ専属ドライバー",
+        "days": "1日",
+        "persons": "1〜20名",
+        "rating": 5,
+        "filecode": "galle-day-tour",
+        "image": "assets/img/onedayTour/Galle/7.jpg",
+        "routerLink": "/ja/ツアー/ゴール日帰りツアー",
+        "isBestseller": true,
+        "isLimited": false,
+        "slug": "ゴール日帰りツアー"
+      },
+      {
+        "id": "kandy-day-tour",
+        "title": "キャンディ日帰りツアー｜仏歯寺",
+        "days": "1日",
+        "persons": "1〜20名",
+        "rating": 5,
+        "filecode": "kandy-day-tour",
+        "image": "assets/img/onedayTour/kandy/3.jpg",
+        "routerLink": "/ja/ツアー/キャンディ日帰りツアー",
+        "isBestseller": false,
+        "isLimited": false,
+        "slug": "キャンディ日帰りツアー"
+      },
+      {
+        "id": "sigiriya-day-tour",
+        "title": "シーギリヤ日帰りツアー｜ライオンロックへ専属ドライバーで",
+        "days": "1日",
+        "persons": "1〜20名",
+        "rating": 5,
+        "filecode": "sigiriya-day-tour",
+        "image": "assets/img/onedayTour/Sigiriya/3.jpg",
+        "routerLink": "/ja/ツアー/シーギリヤ日帰りツアー",
+        "isBestseller": true,
+        "isLimited": false,
+        "slug": "シーギリヤ日帰りツアー"
+      }
+    ],
+    "multiDayTours": [
+      {
+        "id": "2-day-ella-yala-private-tour-sri-lanka",
+        "title": "エッラ＆ヤーラ・サファリ2日間｜専属ドライバー",
+        "days": "2日間",
+        "persons": "1〜20名",
+        "rating": 5,
+        "filecode": "2-day-ella-yala-private-tour-sri-lanka",
+        "image": "assets/img/2daysTours/1.jpeg",
+        "routerLink": "/ja/ツアー/エッラヤーラ2日間ツアー",
+        "isBestseller": true,
+        "isLimited": true,
+        "slug": "エッラヤーラ2日間ツアー"
+      },
+      {
+        "id": "2-day-ella-kandy-private-tour-sri-lanka",
+        "title": "エッラ＆キャンディ2日間ツアー｜専属ドライバー",
+        "days": "2日間",
+        "persons": "1〜20名",
+        "rating": 5,
+        "filecode": "2-day-ella-kandy-private-tour-sri-lanka",
+        "image": "assets/img/2daysTours/7.jpg",
+        "routerLink": "/ja/ツアー/キャンディエッラ2日間ツアー",
+        "isBestseller": false,
+        "isLimited": false,
+        "slug": "キャンディエッラ2日間ツアー"
+      },
+      {
+        "id": "4-day-sri-lanka-tour",
+        "title": "スリランカ4日間ツアー｜専属ドライバー・ホテル付き",
+        "days": "4日間",
+        "persons": "1〜20名",
+        "rating": 5,
+        "filecode": "4-day-sri-lanka-tour",
+        "image": "assets/img/5daysTours/fozjxf01vl9yehvucwn2.jpg",
+        "routerLink": "/ja/ツアー/スリランカ4日間ツアー",
+        "isBestseller": false,
+        "isLimited": false,
+        "slug": "スリランカ4日間ツアー"
+      },
+      {
+        "id": "5-day-sri-lanka-tour",
+        "title": "スリランカ5日間ツアー｜専属ドライバー・ホテル付き",
+        "days": "5日間",
+        "persons": "1〜20名",
+        "rating": 5,
+        "filecode": "5-day-sri-lanka-tour",
+        "image": "assets/img/5daysTours/beqnuxidbmckapjcag2m.jpg",
+        "routerLink": "/ja/ツアー/スリランカ5日間ツアー",
+        "isBestseller": false,
+        "isLimited": true,
+        "slug": "スリランカ5日間ツアー"
+      },
+      {
+        "id": "6-day-sri-lanka-private-tour",
+        "title": "スリランカ6日間ツアー｜専属ドライバー・ホテル付き",
+        "days": "6日間",
+        "persons": "1〜20名",
+        "rating": 5,
+        "filecode": "6-day-sri-lanka-private-tour",
+        "image": "assets/img/SixdaysTous/1.jpg",
+        "routerLink": "/ja/ツアー/スリランカ6日間ツアー",
+        "isBestseller": true,
+        "isLimited": true,
+        "slug": "スリランカ6日間ツアー"
+      },
+      {
+        "id": "7-day-sri-lanka-tour",
+        "title": "スリランカ7日間ツアー｜専属ドライバー、サファリ＆ビーチ",
+        "days": "7日間",
+        "persons": "1〜20名",
+        "rating": 5,
+        "filecode": "7-day-sri-lanka-tour",
+        "image": "assets/img/7daystour/2024-07-27.jpg",
+        "routerLink": "/ja/ツアー/スリランカ7日間ツアー",
+        "isBestseller": true,
+        "isLimited": true,
+        "slug": "スリランカ7日間ツアー"
+      },
+      {
+        "id": "10-day-sri-lanka-tour",
+        "title": "スリランカ10日間ツアー｜専属ドライバーで島を一周",
+        "days": "10日間",
+        "persons": "1〜20名",
+        "rating": 5,
+        "filecode": "10-day-sri-lanka-tour",
+        "image": "assets/img/7daystour/lzurk0uk82qqjh6soonh.jpg",
+        "routerLink": "/ja/ツアー/スリランカ10日間ツアー",
+        "isBestseller": false,
+        "isLimited": true,
+        "slug": "スリランカ10日間ツアー"
+      },
+      {
+        "id": "8-day-sri-lanka-private-tour",
+        "title": "スリランカ8日間ツアー｜専属ドライバー、サファリ＆ビーチ",
+        "days": "8日間",
+        "persons": "1〜20名",
+        "rating": 5,
+        "filecode": "8-day-sri-lanka-private-tour",
+        "image": "assets/img/eightdaysTours/1.jpeg",
+        "isBestseller": false,
+        "isLimited": false,
+        "slug": "スリランカ8日間ツアー",
+        "routerLink": "/ja/ツアー/スリランカ8日間ツアー"
+      }
+    ]
+  },
+  "details": {
+    "ella-day-tour": {
+      "id": "ella-day-tour",
+      "slug": "エッラ日帰りツアー",
+      "title": "エッラ日帰りツアー｜スリランカ専属ドライバー",
+      "description": "ホテル発のエッラ貸切日帰り：ナインアーチブリッジ、絶景の列車区間、リトルアダムスピーク、ラーワナの滝、ウダワラウェのゾウの孤児院。",
+      "duration": "1日",
+      "persons": "1〜20名",
+      "filecode": "ella-day-tour",
+      "overview": "エッラはスリランカ南部の高原地帯にあります。この貸切日帰りツアーでは、エッラとデモダラの間にあるナインアーチブリッジ、茶畑を走る絶景の列車区間（席がある場合）、リトルアダムスピークのハイキング、ラーワナの滝、保護された子ゾウにミルクを与えるウダワラウェのゾウの孤児院を巡ります。\n\nホテルまたは空港から、英語を話すドライバーガイドとエアコン付き専用車でお迎えします。橋では20世紀初頭に造られた高架橋を渡る列車を待つことができます。列車区間（運行時）からは茶畑と渓谷を一望できます。リトルアダムスピークは標高約1,141mで、登山口から頂上までは通常30〜45分、360度の眺望が広がります。ラーワナの滝は国内でも幅の広い滝のひとつで、道路沿いに岩場の展望スポットがあります。ウダワラウェでは、給餌の時間に約20〜30頭の子ゾウや若いゾウを見られます。\n\nこんな方におすすめ：南海岸や高原に滞在中で、エッラの定番スポットを1日で巡りたい方。適度な歩きと、列車時刻に合わせた柔軟な時間に対応できるカップルや少人数グループに。\n\n旅のヒント：滑りにくい靴でお越しください。高原は涼しいので薄手の上着を。入場料・アクティビティ料金は含まれません（「料金に含まれないもの」参照）。飲食は各自負担です。確定後の後払い（現地払い）が可能です。",
+      "tourType": "日帰りツアー",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "エッラの見どころ：橋、列車、山頂、滝、ゾウ",
+          "activities": [
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ナインアーチブリッジ",
+                "icon": "fa-hiking",
+                "color": "#f39c12"
+              },
+              "description": "エッラとデモダラの間にある、20世紀初頭の鉄道高架橋ナインアーチブリッジの展望スポットへ歩きます。時刻が合えば列車が渡る姿も見られます。",
+              "image": "assets/img/onedayTour/ella/1.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "エッラの列車の旅",
+                "icon": "fa-train",
+                "color": "#063764ff"
+              },
+              "description": "席がある場合、茶畑、丘、渓谷を抜けるエッラの絶景列車区間に乗車します。短い区間ですが、高原の景色が凝縮されています。",
+              "image": "assets/img/onedayTour/ella/3.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "リトルアダムスピーク",
+                "icon": "fa-leaf",
+                "color": "#0f6935ff"
+              },
+              "description": "リトルアダムスピーク（標高約1,141m）をハイキング。入口から通常30〜45分で、頂上からはエッラ・ギャップを360度見渡せます。",
+              "image": "assets/img/onedayTour/ella/6.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ラーワナの滝",
+                "icon": "fa-water",
+                "color": "#8e44ad"
+              },
+              "description": "スリランカでも幅の広い滝のひとつ、ラーワナの滝に立ち寄ります。近くで見たい方は、足元に気をつけて岩場へどうぞ。",
+              "image": "assets/img/onedayTour/ella/2.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ウダワラウェのゾウの孤児院",
+                "icon": "fa-elephant",
+                "color": "#8e44ad"
+              },
+              "description": "ウダワラウェのゾウの孤児院で、約20〜30頭の子ゾウや若いゾウを見学します。給餌は1日に数回行われます。",
+              "image": "assets/img/onedayTour/ella/7.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "エアコン付き専用車",
+        "英語を話すプロのドライバー",
+        "ドライバーの宿泊・食事",
+        "送迎",
+        "燃料費・駐車料金",
+        "24時間対応"
+      ],
+      "excludes": [
+        "飲食",
+        "入場料・アクティビティ料金"
+      ],
+      "highlights": [
+        "ナインアーチブリッジの展望スポット",
+        "エッラの絶景列車区間",
+        "リトルアダムスピークのハイキング（30〜45分）",
+        "ラーワナの滝に立ち寄り",
+        "ウダワラウェのゾウの孤児院で給餌見学"
+      ],
+      "faq": [
+        {
+          "question": "エッラ日帰りツアーではどこに立ち寄りますか？",
+          "answer": "ナインアーチブリッジ、エッラの絶景列車区間（席がある場合）、リトルアダムスピーク、ラーワナの滝、ウダワラウェのゾウの孤児院を巡ります。列車の時刻や道路状況により順番が変わることがあります。"
+        },
+        {
+          "question": "リトルアダムスピークのハイキングはきついですか？",
+          "answer": "登山口から標高約1,141mの頂上まで通常30〜45分です。眺めのよい、適度な山歩きです。滑りにくい靴でお越しください。"
+        },
+        {
+          "question": "入場料や列車のチケットは含まれますか？",
+          "answer": "いいえ。入場料とアクティビティ料金は含まれません。エアコン付き専用車、英語を話すドライバー、燃料費、駐車料金、送迎は含まれます。このページの「料金に含まれるもの」をご覧ください。"
+        },
+        {
+          "question": "どこまで迎えに来てもらえますか？",
+          "answer": "「料金に含まれるもの」のとおり、ホテルまたは空港から送迎します。予約時に「特別なご要望」欄にホテル名と希望の出発時間をご記入ください。"
+        },
+        {
+          "question": "予約と支払いの方法は？",
+          "answer": "このページの予約フォームをご利用ください。確定後の後払い（現地払い）が可能です。"
+        }
+      ]
+    },
+    "galle-day-tour": {
+      "id": "galle-day-tour",
+      "slug": "ゴール日帰りツアー",
+      "title": "ゴール日帰りツアー｜スリランカ専属ドライバー",
+      "description": "ゴールへの終日ガイド付きツアーで、海岸の名所や文化遺産を巡り、思い出に残る体験を。",
+      "duration": "1日",
+      "persons": "1〜20名",
+      "filecode": "galle-day-tour",
+      "overview": "ゴールへの終日ガイド付きツアーは、自然、歴史、文化をバランスよく楽しめます。有名なウミガメ孵化場を訪ね、歴史あるゴールのオランダ要塞を散策し、ベントータ川のボートでのんびり過ごし、津波記念館とムーンストーン鉱山でスリランカの歴史に触れます。快適で充実した日帰りを求めるカップル、ご家族、少人数グループに最適です。ホテルまたは空港から専用車、英語を話すドライバーガイド付き、確定後にスリランカで後払いできます。",
+      "tourType": "日帰りツアー",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "ゴール日帰りツアーの旅程",
+          "activities": [
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ゴール日帰りツアーの旅程",
+                "icon": "fa-hiking",
+                "color": "#f39c12"
+              },
+              "description": "ウミガメ孵化場を訪れ、さまざまな種類のウミガメを見ながら保護活動について学びます。",
+              "image": "assets/img/onedayTour/Galle/6.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ゴールのオランダ要塞",
+                "icon": "fa-Galle Dutch Fort",
+                "color": "#8e44ad"
+              },
+              "description": "植民地時代の歴史と美しい海の景色が魅力の、ユネスコ世界遺産ゴール要塞を散策します。",
+              "image": "assets/img/onedayTour/Galle/5.jpg"
+            },
+            {
+              "type": "アクティビティ",
+              "title": {
+                "title": "ベントータ川ボートツアー",
+                "icon": "fa-ship",
+                "color": "#2980b9"
+              },
+              "description": "マングローブと野生動物に囲まれたベントータ川を、ボートでのんびり巡ります。",
+              "image": "assets/img/onedayTour/Galle/3.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "津波記念館",
+                "icon": "fa-monument",
+                "color": "#c0392b"
+              },
+              "description": "津波記念館を訪れ、2004年の津波とスリランカへの影響について学びます。",
+              "image": "assets/img/onedayTour/Galle/8.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ムーンストーン鉱山",
+                "icon": "fa-gem",
+                "color": "#f39c12"
+              },
+              "description": "スリランカで有名なムーンストーンの採掘と加工の様子を見学します。",
+              "image": "assets/img/onedayTour/Galle/9.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "すべての観光地の入場料",
+        "高速道路料金・駐車料金",
+        "英語を話すプロのドライバー",
+        "エアコン付き専用車"
+      ],
+      "excludes": [
+        "飲食",
+        "入場料・アクティビティ料金"
+      ],
+      "highlights": [
+        "ゴール日帰りツアーの旅程",
+        "ゴールのオランダ要塞",
+        "ベントータ川ボートツアー",
+        "津波記念館",
+        "ムーンストーン鉱山"
+      ],
+      "faq": [
+        {
+          "question": "スリランカ・ゴール日帰りツアーには何が含まれますか？",
+          "answer": "専用車、ドライバーガイド、1日の旅程に記載の観光が含まれます。詳細は「料金に含まれるもの」をご覧ください。"
+        },
+        {
+          "question": "貸切ツアーですか？",
+          "answer": "はい。Ceylon JOJO Travels はカップル、ご家族、少人数グループ向けのスリランカ貸切ツアーを催行しています。"
+        },
+        {
+          "question": "旅程はカスタマイズできますか？",
+          "answer": "はい。予約時に「特別なご要望」欄にご記入ください。ホテル送迎、ペース、必ず行きたい場所を調整できます。"
+        },
+        {
+          "question": "予約と支払いの方法は？",
+          "answer": "このページの予約フォームをご利用ください。確定後の後払い（現地払い）が可能です。"
+        }
+      ]
+    },
+    "kandy-day-tour": {
+      "id": "kandy-day-tour",
+      "slug": "キャンディ日帰りツアー",
+      "title": "キャンディ日帰りツアー｜仏歯寺",
+      "description": "キャンディへの終日ガイド付きツアーで、ゾウ、寺院、紅茶、絶景とともにスリランカ文化の中心を体験。",
+      "duration": "1日",
+      "persons": "1〜20名",
+      "filecode": "kandy-day-tour",
+      "overview": "キャンディ日帰りツアーでは、スリランカの古都を巡ります。ミレニアム・エレファント・ファウンデーションまたはピンナワラのゾウの孤児院を訪れ、聖なる仏歯寺を見学し、紅茶工場と茶畑を訪ね、キャンディ湖と展望台でひと休み。ご希望でハーブ＆スパイスガーデンにも立ち寄れます。文化、自然、伝統を1日で味わいたい方にぴったりです。ホテルまたは空港から専用車、英語を話すドライバーガイド付き、確定後にスリランカで後払いできます。",
+      "tourType": "日帰りツアー",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "キャンディ日帰りツアーの旅程",
+          "activities": [
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "キャンディ日帰りツアーの旅程",
+                "icon": "fa-car",
+                "color": "#f39c12"
+              },
+              "description": "ゾウを間近で観察し、ゾウの飼育と保護について学びます。",
+              "image": "assets/img/onedayTour/kandy/3.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ミレニアム・エレファント・ファウンデーション／ピンナワラのゾウの孤児院",
+                "icon": "fa-elephant",
+                "color": "#8e44ad"
+              },
+              "description": "ゾウを間近で観察し、ゾウの飼育と保護について学びます。",
+              "image": "assets/img/onedayTour/kandy/1.jpg"
+            },
+            {
+              "type": "アクティビティ",
+              "title": {
+                "title": "仏歯寺",
+                "icon": "fa-gopuram",
+                "color": "#c0392b"
+              },
+              "description": "キャンディの中心にある、スリランカで最も神聖な仏教寺院を見学します。",
+              "image": "assets/img/onedayTour/kandy/3.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "紅茶工場と茶畑",
+                "icon": "fa-leaf",
+                "color": "#27ae60"
+              },
+              "description": "紅茶工場と茶畑を訪れ、世界的に有名なセイロンティーの製法を学びます。",
+              "image": "assets/img/onedayTour/kandy/5.jpg"
+            },
+            {
+              "type": "観光",
+              "title": {
+                "title": "キャンディ湖と展望台",
+                "icon": "fa-water",
+                "color": "#2980b9"
+              },
+              "description": "キャンディの街並みを眺め、絵のように美しいキャンディ湖のほとりでくつろぎます。",
+              "image": "assets/img/onedayTour/kandy/6.jpg"
+            },
+            {
+              "type": "オプション",
+              "title": {
+                "title": "ハーブ＆スパイスガーデン",
+                "icon": "fa-seedling",
+                "color": "#16a085"
+              },
+              "description": "ご希望でハーブ＆スパイスガーデンに立ち寄り、スリランカのスパイスとハーブについて学びます。",
+              "image": "assets/img/onedayTour/kandy/7.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "すべての観光地の入場料",
+        "高速道路料金・駐車料金",
+        "英語を話すプロのドライバー",
+        "エアコン付き専用車"
+      ],
+      "excludes": [
+        "飲食",
+        "入場料・アクティビティ料金"
+      ],
+      "highlights": [
+        "キャンディ日帰りツアーの旅程",
+        "ミレニアム・エレファント・ファウンデーション／ピンナワラのゾウの孤児院",
+        "仏歯寺",
+        "紅茶工場と茶畑",
+        "キャンディ湖と展望台",
+        "ハーブ＆スパイスガーデン"
+      ],
+      "faq": [
+        {
+          "question": "スリランカ・キャンディ日帰りツアーには何が含まれますか？",
+          "answer": "専用車、ドライバーガイド、1日の旅程に記載の観光が含まれます。詳細は「料金に含まれるもの」をご覧ください。"
+        },
+        {
+          "question": "貸切ツアーですか？",
+          "answer": "はい。Ceylon JOJO Travels はカップル、ご家族、少人数グループ向けのスリランカ貸切ツアーを催行しています。"
+        },
+        {
+          "question": "旅程はカスタマイズできますか？",
+          "answer": "はい。予約時に「特別なご要望」欄にご記入ください。ホテル送迎、ペース、必ず行きたい場所を調整できます。"
+        },
+        {
+          "question": "予約と支払いの方法は？",
+          "answer": "このページの予約フォームをご利用ください。確定後の後払い（現地払い）が可能です。"
+        }
+      ]
+    },
+    "sigiriya-day-tour": {
+      "id": "sigiriya-day-tour",
+      "slug": "シーギリヤ日帰りツアー",
+      "title": "シーギリヤ日帰りツアー｜ライオンロックへ専属ドライバーで",
+      "description": "シーギリヤへの終日ツアーで、寺院、岩山登り、野生動物とともにスリランカの文化と自然遺産を満喫。",
+      "duration": "1日",
+      "persons": "1〜20名",
+      "filecode": "sigiriya-day-tour",
+      "overview": "シーギリヤ日帰りツアーは、文化、冒険、野生動物が一度に楽しめます。まずダンブッラの黄金寺院を訪ね、シーギリヤ・ロックまたはピドゥランガラ・ロックに登って絶景を堪能。最後は野生のゾウを探すサファリで締めくくる、自然と歴史が好きな方に最適なツアーです。ホテルまたは空港から専用車、英語を話すドライバーガイド付き、確定後にスリランカで後払いできます。",
+      "tourType": "日帰りツアー",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "シーギリヤ日帰りツアーの旅程",
+          "activities": [
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "シーギリヤ日帰りツアーの旅程",
+                "icon": "fa-car",
+                "color": "#f39c12"
+              },
+              "description": "快適なエアコン付き専用車でホテルまでお迎えします。",
+              "image": "assets/img/onedayTour/Sigiriya/1.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ダンブッラの黄金寺院",
+                "icon": "fa-gopuram",
+                "color": "#c0392b"
+              },
+              "description": "古代の壁画と仏像で有名な、ユネスコ世界遺産ダンブッラの石窟寺院を見学します。",
+              "image": "assets/img/onedayTour/Sigiriya/6.jpg"
+            },
+            {
+              "type": "アクティビティ",
+              "title": {
+                "title": "仏歯寺",
+                "icon": "fa-gopuram",
+                "color": "#c0392b"
+              },
+              "description": "キャンディの中心にある、スリランカで最も神聖な仏教寺院を見学します。",
+              "image": "assets/img/onedayTour/Sigiriya/7.jpg"
+            },
+            {
+              "type": "アドベンチャー",
+              "title": {
+                "title": "シーギリヤまたはピドゥランガラ・ロック登頂",
+                "icon": "fa-mountain",
+                "color": "#f39c12"
+              },
+              "description": "象徴的なシーギリヤ・ロックまたはピドゥランガラ・ロックに登り、壮大なパノラマを楽しみます。",
+              "image": "assets/img/onedayTour/Sigiriya/8.jpg"
+            },
+            {
+              "type": "サファリ",
+              "title": {
+                "title": "野生のゾウのサファリ",
+                "icon": "fa-paw",
+                "color": "#27ae60"
+              },
+              "description": "国立公園で野生のゾウを探すスリリングなサファリ（ジープ代・入園料は含まれません）。",
+              "image": "assets/img/onedayTour/Sigiriya/9.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "すべての観光地の入場料（サファリの入園料・ジープ代を除く）",
+        "高速道路料金・駐車料金",
+        "英語を話すプロのドライバー",
+        "エアコン付き専用車",
+        "昼食"
+      ],
+      "excludes": [
+        "サファリの入園料とジープ代",
+        "個人的な費用"
+      ],
+      "highlights": [
+        "シーギリヤ日帰りツアーの旅程",
+        "ダンブッラの黄金寺院",
+        "仏歯寺",
+        "シーギリヤまたはピドゥランガラ・ロック登頂",
+        "野生のゾウのサファリ"
+      ],
+      "faq": [
+        {
+          "question": "スリランカ・シーギリヤ日帰りツアーには何が含まれますか？",
+          "answer": "専用車、ドライバーガイド、1日の旅程に記載の観光が含まれます。詳細は「料金に含まれるもの」をご覧ください。"
+        },
+        {
+          "question": "貸切ツアーですか？",
+          "answer": "はい。Ceylon JOJO Travels はカップル、ご家族、少人数グループ向けのスリランカ貸切ツアーを催行しています。"
+        },
+        {
+          "question": "旅程はカスタマイズできますか？",
+          "answer": "はい。予約時に「特別なご要望」欄にご記入ください。ホテル送迎、ペース、必ず行きたい場所を調整できます。"
+        },
+        {
+          "question": "予約と支払いの方法は？",
+          "answer": "このページの予約フォームをご利用ください。確定後の後払い（現地払い）が可能です。"
+        }
+      ]
+    },
+    "2-day-ella-kandy-private-tour-sri-lanka": {
+      "id": "2-day-ella-kandy-private-tour-sri-lanka",
+      "slug": "キャンディエッラ2日間ツアー",
+      "title": "エッラ＆キャンディ2日間ツアー｜専属ドライバー",
+      "description": "スリランカの野生動物、高原の絶景、文化遺産を巡る2日間の貸切ツアー。最後は空港またはホテルまでお送りします。",
+      "duration": "2日間",
+      "persons": "1〜20名",
+      "filecode": "2-day-ella-kandy-private-tour-sri-lanka",
+      "overview": "スリランカの野生動物、高原、古都を巡る忘れられない2日間の旅。1日目はウダワラウェのゾウの孤児院を訪れたあとエッラへ向かい、ナインアーチブリッジ、リトルアダムスピーク、フライング・ラーワナ、ラーワナの滝を巡ります。2日目は景色のよい山道を通ってランボダの滝とアンブルウェワ・タワーへ、その後キャンディの聖なる仏歯寺とピンナワラのゾウの孤児院を訪れます。この貸切ツアーは空港またはホテルへのお送りで終了します。ホテルまたは空港から専用車、英語を話すドライバーガイド付き、確定後にスリランカで後払いできます。",
+      "tourType": "周遊ツアー",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "ウダワラウェ＆エッラ・アドベンチャー",
+          "activities": [
+            {
+              "type": "野生動物体験",
+              "title": {
+                "title": "ウダワラウェのゾウの孤児院",
+                "icon": "fa-paw",
+                "color": "#27ae60"
+              },
+              "description": "ウダワラウェのゾウの孤児院で、野生に帰る前に保護・リハビリを受けている子ゾウの様子を見学します。",
+              "image": "assets/img/2daysTours/7.jpg"
+            },
+            {
+              "type": "景勝地",
+              "title": {
+                "title": "ナインアーチブリッジ",
+                "icon": "fa-train",
+                "color": "#8e44ad"
+              },
+              "description": "緑豊かな自然と高原の絶景に囲まれた、エッラの象徴ナインアーチブリッジを訪れます。",
+              "image": "assets/img/2daysTours/5.jpg"
+            },
+            {
+              "type": "ハイキング",
+              "title": {
+                "title": "リトルアダムスピーク",
+                "icon": "fa-hiking",
+                "color": "#f39c12"
+              },
+              "description": "リトルアダムスピークへ短いハイキング。エッラ・ギャップと周囲の茶畑を一望できます。",
+              "image": "assets/img/2daysTours/9.jpg"
+            },
+            {
+              "type": "アドベンチャー",
+              "title": {
+                "title": "フライング・ラーワナ・ジップライン",
+                "icon": "fa-bolt",
+                "color": "#e74c3c"
+              },
+              "description": "フライング・ラーワナ・アドベンチャーパークで、エッラの絶景を見下ろすスリル満点のジップラインを体験。",
+              "image": "assets/img/2daysTours/10.jpg"
+            },
+            {
+              "type": "滝",
+              "title": {
+                "title": "ラーワナの滝",
+                "icon": "fa-water",
+                "color": "#2980b9"
+              },
+              "description": "エッラ近くにある、スリランカで最も有名な滝のひとつ、美しいラーワナの滝を訪れます。",
+              "image": "assets/img/2daysTours/11.jpg"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "高原＆キャンディ文化ツアー",
+          "activities": [
+            {
+              "type": "滝",
+              "title": {
+                "title": "ランボダの滝",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "スリランカの美しい高原に佇む見事な滝、ランボダの滝に立ち寄ります。",
+              "image": "assets/img/2daysTours/13.jpg"
+            },
+            {
+              "type": "展望タワー",
+              "title": {
+                "title": "アンブルウェワ・タワー",
+                "icon": "fa-mountain",
+                "color": "#9b59b6"
+              },
+              "description": "ユニークなアンブルウェワ生物多様性タワーに登り、周囲の山々を360度見渡します。",
+              "image": "assets/img/2daysTours/12.jpg"
+            },
+            {
+              "type": "文化体験",
+              "title": {
+                "title": "仏歯寺",
+                "icon": "fa-place-of-worship",
+                "color": "#d35400"
+              },
+              "description": "世界でも特に重要な仏教聖地のひとつ、キャンディの聖なる仏歯寺を見学します。",
+              "image": "assets/img/2daysTours/4.jpg"
+            },
+            {
+              "type": "野生動物体験",
+              "title": {
+                "title": "ピンナワラのゾウの孤児院",
+                "icon": "fa-paw",
+                "color": "#16a085"
+              },
+              "description": "有名なピンナワラのゾウの孤児院で、ゾウの水浴びや食事の様子を見学します。",
+              "image": "assets/img/2daysTours/7.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "エアコン付き専用車",
+        "英語を話すプロのドライバー",
+        "ドライバーの宿泊・食事",
+        "お迎えと空港／ホテルへのお送り",
+        "燃料費・駐車料金",
+        "24時間対応",
+        "ツアー中の走行距離無制限"
+      ],
+      "excludes": [
+        "入場料・アクティビティ料金",
+        "飲食",
+        "宿泊（ご要望に応じて手配可）"
+      ],
+      "highlights": [
+        "ウダワラウェのゾウの孤児院",
+        "ナインアーチブリッジ",
+        "リトルアダムスピーク",
+        "フライング・ラーワナ・ジップライン",
+        "ラーワナの滝",
+        "ランボダの滝"
+      ],
+      "faq": [
+        {
+          "question": "スリランカ2日間貸切ツアー（エッラ、キャンディ＆ウダワラウェ・サファリ）には何が含まれますか？",
+          "answer": "専用車、ドライバーガイド、2日間の旅程に記載の観光が含まれます。詳細は「料金に含まれるもの」をご覧ください。"
+        },
+        {
+          "question": "貸切ツアーですか？",
+          "answer": "はい。Ceylon JOJO Travels はカップル、ご家族、少人数グループ向けのスリランカ貸切ツアーを催行しています。"
+        },
+        {
+          "question": "旅程はカスタマイズできますか？",
+          "answer": "はい。予約時に「特別なご要望」欄にご記入ください。ホテル送迎、ペース、必ず行きたい場所を調整できます。"
+        },
+        {
+          "question": "予約と支払いの方法は？",
+          "answer": "このページの予約フォームをご利用ください。確定後の後払い（現地払い）が可能です。"
+        }
+      ]
+    },
+    "2-day-ella-yala-private-tour-sri-lanka": {
+      "id": "2-day-ella-yala-private-tour-sri-lanka",
+      "slug": "エッラヤーラ2日間ツアー",
+      "title": "エッラ＆ヤーラ・サファリ2日間｜専属ドライバー",
+      "description": "エッラの見どころとスリル満点のヤーラ国立公園サファリで、スリランカの高原と野生動物を満喫する2日間の貸切ツアー。最後は空港またはホテルへお送りします。",
+      "duration": "2日間",
+      "persons": "1〜20名",
+      "filecode": "2-day-ella-yala-private-tour-sri-lanka",
+      "overview": "スリランカの美しい高原と有名な野生動物公園を巡る、忘れられない2日間の貸切旅行。1日目はエッラの象徴ナインアーチブリッジを訪れ、リトルアダムスピークをハイキングし、フライング・ラーワナのアドベンチャーを楽しみ、緑豊かな高原のラーワナの滝へ。2日目はヤーラ国立公園でジープサファリに出発し、ヒョウ、ゾウ、シカ、多くの野鳥を探したあと、ホテルまたは空港へお送りします。専用車で全行程を移動する、自然、冒険、快適さを兼ね備えた貸切ツアーです。ホテルまたは空港から専用車、英語を話すドライバーガイド付き、確定後にスリランカで後払いできます。",
+      "tourType": "周遊ツアー",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "エッラ・アドベンチャー",
+          "activities": [
+            {
+              "type": "景勝地",
+              "title": {
+                "title": "ナインアーチブリッジ",
+                "icon": "fa-train",
+                "color": "#8e44ad"
+              },
+              "description": "緑豊かな自然と高原の絶景に囲まれた、エッラの象徴ナインアーチブリッジを訪れます。",
+              "image": "assets/img/2daysTours/5.jpg"
+            },
+            {
+              "type": "ハイキング",
+              "title": {
+                "title": "リトルアダムスピーク",
+                "icon": "fa-hiking",
+                "color": "#f39c12"
+              },
+              "description": "リトルアダムスピークへ短いハイキング。エッラ・ギャップと周囲の茶畑を一望できます。",
+              "image": "assets/img/2daysTours/9.jpg"
+            },
+            {
+              "type": "アドベンチャー",
+              "title": {
+                "title": "フライング・ラーワナ・ジップライン",
+                "icon": "fa-bolt",
+                "color": "#e74c3c"
+              },
+              "description": "フライング・ラーワナ・アドベンチャーパークで、エッラの絶景を見下ろすスリル満点のジップラインを体験。",
+              "image": "assets/img/2daysTours/10.jpg"
+            },
+            {
+              "type": "滝",
+              "title": {
+                "title": "ラーワナの滝",
+                "icon": "fa-water",
+                "color": "#2980b9"
+              },
+              "description": "エッラ近くにある、スリランカで最も有名な滝のひとつ、美しいラーワナの滝を訪れます。",
+              "image": "assets/img/2daysTours/11.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "オーク・レイ・エッラ・ギャップ・ホテル",
+                "icon": "fa-hotel",
+                "color": "#27ae60"
+              },
+              "description": "オーク・レイ・エッラ・ギャップ・ホテルまたは同等クラスに宿泊、2食付き（HB）",
+              "image": "assets/img/7dayschange/nhm6ktdm7nimqwwrgtbm.jpg",
+              "extra": [
+                "4つ星ホテル（プレミアム）",
+                "専用バスルーム"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "ヤーラ・サファリ",
+          "activities": [
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ヤーラ国立公園",
+                "icon": "fa-paw",
+                "color": "#2ecc71"
+              },
+              "description": "ヤーラには44種の哺乳類と215種の鳥類が生息し、世界でも有数のヒョウの生息密度で知られています",
+              "image": "assets/img/7dayschange/u1iadnsusjf2h8zdhma5.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ラーワナの滝",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "ラーワナの滝は神話と伝説に彩られています。叙事詩『ラーマーヤナ』の魔王ラーヴァナが、シーターをさらって連れ帰った後、この滝の裏の洞窟に隠したと言い伝えられています",
+              "image": "assets/img/7dayschange/zauxzn86ulp9ddnrzlvw.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "エアコン付き専用車",
+        "英語を話すプロのドライバー",
+        "ドライバーの宿泊・食事",
+        "お迎えと空港／ホテルへのお送り",
+        "燃料費・駐車料金",
+        "24時間対応",
+        "ツアー中の走行距離無制限"
+      ],
+      "excludes": [
+        "入場料・アクティビティ料金",
+        "飲食",
+        "宿泊（ご要望に応じて手配可）"
+      ],
+      "highlights": [
+        "ナインアーチブリッジ",
+        "リトルアダムスピーク",
+        "フライング・ラーワナ・ジップライン",
+        "ラーワナの滝",
+        "ヤーラ国立公園"
+      ],
+      "faq": [
+        {
+          "question": "スリランカ2日間貸切ツアー（エッラ＆ヤーラ・サファリ）には何が含まれますか？",
+          "answer": "専用車、ドライバーガイド、2日間の旅程に記載の観光が含まれます。詳細は「料金に含まれるもの」をご覧ください。"
+        },
+        {
+          "question": "貸切ツアーですか？",
+          "answer": "はい。Ceylon JOJO Travels はカップル、ご家族、少人数グループ向けのスリランカ貸切ツアーを催行しています。"
+        },
+        {
+          "question": "旅程はカスタマイズできますか？",
+          "answer": "はい。予約時に「特別なご要望」欄にご記入ください。ホテル送迎、ペース、必ず行きたい場所を調整できます。"
+        },
+        {
+          "question": "予約と支払いの方法は？",
+          "answer": "このページの予約フォームをご利用ください。確定後の後払い（現地払い）が可能です。"
+        }
+      ]
+    },
+    "4-day-sri-lanka-tour": {
+      "id": "4-day-sri-lanka-tour",
+      "slug": "スリランカ4日間ツアー",
+      "title": "スリランカ4日間ツアー｜専属ドライバー・ホテル付き",
+      "description": "キャンディの文化遺産、エッラの高原、ヤーラ・サファリ、美しい南海岸を巡る、忘れられないスリランカ4日間の旅。",
+      "duration": "4日間",
+      "persons": "1〜20名",
+      "filecode": "4-day-sri-lanka-tour",
+      "overview": "この4日間の貸切ツアーでは、スリランカの文化、絶景、野生動物、海岸の魅力を一度に楽しめます。聖地キャンディを訪れ、エッラの壮大な高原を体験し、ヤーラ国立公園でスリル満点のサファリを楽しみ、空港へ向かう前に歴史あるゴール要塞を散策します。ホテルまたは空港から専用車、英語を話すドライバーガイド付き、確定後にスリランカで後払いできます。",
+      "tourType": "周遊ツアー",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "空港／ホテル、キャンディ文化体験",
+          "activities": [
+            {
+              "type": "野生動物体験",
+              "title": {
+                "title": "ピンナワラのゾウの孤児院",
+                "icon": "fa-paw",
+                "color": "#27ae60"
+              },
+              "description": "保護されたゾウが暮らす有名なピンナワラのゾウの孤児院を訪れます。川で水浴びするゾウを見ながら、保護活動について学びます。",
+              "image": "assets/img/5daysTours/7.jpg"
+            },
+            {
+              "type": "文化体験",
+              "title": {
+                "title": "仏歯寺",
+                "icon": "fa-place-of-worship",
+                "color": "#2980b9"
+              },
+              "description": "仏陀の聖なる歯を祀る、世界で最も神聖な仏教寺院のひとつ、仏歯寺（スリー・ダラダー・マーリガーワ）を見学します。",
+              "image": "assets/img/5daysTours/14.jpg"
+            },
+            {
+              "type": "文化体験",
+              "title": {
+                "title": "キャンディアン・ダンスショー",
+                "icon": "fa-theater-masks",
+                "color": "#e74c3c"
+              },
+              "description": "火渡り、太鼓、色鮮やかな衣装が見どころの伝統的なキャンディアン・ダンスを鑑賞します。",
+              "image": "assets/img/5daysTours/fifyrnqt5tvouhpgh6kk.jpg"
+            },
+            {
+              "type": "絶景",
+              "title": {
+                "title": "キャンディ展望台",
+                "icon": "fa-mountain",
+                "color": "#8e44ad"
+              },
+              "description": "キャンディ展望台に立ち寄り、キャンディの街、湖、周囲の丘を一望します。",
+              "image": "assets/img/5daysTours/476465443_947365727374414_5703532547629723678_n.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "キャンディのトパーズ・ホテルに宿泊",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "キャンディの快適な星付きホテルに2食付きで宿泊します。",
+              "extra": [
+                "夕食付き",
+                "専用客室"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "キャンディからエッラの高原へ",
+          "activities": [
+            {
+              "type": "自然",
+              "title": {
+                "title": "ペラデニヤ王立植物園",
+                "icon": "fa-tree",
+                "color": "#2ecc71"
+              },
+              "description": "ラン、ヤシ、竹、熱帯植物が彩る、アジアで最も美しい植物園のひとつを散策します。",
+              "image": "assets/img/5daysTours/himbgjcj6zckm6de1mhe.jpg"
+            },
+            {
+              "type": "紅茶体験",
+              "title": {
+                "title": "グレンロック紅茶工場見学",
+                "icon": "fa-mug-hot",
+                "color": "#8B4513"
+              },
+              "description": "世界的に有名なセイロンティーの製法を学び、美しい茶畑を眺めながら淹れたての紅茶を味わいます。",
+              "image": "assets/img/5daysTours/17.jpg"
+            },
+            {
+              "type": "景勝地",
+              "title": {
+                "title": "ナインアーチブリッジ",
+                "icon": "fa-bridge",
+                "color": "#A9A9A9"
+              },
+              "description": "緑豊かな自然となだらかな丘に囲まれた、植民地時代の象徴ナインアーチブリッジを訪れます。",
+              "image": "assets/img/5daysTours/5.jpg"
+            },
+            {
+              "type": "ハイキング",
+              "title": {
+                "title": "リトルアダムスピーク",
+                "icon": "fa-mountain",
+                "color": "#f39c12"
+              },
+              "description": "気軽なハイキングで、エッラ・ギャップと周囲の山々を一望します。",
+              "image": "assets/img/5daysTours/9.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "エッラのオーク・レイ・エッラ・ギャップ・ホテルまたは同等クラスに宿泊、2食付き（HB）",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "景色のよい高原のホテルに2食付きで宿泊します。",
+              "extra": [
+                "朝食・夕食付き",
+                "専用客室"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "title": "エッラ、ヤーラ野生動物サファリ",
+          "activities": [
+            {
+              "type": "滝",
+              "title": {
+                "title": "ラーワナの滝",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "エッラとウェラワヤを結ぶ道沿いにある、スリランカで最も絵になる滝のひとつ、ラーワナの滝に立ち寄ります。",
+              "image": "assets/img/5daysTours/n0oxsxmicxgleixkq2rx.jpg"
+            },
+            {
+              "type": "史跡",
+              "title": {
+                "title": "ブドゥルワガラ寺院",
+                "icon": "fa-landmark",
+                "color": "#e67e22"
+              },
+              "description": "見事な磨崖仏が刻まれた古代の岩窟寺院群を訪れます。",
+              "image": "assets/img/5daysTours/18.jpg"
+            },
+            {
+              "type": "サファリ",
+              "title": {
+                "title": "ヤーラ国立公園サファリ",
+                "icon": "fa-paw",
+                "color": "#27ae60"
+              },
+              "description": "ヒョウ、ゾウ、ワニなど多様な野生動物が暮らすヤーラ国立公園で、スリル満点のジープサファリを体験します。",
+              "image": "assets/img/5daysTours/xj7qybc2bk5bwnxdkubp.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "ヤーラに宿泊",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "サファリエリアの快適なホテルに2食付きで宿泊します。",
+              "extra": [
+                "朝食・夕食付き"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "title": "ヤーラ、ゴール、ベントータ、空港",
+          "activities": [
+            {
+              "type": "ビーチ",
+              "title": {
+                "title": "ミリッサ・ビーチ",
+                "icon": "fa-umbrella-beach",
+                "color": "#f39c12"
+              },
+              "description": "ミリッサ・ビーチでくつろぐか、オプションのホエールウォッチングと海岸の景色を楽しみます。",
+              "image": "assets/img/5daysTours/21.jpg"
+            },
+            {
+              "type": "文化遺産",
+              "title": {
+                "title": "ゴールのオランダ要塞",
+                "icon": "fa-landmark",
+                "color": "#8e44ad"
+              },
+              "description": "植民地時代の建築、城壁、海の景色が魅力のユネスコ世界遺産ゴール要塞を散策します。",
+              "image": "assets/img/5daysTours/22.jpg"
+            },
+            {
+              "type": "ボートサファリ",
+              "title": {
+                "title": "マドゥ川ボートサファリ",
+                "icon": "fa-ship",
+                "color": "#3498db"
+              },
+              "description": "スリランカ屈指の豊かな湿地帯で、マングローブと小島の間をボートで静かに巡ります。",
+              "image": "assets/img/5daysTours/23.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "エアコン付き専用車",
+        "英語を話すプロのドライバー",
+        "旅程記載のホテルに2食付きで宿泊",
+        "空港送迎",
+        "燃料費・駐車料金"
+      ],
+      "excludes": [
+        "入場料",
+        "昼食・飲み物",
+        "個人的な費用"
+      ],
+      "highlights": [
+        "ピンナワラのゾウの孤児院",
+        "仏歯寺",
+        "キャンディアン・ダンスショー",
+        "キャンディ展望台",
+        "ペラデニヤ王立植物園",
+        "グレンロック紅茶工場見学"
+      ],
+      "faq": [
+        {
+          "question": "スリランカ4日間貸切ツアーには何が含まれますか？",
+          "answer": "専用車、ドライバーガイド、旅程記載のホテルでの2食付き宿泊、4日間の旅程に記載の観光が含まれます。詳細は「料金に含まれるもの」をご覧ください。"
+        },
+        {
+          "question": "貸切ツアーですか？",
+          "answer": "はい。Ceylon JOJO Travels はカップル、ご家族、少人数グループ向けのスリランカ貸切ツアーを催行しています。"
+        },
+        {
+          "question": "旅程はカスタマイズできますか？",
+          "answer": "はい。予約時に「特別なご要望」欄にご記入ください。ホテル送迎、ペース、必ず行きたい場所を調整できます。"
+        },
+        {
+          "question": "予約と支払いの方法は？",
+          "answer": "このページの予約フォームをご利用ください。確定後の後払い、現地払いが可能です。"
+        }
+      ]
+    },
+    "5-day-sri-lanka-tour": {
+      "id": "5-day-sri-lanka-tour",
+      "slug": "スリランカ5日間ツアー",
+      "title": "スリランカ5日間ツアー｜専属ドライバー・ホテル付き",
+      "description": "空港でのお迎えからピンナワラ、ミンネリヤ、シーギリヤ、キャンディ、ヌワラエリヤ、エッラを巡り、マドゥ川とウミガメセンターのある南西海岸で締めくくる5日間の貸切ツアー。",
+      "duration": "5日間",
+      "persons": "1〜20名",
+      "filecode": "5-day-sri-lanka-tour",
+      "overview": "この5日間の貸切ルートは、長い周遊なしで文化、高原、海岸を楽しみたい方向けです。1日目はバンダラナイケ国際空港から文化三角地帯へ向かい、ピンナワラのゾウの孤児院と、野生のゾウの大群で知られるミンネリヤ国立公園での4WDジープサファリを楽しんだあと、シーギリヤ近くに宿泊します。\n\n2日目は文化遺産が中心です。ユネスコ世界遺産シーギリヤ・ロック（5世紀のフレスコ画、ミラーウォール、頂上からの眺め）に登り、キャンディへ移動して仏歯寺を見学、夜はキャンディアン・ダンスショーを鑑賞します。3日目はペラデニヤ王立植物園、ランボダの滝、紅茶工場（試飲付き）を経て茶畑地帯へ入り、ヌワラエリヤに宿泊します。\n\n4日目はエッラでナインアーチブリッジとリトルアダムスピーク（標高約1,141m、入口から通常30〜45分）へ。5日目は南西海岸へ向かい、ウミガメ保護センターを訪れ、地元のシナモン栽培地を含むマングローブと小島の間をマドゥ川ボートサファリで巡ります。\n\nこんな方におすすめ：1週間ほどの日程で、シーギリヤとキャンディに加えて高原と海岸での穏やかな締めくくりを楽しみたい初めての方。シーギリヤとリトルアダムスピークの登りには基本的な体力が必要です。サファリとボートは乗車・乗船が中心です。\n\n補足：旅程上の宿泊例は、シーギリヤ近くのフレスコ・ウォーター・ヴィラ（または同等）、キャンディのホテル・トパーズ（または同等）、ヤラ・ヌワラエリヤ（または同等）、オーク・レイ・エッラ・ギャップ（または同等）で、通常は朝夕食付きです。このページの「料金に含まれるもの・含まれないもの」をご確認ください。入場料・アクティビティ料金、飲食、宿泊の手配は別に記載しています。エアコン付き専用車、英語を話すドライバー、空港送迎、燃料費、駐車料金は含まれます。確定後の後払い（現地払い）が可能です。",
+      "tourType": "周遊ツアー",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "空港からピンナワラとミンネリヤ・サファリを経てシーギリヤへ",
+          "activities": [
+            {
+              "type": "到着",
+              "title": {
+                "title": "空港でのお迎え",
+                "icon": "fa-plane",
+                "color": "#2c3e50"
+              },
+              "description": "バンダラナイケ国際空港でドライバーガイドと合流し、専用車で文化三角地帯へ向かいます。"
+            },
+            {
+              "type": "野生動物体験",
+              "title": {
+                "title": "ピンナワラのゾウの孤児院",
+                "icon": "fa-paw",
+                "color": "#27ae60"
+              },
+              "description": "保護されたゾウや親を亡くしたゾウの保護施設、ピンナワラのゾウの孤児院を訪れます。時間が合えば、川で水浴びするゾウが見られます。",
+              "image": "assets/img/5daysTours/7.jpg"
+            },
+            {
+              "type": "サファリ",
+              "title": {
+                "title": "ミンネリヤ国立公園サファリ",
+                "icon": "fa-leaf",
+                "color": "#8e44ad"
+              },
+              "description": "野生のゾウが集まる「ギャザリング」で知られるミンネリヤ国立公園で、4WDジープサファリ。ゾウ、シカ、水牛、野鳥を探します。",
+              "image": "assets/img/5daysTours/24.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "シーギリヤのフレスコ・ウォーター・ヴィラ",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "フレスコ・ウォーター・ヴィラ（または同等）に宿泊します。",
+              "image": "assets/img/5daysTours/c.jpg",
+              "extra": [
+                "朝食・夕食付き",
+                "3.5つ星ホテル"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "シーギリヤ・ロックからキャンディの文化へ",
+          "activities": [
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "シーギリヤ・ロック",
+                "icon": "fa-mountain",
+                "color": "#e74c3c"
+              },
+              "description": "平原にそびえる5世紀の宮殿跡、ユネスコ世界遺産シーギリヤ・ロックに登ります。フレスコ画、ミラーウォール、頂上からのパノラマを楽しみます。",
+              "image": "assets/img/5daysTours/c8dyxgodivrwf4hxzziq.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "仏歯寺",
+                "icon": "fa-place-of-worship",
+                "color": "#2980b9"
+              },
+              "description": "キャンディの仏歯寺（スリー・ダラダー・マーリガーワ）を訪れ、スリランカで最も神聖な仏教聖地のひとつで寺院の儀式とキャンディ様式の建築を見学します。",
+              "image": "assets/img/5daysTours/4.jpg"
+            },
+            {
+              "type": "文化体験",
+              "title": {
+                "title": "キャンディアン・ダンスショー",
+                "icon": "fa-theater-masks",
+                "color": "#e74c3c"
+              },
+              "description": "夜はキャンディアン・ドラム、火渡り、伝統衣装が見どころの文化ダンスショーを鑑賞します。",
+              "image": "assets/img/5daysTours/fifyrnqt5tvouhpgh6kk.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "キャンディのホテル・トパーズ",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "ホテル・トパーズ（または同等）に宿泊します。",
+              "image": "assets/img/5daysTours/25.jpg",
+              "extra": [
+                "朝食・夕食付き",
+                "4つ星ホテル"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "title": "キャンディから茶畑を抜けてヌワラエリヤへ",
+          "activities": [
+            {
+              "type": "自然",
+              "title": {
+                "title": "ペラデニヤ王立植物園",
+                "icon": "fa-tree",
+                "color": "#16a085"
+              },
+              "description": "ペラデニヤ王立植物園を散策：ラン、ヤシ並木、薬用植物、マハウェリ川沿いの芝生。",
+              "image": "assets/img/5daysTours/26.jpg"
+            },
+            {
+              "type": "自然",
+              "title": {
+                "title": "ランボダの滝",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "茶畑と涼しい山の空気に包まれた、スリランカ有数の高さを誇るランボダの滝でひと休み。",
+              "image": "assets/img/5daysTours/27.jpg"
+            },
+            {
+              "type": "紅茶体験",
+              "title": {
+                "title": "紅茶工場・茶畑見学",
+                "icon": "fa-mug-hot",
+                "color": "#8B4513"
+              },
+              "description": "紅茶工場と茶畑を見学し、茶葉からカップまでのセイロンティーの工程を知り、高原で淹れたての紅茶を味わいます。",
+              "image": "assets/img/5daysTours/28.png"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "ホテル・ヤラ・ヌワラエリヤ",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "ヤラ・ヌワラエリヤ（または同等）に宿泊します。",
+              "image": "assets/img/5daysTours/29.jpg",
+              "extra": [
+                "朝食・夕食付き",
+                "4つ星ホテル"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "title": "ヌワラエリヤからエッラへ：橋と山頂",
+          "activities": [
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ナインアーチブリッジ",
+                "icon": "fa-bridge",
+                "color": "#c0392b"
+              },
+              "description": "エッラとデモダラの間にある、20世紀初頭の山岳鉄道技術の象徴ナインアーチブリッジを訪れます。",
+              "image": "assets/img/5daysTours/5.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "リトルアダムスピーク",
+                "icon": "fa-mountain",
+                "color": "#8e44ad"
+              },
+              "description": "リトルアダムスピーク（標高約1,141m）をハイキング。入口から通常30〜45分で、広い眺望と谷を流れる雲を楽しめます。",
+              "image": "assets/img/5daysTours/9.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "オーク・レイ・エッラ・ギャップ・ホテル",
+                "icon": "fa-hotel",
+                "color": "#27ae60"
+              },
+              "description": "オーク・レイ・エッラ・ギャップ・ホテルまたは同等クラスに宿泊、2食付き（HB）",
+              "image": "assets/img/5daysTours/30.jpg",
+              "extra": [
+                "4つ星ホテル（プレミアム）",
+                "専用バスルーム"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "title": "南西海岸：ウミガメとマドゥ川",
+          "activities": [
+            {
+              "type": "保護活動",
+              "title": {
+                "title": "ウミガメ保護プロジェクト",
+                "icon": "fa-water",
+                "color": "#2980b9"
+              },
+              "description": "南海岸のウミガメ保護センターを訪れ、孵化とウミガメのリハビリについて学びます。",
+              "image": "assets/img/5daysTours/31.jpg"
+            },
+            {
+              "type": "ボートサファリ",
+              "title": {
+                "title": "マドゥ川ボートサファリ",
+                "icon": "fa-ship",
+                "color": "#3498db"
+              },
+              "description": "マドゥ川のマングローブと小島の間をボートで巡ります。湿地の野生動物を探し、水辺で行われているシナモン栽培について学びます。",
+              "image": "assets/img/5daysTours/32.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "エアコン付き専用車",
+        "英語を話すプロのドライバー",
+        "旅程記載のホテルに2食付きで宿泊",
+        "お迎えと空港へのお送り",
+        "燃料費・駐車料金",
+        "ツアー中の走行距離無制限"
+      ],
+      "excludes": [
+        "入場料・アクティビティ料金",
+        "飲食"
+      ],
+      "highlights": [
+        "ピンナワラのゾウの孤児院",
+        "ミンネリヤ国立公園のジープサファリ",
+        "シーギリヤ・ロック登頂",
+        "仏歯寺とキャンディアン・ダンスショー",
+        "茶畑、エッラの橋、リトルアダムスピーク",
+        "マドゥ川ボートサファリとウミガメセンター"
+      ],
+      "faq": [
+        {
+          "question": "この5日間の旅程にはどのサファリが含まれますか？",
+          "answer": "1日目に、野生のゾウの大群で知られるミンネリヤ国立公園での4WDジープサファリが含まれます。入場料とアクティビティ料金は含まれません。"
+        },
+        {
+          "question": "ルートにシーギリヤとエッラは含まれますか？",
+          "answer": "はい。2日目はシーギリヤ・ロックとキャンディ（仏歯寺と文化ショー）、4日目はエッラでナインアーチブリッジとリトルアダムスピークを巡ります。"
+        },
+        {
+          "question": "ホテルと食事は含まれますか？",
+          "answer": "はい。旅程記載のホテル（または同等）での2食付き宿泊が含まれます。入場料、昼食、飲み物は「料金に含まれないもの」に記載しています。"
+        },
+        {
+          "question": "この5日間ツアーはどんな方向けですか？",
+          "answer": "5日ほどの日程で、文化三角地帯の見どころ、キャンディ、茶畑、エッラを巡り、南西海岸で締めくくりたい方向けです。適度な登りが2か所あります（シーギリヤとリトルアダムスピーク）。"
+        },
+        {
+          "question": "予約と支払いの方法は？",
+          "answer": "このページの予約フォームをご利用ください。確定後の後払い、現地払いが可能です。"
+        }
+      ]
+    },
+    "6-day-sri-lanka-private-tour": {
+      "id": "6-day-sri-lanka-private-tour",
+      "slug": "スリランカ6日間ツアー",
+      "title": "スリランカ6日間ツアー｜専属ドライバー・ホテル付き",
+      "description": "古代都市、ユネスコ世界遺産、美しい茶畑、スリル満点のサファリ、のんびりできる海岸を巡る、忘れられないスリランカ6日間の旅。",
+      "duration": "6日間",
+      "persons": "1〜20名",
+      "filecode": "6-day-sri-lanka-private-tour",
+      "overview": "「楽園の島」スリランカで、いつか夢見た理想の休暇を私たちがお手伝いします。この6日間（5泊）のツアーは、有名な観光地をすべて網羅するだけでなく、Ceylon Jojo Travels ならではの貴重な体験も盛り込み、スリランカの上質な4つ星ホテルに2食付きでご宿泊いただけるよう組まれています。\n\nヤーラ・サファリ、シーギリヤ、エッラのナインアーチブリッジ、エッラの列車の旅、キャンディの仏歯寺、ランボダの滝、リトルアダムスピークのハイキング、ヌワラエリヤ、ゴール要塞、ベントータ川ツアーは、旅の主な見どころのほんの一部です。\n\n専用車で移動しながら、スリランカの10地区にわたる28か所の観光地を訪れます。ホテルまたは空港から専用車、英語を話すドライバーガイド付き、確定後にスリランカで後払いできます。",
+      "tourType": "周遊ツアー",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "到着＆ピドゥランガラ・ロック",
+          "activities": [
+            {
+              "type": "到着",
+              "title": {
+                "title": "到着",
+                "icon": "fa-plane",
+                "color": "#2c3e50"
+              }
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ピドゥランガラ・ロック",
+                "icon": "fa-hiking",
+                "color": "#f39c12"
+              },
+              "description": "ピドゥランガラ・ロックへ軽くハイキングして景色を楽しみます。",
+              "image": "assets/img/5daysTours/c8dyxgodivrwf4hxzziq.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "フレスコ・ウォーター・ヴィラ",
+                "icon": "fa-hotel",
+                "color": "#27ae60"
+              },
+              "description": "ホテル・フレスコ・ウォーター・ヴィラまたは同等クラスに宿泊、2食付き（HB）",
+              "image": "assets/img/7dayschange/f4yqlbw3bjsz3szp3hbq.jpg",
+              "extra": [
+                "4つ星ホテル（プレミアム）",
+                "専用バスルーム",
+                "夕食"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "シーギリヤ＆ダンブッラ",
+          "activities": [
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "シーギリヤ・ロック",
+                "icon": "fa-mountain",
+                "color": "#e74c3c"
+              },
+              "description": "2日目はまず、ユネスコ世界遺産シーギリヤ・ロックを訪れます。",
+              "image": "assets/img/7dayschange/ihyw8fdom33yg8zqkmfi.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ヒリワドゥンナ村＆湖のアドベンチャー",
+                "icon": "fa-leaf",
+                "color": "#8e44ad"
+              },
+              "description": "スリランカの伝統的な村の暮らしを体験しましょう！ヒリワドゥンナの小さな村では、のどかな村の生活リズムに触れられます。",
+              "image": "assets/img/5daysTours/36.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ダンブッラ石窟寺院",
+                "icon": "fa-place-of-worship",
+                "color": "#2980b9"
+              },
+              "description": "ヒリワドゥンナ村でひと息ついたら、22世紀にわたる聖なる巡礼地、ダンブッラの石窟寺院へ向かいます。",
+              "image": "assets/img/7dayschange/d2ap1r8hoijw6wsm5xgy.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ダンブッラ経済センター",
+                "icon": "fa-shopping-basket",
+                "color": "#16a085"
+              },
+              "description": "ダンブッラの市場で新鮮な果物や野菜を楽しみます。",
+              "image": "assets/img/7dayschange/v54wmh9aukt4toblznpu.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "フレスコ・ウォーター・ヴィラ",
+                "icon": "fa-hotel",
+                "color": "#27ae60"
+              },
+              "description": "2食付きで宿泊",
+              "image": "assets/img/7dayschange/f4yqlbw3bjsz3szp3hbq.jpg",
+              "extra": [
+                "朝食",
+                "夕食"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "title": "キャンディ市内観光",
+          "activities": [
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "仏歯寺",
+                "icon": "fa-place-of-worship",
+                "color": "#2980b9"
+              },
+              "description": "最後に、仏教世界で最も神聖な聖地のひとつ、仏陀の歯を祀る仏歯寺を訪れます！",
+              "image": "assets/img/7dayschange/f3pqyx8y4gpwmqhzleh0.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "キャンディ・レイク・クラブの文化ダンスショー",
+                "icon": "fa-theater-masks",
+                "color": "#8e44ad"
+              },
+              "description": "キャンディ・レイク・クラブの文化ダンスショーは、スリランカの芸術、舞踊、文化遺産を紹介する見応えのあるショーで、古都キャンディを訪れたらぜひ観たいプログラムです。",
+              "image": "assets/img/7dayschange/upxn0ge9htdg20ycpgp6.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "スリー・ムトゥマリアマン寺院",
+                "icon": "fa-place-of-worship",
+                "color": "#2980b9"
+              },
+              "description": "スリー・ムトゥマリアマン・ヒンドゥー寺院は、スリランカが長い間多文化の国であったことを示す代表的な例のひとつです。",
+              "image": "assets/img/7dayschange/gt14exwu7ogp3rz9aun9.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ナーランダ・ゲディゲ",
+                "icon": "fa-landmark",
+                "color": "#16a085"
+              },
+              "description": "マータレー近くにある古く神秘的な建造物で、ヒンドゥー教と仏教の建築が不思議に混ざり合い、研究者を悩ませてきました。少なくとも千年前のものと考えられています",
+              "image": "assets/img/7dayschange/u9901tv9mcxlz9rd9mgw.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "ホテル・トパーズ",
+                "icon": "fa-hotel",
+                "color": "#27ae60"
+              },
+              "description": "ホテル・トパーズまたは同等クラスに宿泊、2食付き（HB）",
+              "image": "assets/img/7dayschange/sxapeujg7mpergbd5nic.jpg",
+              "extra": [
+                "4つ星ホテル（プレミアム）",
+                "専用バスルーム"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "title": "エッラ経由でヌワラエリヤへ",
+          "activities": [
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "王立植物園",
+                "icon": "fa-leaf",
+                "color": "#2ecc71"
+              },
+              "description": "4,000種以上の植物が展示され、アジア屈指の植物園とされています。",
+              "image": "assets/img/7dayschange/asojmlldivxq8vforwxt.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "アンブルウェワ・タワー",
+                "icon": "fa-mountain",
+                "color": "#e67e22"
+              },
+              "description": "次は気軽なハイキング。キャンディ周辺の山々、森、川、町を360度見渡せます！",
+              "image": "assets/img/7dayschange/w3a48osbcocecoaaq9hd.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ブルーフィールド紅茶工場",
+                "icon": "fa-coffee",
+                "color": "#8e44ad"
+              },
+              "description": "紅茶の産地ヌワラエリヤには、紅茶工場、ティーハウス、茶畑が数多くあります。ヌワラエリヤのブルーフィールド紅茶工場は、スリランカで特に人気の紅茶工場のひとつです。",
+              "image": "assets/img/7dayschange/tijr5ztiozgdesbxotm4.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ランボダの滝展望スポット",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "ランボダの滝はキャンディ県のプセッラワ地区にあります。高原、尾根、平原、渓流、山並みが織りなす素晴らしい景観で知られています。",
+              "image": "assets/img/7dayschange/ovdxsgglrdreodbe1tmv.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ナインアーチブリッジ",
+                "icon": "fa-bridge",
+                "color": "#c0392b"
+              },
+              "description": "雄大なナインアーチブリッジはその理由のひとつです。エッラとデモダラ駅の間にある壮麗なナインアーチブリッジは、20世紀初頭の技術の傑作です。",
+              "image": "assets/img/7dayschange/yka3mpx2nahiftrb0lpu.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "リトルアダムスピーク",
+                "icon": "fa-mountain",
+                "color": "#8e44ad"
+              },
+              "description": "標高1,141mで、入口から30〜45分ほどのハイキングです。頂上からの眺めは格別で、雲が流れる360度のパノラマは見応えがあります。",
+              "image": "assets/img/7dayschange/e7sgetzhdjoahy2h9wgh.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "オーク・レイ・エッラ・ギャップ・ホテル",
+                "icon": "fa-hotel",
+                "color": "#27ae60"
+              },
+              "description": "オーク・レイ・エッラ・ギャップ・ホテルまたは同等クラスに宿泊、2食付き（HB）",
+              "image": "assets/img/7dayschange/nhm6ktdm7nimqwwrgtbm.jpg",
+              "extra": [
+                "4つ星ホテル（プレミアム）",
+                "専用バスルーム"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "title": "ヤーラ国立公園＆ラーワナの滝",
+          "activities": [
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ラーワナの滝",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "ラーワナの滝は神話と伝説に彩られています。叙事詩『ラーマーヤナ』の魔王ラーヴァナが、シーターをさらって連れ帰った後、この滝の裏の洞窟に隠したと言い伝えられています",
+              "image": "assets/img/7dayschange/zauxzn86ulp9ddnrzlvw.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ヤーラ国立公園",
+                "icon": "fa-paw",
+                "color": "#2ecc71"
+              },
+              "description": "ヤーラには44種の哺乳類と215種の鳥類が生息し、世界でも有数のヒョウの生息密度で知られています",
+              "image": "assets/img/7dayschange/u1iadnsusjf2h8zdhma5.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "グランド・タマリンド・レイク・ホテル",
+                "icon": "fa-hotel",
+                "color": "#27ae60"
+              },
+              "description": "グランド・タマリンド・レイク・ホテルまたは同等クラスに宿泊、2食付き（HB）",
+              "image": "assets/img/7dayschange/ipbxv6o0ovr2tfbc6pge.jpg",
+              "extra": [
+                "5つ星ホテル（ラグジュアリー）",
+                "専用バスルーム"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "title": "ミリッサ＆出発",
+          "activities": [
+            {
+              "type": "保護活動",
+              "title": {
+                "title": "ウミガメ保護プロジェクト",
+                "icon": "fa-water",
+                "color": "#2980b9"
+              },
+              "description": "南海岸のウミガメ保護センターを訪れ、海洋生物の保護、孵化プログラム、リハビリについて学びます。",
+              "image": "assets/img/5daysTours/31.jpg"
+            },
+            {
+              "type": "ボートサファリ",
+              "title": {
+                "title": "マドゥ川ボートサファリ",
+                "icon": "fa-ship",
+                "color": "#3498db"
+              },
+              "description": "マドゥ川のマングローブ林と小島の間を巡る景色のよいボートサファリ。地元のシナモン栽培と多様な湿地の野生動物に出会えます。",
+              "image": "assets/img/5daysTours/32.jpg"
+            },
+            {
+              "type": "出発",
+              "title": {
+                "title": "空港へのお送り",
+                "icon": "fa-plane",
+                "color": "#2c3e50"
+              }
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "エアコン付き専用車",
+        "英語を話すプロのドライバー",
+        "旅程記載のホテルに2食付きで宿泊",
+        "お迎えと空港へのお送り",
+        "燃料費・駐車料金",
+        "ツアー中の走行距離無制限"
+      ],
+      "excludes": [
+        "入場料・アクティビティ料金",
+        "飲食"
+      ],
+      "highlights": [
+        "到着",
+        "ピドゥランガラ・ロック",
+        "シーギリヤ・ロック",
+        "ヒリワドゥンナ村＆湖のアドベンチャー",
+        "ダンブッラ石窟寺院",
+        "ダンブッラ経済センター"
+      ],
+      "faq": [
+        {
+          "question": "スリランカ6日間貸切ツアーには何が含まれますか？",
+          "answer": "専用車、ドライバーガイド、旅程記載のホテルでの2食付き宿泊、6日間の旅程に記載の観光が含まれます。詳細は「料金に含まれるもの」をご覧ください。"
+        },
+        {
+          "question": "貸切ツアーですか？",
+          "answer": "はい。Ceylon JOJO Travels はカップル、ご家族、少人数グループ向けのスリランカ貸切ツアーを催行しています。"
+        },
+        {
+          "question": "旅程はカスタマイズできますか？",
+          "answer": "はい。予約時に「特別なご要望」欄にご記入ください。ホテル送迎、ペース、必ず行きたい場所を調整できます。"
+        },
+        {
+          "question": "予約と支払いの方法は？",
+          "answer": "このページの予約フォームをご利用ください。確定後の後払い、現地払いが可能です。"
+        }
+      ]
+    },
+    "7-day-sri-lanka-tour": {
+      "id": "7-day-sri-lanka-tour",
+      "slug": "スリランカ7日間ツアー",
+      "title": "スリランカ7日間ツアー｜専属ドライバー、サファリ＆ビーチ",
+      "description": "専属ドライバー付きスリランカ7日間ツアーを予約：ウィルパットゥ・サファリ、アヌラーダプラ、シーギリヤ、キャンディ、エッラ、ゴール、南海岸のビーチ滞在。4つ星ホテル込み。",
+      "duration": "7日間",
+      "persons": "1〜20名",
+      "filecode": "7-day-sri-lanka-tour",
+      "overview": "スリランカの野生動物、古代王国、美しい山々、黄金のビーチをバランスよく巡る7日間の旅。\n\nサファリ、ユネスコ世界遺産、高原の景色、茶畑、滝、のんびりできる海岸を、2食付きの宿泊と専用車での移動で楽しめます。ホテルまたは空港から専用車、英語を話すドライバーガイド付き、確定後にスリランカで後払いできます。",
+      "tourType": "周遊ツアー",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "空港／ホテル、ウィルパットゥ",
+          "activities": [
+            {
+              "type": "サファリ",
+              "title": {
+                "title": "ウィルパットゥ国立公園サファリ",
+                "icon": "fa-paw",
+                "color": "#27ae60"
+              },
+              "description": "スリランカ最大の国立公園を5時間の4WDジープサファリで探検。ヒョウ、ナマケグマ、ゾウ、シカ、ワニ、多様な野鳥を探します。",
+              "image": "assets/img/5daysTours/37.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "ウィルパットゥのティンビリ・ウェワ・リゾート",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "ティンビリ・ウェワ・リゾート・ウィルパットゥ（または同等）に2食付きで宿泊します。",
+              "image": "assets/img/5daysTours/38.jpg",
+              "extra": [
+                "夕食付き",
+                "星付きホテル"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "ウィルパットゥ、アヌラーダプラ、シーギリヤ",
+          "activities": [
+            {
+              "type": "宗教施設",
+              "title": {
+                "title": "スリー・マハー菩提樹",
+                "icon": "fa-place-of-worship",
+                "color": "#8e44ad"
+              },
+              "description": "アヌラーダプラの聖なるスリー・マハー菩提樹を訪れます。",
+              "image": "assets/img/5daysTours/39.jpg"
+            },
+            {
+              "type": "史跡",
+              "title": {
+                "title": "ルワンウェリ・サーヤ大塔",
+                "icon": "fa-landmark",
+                "color": "#e67e22"
+              },
+              "description": "スリランカで最も神聖な仏教遺跡のひとつを巡ります。",
+              "image": "assets/img/5daysTours/40.jpg"
+            },
+            {
+              "type": "絶景ハイキング",
+              "title": {
+                "title": "ピドゥランガラ・ロックの夕日",
+                "icon": "fa-mountain",
+                "color": "#e74c3c"
+              },
+              "description": "ピドゥランガラ・ロックに登り、見事な夕日を眺めます。",
+              "image": "assets/img/5daysTours/41.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "シーギリヤのフレスコ・ウォーター・ヴィラ",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "フレスコ・ウォーター・ヴィラ（または同等）に宿泊します。",
+              "image": "assets/img/5daysTours/c.jpg",
+              "extra": [
+                "朝食・夕食付き",
+                "3.5つ星ホテル"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "title": "シーギリヤと文化三角地帯",
+          "activities": [
+            {
+              "type": "世界遺産",
+              "title": {
+                "title": "シーギリヤ・ロック",
+                "icon": "fa-mountain",
+                "color": "#c0392b"
+              },
+              "description": "ユネスコ世界遺産シーギリヤ・ロックに登ります。",
+              "image": "assets/img/5daysTours/42.jpg"
+            },
+            {
+              "type": "村の体験",
+              "title": {
+                "title": "ヒリワドゥンナ村ツアー",
+                "icon": "fa-leaf",
+                "color": "#27ae60"
+              },
+              "description": "スリランカの素朴な農村の暮らしを体験します。",
+              "image": "assets/img/5daysTours/34.jpg"
+            },
+            {
+              "type": "サファリ",
+              "title": {
+                "title": "ミンネリヤ・サファリ",
+                "icon": "fa-paw",
+                "color": "#2ecc71"
+              },
+              "description": "ゾウの大群で有名な公園で4WDジープサファリを楽しみます。",
+              "image": "assets/img/5daysTours/24.jpg"
+            },
+            {
+              "type": "ウェルネス",
+              "title": {
+                "title": "アーユルヴェーダ・マッサージ",
+                "icon": "fa-spa",
+                "color": "#9b59b6"
+              },
+              "description": "伝統的なハーブオイルマッサージでリラックス。",
+              "image": "assets/img/5daysTours/43.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "シーギリヤのフレスコ・ウォーター・ヴィラ",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "フレスコ・ウォーター・ヴィラ（または同等）に宿泊します。",
+              "image": "assets/img/5daysTours/c.jpg",
+              "extra": [
+                "朝食・夕食付き",
+                "3.5つ星ホテル"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "title": "シーギリヤ、キャンディ",
+          "activities": [
+            {
+              "type": "文化体験",
+              "title": {
+                "title": "マータレーのスパイスガーデン",
+                "icon": "fa-seedling",
+                "color": "#32CD32"
+              },
+              "description": "スリランカで有名なスパイスとハーブについて知ります。",
+              "image": "assets/img/5daysTours/44.jpg"
+            },
+            {
+              "type": "世界遺産",
+              "title": {
+                "title": "仏歯寺",
+                "icon": "fa-place-of-worship",
+                "color": "#2980b9"
+              },
+              "description": "キャンディにあるスリランカで最も神聖な仏教寺院を訪れます。",
+              "image": "assets/img/5daysTours/14.jpg"
+            },
+            {
+              "type": "文化ショー",
+              "title": {
+                "title": "キャンディアン・ダンスショー",
+                "icon": "fa-theater-masks",
+                "color": "#e74c3c"
+              },
+              "description": "伝統的なキャンディアン・ダンスを鑑賞します。",
+              "image": "assets/img/5daysTours/fifyrnqt5tvouhpgh6kk.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "キャンディのホテル・トパーズ",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "ホテル・トパーズ（または同等）に宿泊します。",
+              "image": "assets/img/5daysTours/25.jpg",
+              "extra": [
+                "朝食・夕食付き",
+                "4つ星ホテル"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "title": "キャンディ、ヌワラエリヤ、エッラ",
+          "activities": [
+            {
+              "type": "紅茶体験",
+              "title": {
+                "title": "ブルーフィールド紅茶工場",
+                "icon": "fa-mug-hot",
+                "color": "#8B4513"
+              },
+              "description": "世界的に有名なセイロンティーの製法を学びます。",
+              "image": "assets/img/5daysTours/28.png"
+            },
+            {
+              "type": "自然",
+              "title": {
+                "title": "ランボダの滝",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "スリランカ有数の高さを誇る滝を訪れます。",
+              "image": "assets/img/5daysTours/13.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "リトルアダムスピーク",
+                "icon": "fa-mountain",
+                "color": "#8e44ad"
+              },
+              "description": "標高1,141mで、入口から30〜45分ほどのハイキングです。頂上からの眺めは格別で、雲が流れる360度のパノラマは見応えがあります。",
+              "image": "assets/img/7dayschange/e7sgetzhdjoahy2h9wgh.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "オーク・レイ・エッラ・ギャップ・ホテル",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "エッラに宿泊します。",
+              "image": "assets/img/5daysTours/xowpqo2nib4z21zdldhp.jpg",
+              "extra": [
+                "朝食・夕食付き",
+                "4つ星ホテル"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "title": "エッラ、ヒッカドゥワ",
+          "activities": [
+            {
+              "type": "ランドマーク",
+              "title": {
+                "title": "ナインアーチブリッジ",
+                "icon": "fa-bridge",
+                "color": "#A9A9A9"
+              },
+              "description": "植民地時代の有名な鉄道橋を訪れます。",
+              "image": "assets/img/5daysTours/3.jpeg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ラーワナの滝",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "ラーワナの滝は神話と伝説に彩られています。叙事詩『ラーマーヤナ』の魔王ラーヴァナが、シーターをさらって連れ帰った後、この滝の裏の洞窟に隠したと言い伝えられています",
+              "image": "assets/img/7dayschange/zauxzn86ulp9ddnrzlvw.jpg"
+            },
+            {
+              "type": "野生動物",
+              "title": {
+                "title": "ゾウの孤児院（エレファント・トランジット・ホーム）",
+                "icon": "fa-elephant",
+                "color": "#2ecc71"
+              },
+              "description": "保護された子ゾウを見学します。",
+              "image": "assets/img/5daysTours/7.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "サマセット・ミリッサ・ホテル",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "サマセット・ミリッサ・ホテルまたは同等クラスに宿泊、2食付き（HB）",
+              "image": "assets/img/5daysTours/35.jpg",
+              "extra": [
+                "4つ星ホテル（プレミアム）",
+                "朝食",
+                "専用バスルーム",
+                "夕食"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "title": "マリンアクティビティ＆出発",
+          "activities": [
+            {
+              "type": "野生動物の保護",
+              "title": {
+                "title": "コッガラのウミガメ孵化場見学",
+                "icon": "fa-water",
+                "color": "#27ae60"
+              },
+              "description": "絶滅の危機にあるウミガメを保護・リハビリしているコッガラのウミガメ孵化・保護センターを訪れます。スリランカの海洋保護の取り組みを学び、孵化プールの子ガメを見学し、保護されたウミガメがインド洋へ戻される流れを知ります。",
+              "image": "assets/img/5daysTours/31.jpg"
+            },
+            {
+              "type": "ボートサファリ",
+              "title": {
+                "title": "マドゥ川ボートサファリ",
+                "icon": "fa-ship",
+                "color": "#16a085"
+              },
+              "description": "マドゥ川のマングローブ林と小島の間を巡る景色のよいボートサファリ。伝統的なシナモン農園を訪れ、スリランカで特に美しい湿地の生態系を探検します。",
+              "image": "assets/img/5daysTours/32.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "エアコン付き専用車",
+        "英語を話すプロのドライバー",
+        "旅程記載のホテルに2食付きで宿泊",
+        "ドライバーの宿泊・食事",
+        "送迎",
+        "燃料費・駐車料金",
+        "24時間対応",
+        "周遊ツアー中の走行距離無制限"
+      ],
+      "excludes": [
+        "飲食",
+        "入場料・アクティビティ料金"
+      ],
+      "highlights": [
+        "ウィルパットゥ国立公園サファリ",
+        "スリー・マハー菩提樹",
+        "ルワンウェリ・サーヤ大塔",
+        "ピドゥランガラ・ロックの夕日",
+        "シーギリヤ・ロック",
+        "ヒリワドゥンナ村ツアー"
+      ],
+      "faq": [
+        {
+          "question": "このスリランカ7日間ツアーには何が含まれますか？",
+          "answer": "エアコン付き専用車、ドライバーガイド、旅程記載のホテルでの2食付き宿泊、7日間の旅程に記載の観光が含まれます。詳細は「料金に含まれるもの」をご覧ください。"
+        },
+        {
+          "question": "貸切ツアーですか？",
+          "answer": "はい。Ceylon JOJO Travels はカップル、ご家族、少人数グループ向けのスリランカ貸切ツアーを催行しています。"
+        },
+        {
+          "question": "旅程はカスタマイズできますか？",
+          "answer": "はい。予約時に「特別なご要望」欄にご記入ください。ホテル送迎、ペース、必ず行きたい場所を調整できます。"
+        },
+        {
+          "question": "予約と支払いの方法は？",
+          "answer": "このページの予約フォームをご利用ください。確定後の後払い、現地払いが可能です。"
+        }
+      ]
+    },
+    "8-day-sri-lanka-private-tour": {
+      "id": "8-day-sri-lanka-private-tour",
+      "slug": "スリランカ8日間ツアー",
+      "title": "スリランカ8日間ツアー｜専属ドライバー、サファリ＆ビーチ",
+      "description": "ウィルパットゥ・サファリ、アヌラーダプラ、シーギリヤ、キャンディ、エッラのアドベンチャー、南海岸のビーチ滞在を巡る、忘れられないスリランカ8日間の貸切ツアー。",
+      "duration": "8日間",
+      "persons": "1〜20名",
+      "filecode": "8-day-sri-lanka-private-tour",
+      "overview": "スリランカの野生動物、古代王国、美しい山々、黄金のビーチをバランスよく巡る8日間の旅。\n\nサファリ、ユネスコ世界遺産、高原の景色、茶畑、滝、のんびりできる海岸を、2食付きの宿泊と専用車での移動で楽しめます。ホテルまたは空港から専用車、英語を話すドライバーガイド付き、確定後にスリランカで後払いできます。",
+      "tourType": "周遊ツアー",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "空港／ホテル、ウィルパットゥ",
+          "activities": [
+            {
+              "type": "サファリ",
+              "title": {
+                "title": "ウィルパットゥ国立公園サファリ",
+                "icon": "fa-paw",
+                "color": "#27ae60"
+              },
+              "description": "スリランカ最大の国立公園を5時間の4WDジープサファリで探検。ヒョウ、ナマケグマ、ゾウ、シカ、ワニ、多様な野鳥を探します。",
+              "image": "assets/img/5daysTours/37.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "ウィルパットゥのティンビリ・ウェワ・リゾート",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "ティンビリ・ウェワ・リゾート・ウィルパットゥ（または同等）に2食付きで宿泊します。",
+              "image": "assets/img/5daysTours/38.jpg",
+              "extra": [
+                "夕食付き",
+                "星付きホテル"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "ウィルパットゥ、アヌラーダプラ、シーギリヤ",
+          "activities": [
+            {
+              "type": "宗教施設",
+              "title": {
+                "title": "スリー・マハー菩提樹",
+                "icon": "fa-place-of-worship",
+                "color": "#8e44ad"
+              },
+              "description": "アヌラーダプラの聖なるスリー・マハー菩提樹を訪れます。",
+              "image": "assets/img/5daysTours/39.jpg"
+            },
+            {
+              "type": "史跡",
+              "title": {
+                "title": "ルワンウェリ・サーヤ大塔",
+                "icon": "fa-landmark",
+                "color": "#e67e22"
+              },
+              "description": "スリランカで最も神聖な仏教遺跡のひとつを巡ります。",
+              "image": "assets/img/5daysTours/40.jpg"
+            },
+            {
+              "type": "絶景ハイキング",
+              "title": {
+                "title": "ピドゥランガラ・ロックの夕日",
+                "icon": "fa-mountain",
+                "color": "#e74c3c"
+              },
+              "description": "ピドゥランガラ・ロックに登り、見事な夕日を眺めます。",
+              "image": "assets/img/5daysTours/41.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "シーギリヤのフレスコ・ウォーター・ヴィラ",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "フレスコ・ウォーター・ヴィラ（または同等）に宿泊します。",
+              "image": "assets/img/5daysTours/c.jpg",
+              "extra": [
+                "朝食・夕食付き",
+                "3.5つ星ホテル"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "title": "シーギリヤと文化三角地帯",
+          "activities": [
+            {
+              "type": "世界遺産",
+              "title": {
+                "title": "シーギリヤ・ロック",
+                "icon": "fa-mountain",
+                "color": "#c0392b"
+              },
+              "description": "ユネスコ世界遺産シーギリヤ・ロックに登ります。",
+              "image": "assets/img/5daysTours/42.jpg"
+            },
+            {
+              "type": "村の体験",
+              "title": {
+                "title": "ヒリワドゥンナ村ツアー",
+                "icon": "fa-leaf",
+                "color": "#27ae60"
+              },
+              "description": "スリランカの素朴な農村の暮らしを体験します。",
+              "image": "assets/img/5daysTours/34.jpg"
+            },
+            {
+              "type": "サファリ",
+              "title": {
+                "title": "ミンネリヤ・サファリ",
+                "icon": "fa-paw",
+                "color": "#2ecc71"
+              },
+              "description": "ゾウの大群で有名な公園で4WDジープサファリを楽しみます。",
+              "image": "assets/img/5daysTours/24.jpg"
+            },
+            {
+              "type": "ウェルネス",
+              "title": {
+                "title": "アーユルヴェーダ・マッサージ",
+                "icon": "fa-spa",
+                "color": "#9b59b6"
+              },
+              "description": "伝統的なハーブオイルマッサージでリラックス。",
+              "image": "assets/img/5daysTours/43.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "シーギリヤのフレスコ・ウォーター・ヴィラ",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "フレスコ・ウォーター・ヴィラ（または同等）に宿泊します。",
+              "image": "assets/img/5daysTours/c.jpg",
+              "extra": [
+                "朝食・夕食付き",
+                "3.5つ星ホテル"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "title": "シーギリヤ、キャンディ",
+          "activities": [
+            {
+              "type": "文化体験",
+              "title": {
+                "title": "マータレーのスパイスガーデン",
+                "icon": "fa-seedling",
+                "color": "#32CD32"
+              },
+              "description": "スリランカで有名なスパイスとハーブについて知ります。",
+              "image": "assets/img/5daysTours/44.jpg"
+            },
+            {
+              "type": "世界遺産",
+              "title": {
+                "title": "仏歯寺",
+                "icon": "fa-place-of-worship",
+                "color": "#2980b9"
+              },
+              "description": "キャンディにあるスリランカで最も神聖な仏教寺院を訪れます。",
+              "image": "assets/img/5daysTours/14.jpg"
+            },
+            {
+              "type": "文化ショー",
+              "title": {
+                "title": "キャンディアン・ダンスショー",
+                "icon": "fa-theater-masks",
+                "color": "#e74c3c"
+              },
+              "description": "伝統的なキャンディアン・ダンスを鑑賞します。",
+              "image": "assets/img/5daysTours/fifyrnqt5tvouhpgh6kk.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "キャンディのホテル・トパーズ",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "ホテル・トパーズ（または同等）に宿泊します。",
+              "image": "assets/img/5daysTours/25.jpg",
+              "extra": [
+                "朝食・夕食付き",
+                "4つ星ホテル"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "title": "キャンディ、ヌワラエリヤ、エッラ",
+          "activities": [
+            {
+              "type": "紅茶体験",
+              "title": {
+                "title": "ブルーフィールド紅茶工場",
+                "icon": "fa-mug-hot",
+                "color": "#8B4513"
+              },
+              "description": "世界的に有名なセイロンティーの製法を学びます。",
+              "image": "assets/img/5daysTours/28.png"
+            },
+            {
+              "type": "自然",
+              "title": {
+                "title": "ランボダの滝",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "スリランカ有数の高さを誇る滝を訪れます。",
+              "image": "assets/img/5daysTours/13.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "オーク・レイ・エッラ・ギャップ・ホテル",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "エッラに宿泊します。",
+              "image": "assets/img/5daysTours/xowpqo2nib4z21zdldhp.jpg",
+              "extra": [
+                "朝食・夕食付き",
+                "4つ星ホテル"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "title": "エッラ、ヒッカドゥワ",
+          "activities": [
+            {
+              "type": "ランドマーク",
+              "title": {
+                "title": "ナインアーチブリッジ",
+                "icon": "fa-bridge",
+                "color": "#A9A9A9"
+              },
+              "description": "植民地時代の有名な鉄道橋を訪れます。",
+              "image": "assets/img/5daysTours/3.jpeg"
+            },
+            {
+              "type": "野生動物",
+              "title": {
+                "title": "ゾウの孤児院（エレファント・トランジット・ホーム）",
+                "icon": "fa-elephant",
+                "color": "#2ecc71"
+              },
+              "description": "保護された子ゾウを見学します。",
+              "image": "assets/img/5daysTours/7.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "サマセット・ミリッサ・ホテル",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "サマセット・ミリッサ・ホテルまたは同等クラスに宿泊、2食付き（HB）",
+              "image": "assets/img/5daysTours/35.jpg",
+              "extra": [
+                "4つ星ホテル（プレミアム）",
+                "朝食",
+                "専用バスルーム",
+                "夕食"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "title": "ヒッカドゥワ・ビーチ",
+          "activities": [
+            {
+              "type": "ビーチでのんびり",
+              "title": {
+                "title": "ヒッカドゥワ・ビーチ",
+                "icon": "fa-umbrella-beach",
+                "color": "#f1c40f"
+              },
+              "description": "黄金のビーチでくつろぎ、インド洋で泳ぎます。",
+              "image": "assets/img/5daysTours/45.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "サマセット・ミリッサ・ホテル",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "サマセット・ミリッサ・ホテルまたは同等クラスに宿泊、2食付き（HB）",
+              "image": "assets/img/5daysTours/35.jpg",
+              "extra": [
+                "4つ星ホテル（プレミアム）",
+                "朝食",
+                "専用バスルーム",
+                "夕食"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 8,
+          "title": "マリンアクティビティ＆出発",
+          "activities": [
+            {
+              "type": "野生動物の保護",
+              "title": {
+                "title": "コッガラのウミガメ孵化場見学",
+                "icon": "fa-water",
+                "color": "#27ae60"
+              },
+              "description": "絶滅の危機にあるウミガメを保護・リハビリしているコッガラのウミガメ孵化・保護センターを訪れます。スリランカの海洋保護の取り組みを学び、孵化プールの子ガメを見学し、保護されたウミガメがインド洋へ戻される流れを知ります。",
+              "image": "assets/img/5daysTours/31.jpg"
+            },
+            {
+              "type": "ボートサファリ",
+              "title": {
+                "title": "マドゥ川ボートサファリ",
+                "icon": "fa-ship",
+                "color": "#16a085"
+              },
+              "description": "マドゥ川のマングローブ林と小島の間を巡る景色のよいボートサファリ。伝統的なシナモン農園を訪れ、スリランカで特に美しい湿地の生態系を探検します。",
+              "image": "assets/img/5daysTours/32.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "エアコン付き専用車",
+        "英語を話すプロのドライバー",
+        "旅程記載のホテルに2食付きで宿泊",
+        "燃料費・駐車料金",
+        "空港送迎"
+      ],
+      "excludes": [
+        "入場料・アクティビティ料金",
+        "昼食・飲み物",
+        "個人的な費用"
+      ],
+      "highlights": [
+        "ウィルパットゥ国立公園サファリ",
+        "スリー・マハー菩提樹",
+        "ルワンウェリ・サーヤ大塔",
+        "ピドゥランガラ・ロックの夕日",
+        "シーギリヤ・ロック",
+        "ヒリワドゥンナ村ツアー"
+      ],
+      "faq": [
+        {
+          "question": "スリランカ8日間貸切ツアーには何が含まれますか？",
+          "answer": "専用車、ドライバーガイド、旅程記載のホテルでの2食付き宿泊、8日間の旅程に記載の観光が含まれます。詳細は「料金に含まれるもの」をご覧ください。"
+        },
+        {
+          "question": "貸切ツアーですか？",
+          "answer": "はい。Ceylon JOJO Travels はカップル、ご家族、少人数グループ向けのスリランカ貸切ツアーを催行しています。"
+        },
+        {
+          "question": "旅程はカスタマイズできますか？",
+          "answer": "はい。予約時に「特別なご要望」欄にご記入ください。ホテル送迎、ペース、必ず行きたい場所を調整できます。"
+        },
+        {
+          "question": "予約と支払いの方法は？",
+          "answer": "このページの予約フォームをご利用ください。確定後の後払い、現地払いが可能です。"
+        }
+      ]
+    },
+    "10-day-sri-lanka-tour": {
+      "id": "10-day-sri-lanka-tour",
+      "slug": "スリランカ10日間ツアー",
+      "title": "スリランカ10日間ツアー｜専属ドライバーで島を一周",
+      "description": "スリランカ10日間の貸切周遊：ウィルパットゥ・サファリ、アヌラーダプラ、シーギリヤとピドゥランガラ、キャンディ、茶畑、エッラ、南海岸のビーチ、出発前にコロンボ。",
+      "duration": "10日間",
+      "persons": "1〜20名",
+      "filecode": "10-day-sri-lanka-tour",
+      "overview": "10日間あれば、北部の野生動物から始まり、文化三角地帯、高原、南海岸での数泊を経てコロンボまで巡れます。1日目はスリランカ最大のウィルパットゥ国立公園での5時間の4WDジープサファリが中心で、ヒョウ、ナマケグマ、ゾウ、シカ、ワニ、野鳥に出会えるかもしれません。ウィルパットゥ近くに2食付きで宿泊します。\n\n2日目はアヌラーダプラのスリー・マハー菩提樹とルワンウェリ・サーヤ大塔を訪れ、シーギリヤ近くのピドゥランガラ・ロックで夕日を眺めます。3日目は文化三角地帯に滞在し、シーギリヤ・ロック、ヒリワドゥンナ村の体験、ミンネリヤのジープサファリ、アーユルヴェーダ・マッサージを楽しみ、再びシーギリヤ近くに宿泊します。4日目はマータレーのスパイスガーデンを経てキャンディへ向かい、仏歯寺とキャンディアン・ダンスショーを楽しみます。\n\n5日目は茶畑地帯（ブルーフィールド紅茶工場とランボダの滝）を抜けてエッラへ。6日目はナインアーチブリッジとゾウの孤児院を訪れてから南海岸へ向かいます。7日目と8日目はヒッカドゥワでのビーチデーで、宿泊はサマセット・ミリッサ・ホテル（または同等）に2食付きとなっています。9日目はペラリヤの津波記念碑、コッガラのウミガメ孵化場、シナモン農園にも触れるマドゥ川ボートサファリを楽しみ、カミリ・ビーチ・リゾート（または同等）に宿泊します。10日目はコロンボ観光で、独立記念館、ガンガラーマ寺院、ゴール・フェイス・グリーン、ペター・マーケット、レッドモスクを巡ってから出発します。\n\nこんな方におすすめ：サファリ、古代都市、高原、しっかりとしたビーチ滞在を一度の貸切予約でまとめたい方。ウィルパットゥとミンネリヤはジープでの観光、シーギリヤとピドゥランガラは登るための体力が必要です。\n\n補足：「料金に含まれるもの」はエアコン付き専用車、英語を話すプロのドライバー、2食付き宿泊（7泊）、燃料費、駐車料金、空港送迎です。入場料・アクティビティ料金、昼食・飲み物、個人的な費用は含まれません。確定後の後払い（現地払い）が可能です。",
+      "tourType": "周遊ツアー",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "空港／ホテル発とウィルパットゥ・サファリ",
+          "activities": [
+            {
+              "type": "サファリ",
+              "title": {
+                "title": "ウィルパットゥ国立公園サファリ",
+                "icon": "fa-paw",
+                "color": "#27ae60"
+              },
+              "description": "スリランカ最大の国立公園を5時間の4WDジープサファリで探検。ヒョウ、ナマケグマ、ゾウ、シカ、ワニ、多様な野鳥を探します。",
+              "image": "assets/img/5daysTours/37.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "ウィルパットゥのティンビリ・ウェワ・リゾート",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "ティンビリ・ウェワ・リゾート・ウィルパットゥ（または同等）に2食付きで宿泊します。",
+              "image": "assets/img/5daysTours/38.jpg",
+              "extra": [
+                "夕食付き",
+                "星付きホテル"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "アヌラーダプラの聖地からピドゥランガラ経由でシーギリヤへ",
+          "activities": [
+            {
+              "type": "宗教施設",
+              "title": {
+                "title": "スリー・マハー菩提樹",
+                "icon": "fa-place-of-worship",
+                "color": "#8e44ad"
+              },
+              "description": "アヌラーダプラの聖なるスリー・マハー菩提樹を訪れます。",
+              "image": "assets/img/5daysTours/39.jpg"
+            },
+            {
+              "type": "史跡",
+              "title": {
+                "title": "ルワンウェリ・サーヤ大塔",
+                "icon": "fa-landmark",
+                "color": "#e67e22"
+              },
+              "description": "スリランカで最も神聖な仏教遺跡のひとつ、ルワンウェリ・サーヤ大塔を巡ります。",
+              "image": "assets/img/5daysTours/40.jpg"
+            },
+            {
+              "type": "絶景ハイキング",
+              "title": {
+                "title": "ピドゥランガラ・ロックの夕日",
+                "icon": "fa-mountain",
+                "color": "#e74c3c"
+              },
+              "description": "ピドゥランガラ・ロックに登り、シーギリヤ方面の夕日を眺めます。",
+              "image": "assets/img/5daysTours/41.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "シーギリヤのフレスコ・ウォーター・ヴィラ",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "フレスコ・ウォーター・ヴィラ（または同等）に宿泊します。",
+              "image": "assets/img/5daysTours/c.jpg",
+              "extra": [
+                "朝食・夕食付き",
+                "4つ星ホテル"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "title": "シーギリヤ・ロック、村ツアー、ミンネリヤ、アーユルヴェーダ",
+          "activities": [
+            {
+              "type": "世界遺産",
+              "title": {
+                "title": "シーギリヤ・ロック",
+                "icon": "fa-mountain",
+                "color": "#c0392b"
+              },
+              "description": "ユネスコ世界遺産シーギリヤ・ロックに登ります。",
+              "image": "assets/img/5daysTours/42.jpg"
+            },
+            {
+              "type": "村の体験",
+              "title": {
+                "title": "ヒリワドゥンナ村ツアー",
+                "icon": "fa-leaf",
+                "color": "#27ae60"
+              },
+              "description": "ヒリワドゥンナでスリランカの農村を訪ねます。",
+              "image": "assets/img/5daysTours/36.jpg"
+            },
+            {
+              "type": "サファリ",
+              "title": {
+                "title": "ミンネリヤ・サファリ",
+                "icon": "fa-paw",
+                "color": "#2ecc71"
+              },
+              "description": "ゾウの大群で知られるミンネリヤで4WDジープサファリに参加します。",
+              "image": "assets/img/5daysTours/37.jpg"
+            },
+            {
+              "type": "ウェルネス",
+              "title": {
+                "title": "アーユルヴェーダ・マッサージ",
+                "icon": "fa-spa",
+                "color": "#9b59b6"
+              },
+              "description": "伝統的なハーブオイルのアーユルヴェーダ・マッサージでリラックス。",
+              "image": "assets/img/5daysTours/43.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "シーギリヤのフレスコ・ウォーター・ヴィラ",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "フレスコ・ウォーター・ヴィラ（または同等）に宿泊します。",
+              "image": "assets/img/5daysTours/c.jpg",
+              "extra": [
+                "朝食・夕食付き",
+                "4つ星ホテル"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "title": "スパイスガーデンからキャンディへ：仏歯寺とダンス",
+          "activities": [
+            {
+              "type": "文化体験",
+              "title": {
+                "title": "マータレーのスパイスガーデン",
+                "icon": "fa-seedling",
+                "color": "#32CD32"
+              },
+              "description": "マータレーのスパイスガーデンを歩き、スリランカのスパイスとハーブを見学します。",
+              "image": "assets/img/5daysTours/44.jpg"
+            },
+            {
+              "type": "世界遺産",
+              "title": {
+                "title": "仏歯寺",
+                "icon": "fa-place-of-worship",
+                "color": "#2980b9"
+              },
+              "description": "キャンディの仏歯寺を訪れます。",
+              "image": "assets/img/5daysTours/14.jpg"
+            },
+            {
+              "type": "文化ショー",
+              "title": {
+                "title": "キャンディアン・ダンスショー",
+                "icon": "fa-theater-masks",
+                "color": "#e74c3c"
+              },
+              "description": "夜は伝統的なキャンディアン・ダンスを鑑賞します。",
+              "image": "assets/img/5daysTours/fifyrnqt5tvouhpgh6kk.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "キャンディのホテル・トパーズ",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "キャンディのホテル・トパーズ（または同等）に2食付きで宿泊します。",
+              "image": "assets/img/5daysTours/25.jpg",
+              "extra": [
+                "4つ星ホテル（プレミアム）",
+                "専用バスルーム",
+                "朝食",
+                "夕食付き"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "title": "茶畑を抜けてエッラへ",
+          "activities": [
+            {
+              "type": "紅茶体験",
+              "title": {
+                "title": "ブルーフィールド紅茶工場",
+                "icon": "fa-mug-hot",
+                "color": "#8B4513"
+              },
+              "description": "ブルーフィールド紅茶工場でセイロンティーの製法を学びます。",
+              "image": "assets/img/5daysTours/28.png"
+            },
+            {
+              "type": "自然",
+              "title": {
+                "title": "ランボダの滝",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "スリランカ有数の高さを誇るランボダの滝に立ち寄ります。",
+              "image": "assets/img/5daysTours/27.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "オーク・レイ・エッラ・ギャップ・ホテル（または同等）、2食付き（HB）",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "オーク・レイ・エッラ・ギャップ・ホテル（または同等）に2食付き（HB）で宿泊します。",
+              "image": "assets/img/5daysTours/xowpqo2nib4z21zdldhp.jpg",
+              "extra": [
+                "4つ星ホテル（プレミアム）",
+                "専用バスルーム",
+                "朝食",
+                "夕食付き"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "title": "エッラから南海岸へ、ミリッサに宿泊",
+          "activities": [
+            {
+              "type": "ランドマーク",
+              "title": {
+                "title": "ナインアーチブリッジ",
+                "icon": "fa-bridge",
+                "color": "#A9A9A9"
+              },
+              "description": "エッラ近くにある植民地時代のナインアーチ鉄道橋を訪れます。",
+              "image": "assets/img/5daysTours/3.jpeg"
+            },
+            {
+              "type": "野生動物",
+              "title": {
+                "title": "ゾウの孤児院（エレファント・トランジット・ホーム）",
+                "icon": "fa-elephant",
+                "color": "#2ecc71"
+              },
+              "description": "ゾウの孤児院（エレファント・トランジット・ホーム）で保護された子ゾウを見学します。",
+              "image": "assets/img/5daysTours/7.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "サマセット・ミリッサ・ホテル",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "サマセット・ミリッサ・ホテルまたは同等クラスに宿泊、2食付き（HB）",
+              "image": "assets/img/5daysTours/35.jpg",
+              "extra": [
+                "4つ星ホテル（プレミアム）",
+                "朝食",
+                "専用バスルーム",
+                "夕食"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "title": "ヒッカドゥワのビーチデー",
+          "activities": [
+            {
+              "type": "ビーチでのんびり",
+              "title": {
+                "title": "ヒッカドゥワ・ビーチ",
+                "icon": "fa-umbrella-beach",
+                "color": "#f1c40f"
+              },
+              "description": "ヒッカドゥワのビーチでくつろぎ、インド洋で泳ぎます。",
+              "image": "assets/img/5daysTours/45.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "サマセット・ミリッサ・ホテル",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "サマセット・ミリッサ・ホテルまたは同等クラスに宿泊、2食付き（HB）",
+              "image": "assets/img/5daysTours/35.jpg",
+              "extra": [
+                "4つ星ホテル（プレミアム）",
+                "朝食",
+                "専用バスルーム",
+                "夕食"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 8,
+          "title": "ヒッカドゥワのビーチデー2日目",
+          "activities": [
+            {
+              "type": "ビーチでのんびり",
+              "title": {
+                "title": "ヒッカドゥワ・ビーチ",
+                "icon": "fa-umbrella-beach",
+                "color": "#f1c40f"
+              },
+              "description": "ヒッカドゥワでもう1日自由なビーチデー。泳いだり、ゆっくり過ごしたり。",
+              "image": "assets/img/5daysTours/45.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "サマセット・ミリッサ・ホテル",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "サマセット・ミリッサ・ホテルまたは同等クラスに宿泊、2食付き（HB）",
+              "image": "assets/img/5daysTours/35.jpg",
+              "extra": [
+                "4つ星ホテル（プレミアム）",
+                "朝食",
+                "専用バスルーム",
+                "夕食"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 9,
+          "title": "津波記念碑、ウミガメ孵化場、マドゥ川",
+          "activities": [
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ペラリヤ津波記念碑",
+                "icon": "fa-monument",
+                "color": "#FF8C00"
+              },
+              "description": "2004年のスリランカ最悪の津波被害の現場近くに立つ、巨大な仏像のあるペラリヤ津波記念碑を訪れます。",
+              "image": "assets/img/7daystour/lf8xpxoe67nlur3zr3da.jpg"
+            },
+            {
+              "type": "野生動物の保護",
+              "title": {
+                "title": "コッガラのウミガメ孵化場見学",
+                "icon": "fa-water",
+                "color": "#27ae60"
+              },
+              "description": "コッガラのウミガメ孵化・保護センターを訪れます。海洋保護について学び、孵化プールや、保護されたウミガメがインド洋へ戻される様子を知ります。",
+              "image": "assets/img/5daysTours/31.jpg"
+            },
+            {
+              "type": "ボートサファリ",
+              "title": {
+                "title": "マドゥ川ボートサファリ",
+                "icon": "fa-ship",
+                "color": "#16a085"
+              },
+              "description": "マドゥ川のマングローブと小島の間をボートで巡り、伝統的なシナモン栽培と湿地の野生動物にまつわるスポットに立ち寄ります。",
+              "image": "assets/img/5daysTours/32.jpg"
+            },
+            {
+              "type": "宿泊",
+              "title": {
+                "title": "カミリ・ビーチ・リゾート（または同等）、2食付き（HB）",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "カミリ・ビーチ・リゾート（または同等）に2食付き（HB）で宿泊します。",
+              "image": "assets/img/5daysTours/46.jpg",
+              "extra": [
+                "4つ星ホテル（プレミアム）",
+                "専用バスルーム",
+                "朝食",
+                "夕食付き"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 10,
+          "title": "コロンボ市内の見どころと出発",
+          "activities": [
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "独立記念館",
+                "icon": "fa-landmark",
+                "color": "#A9A9A9"
+              },
+              "description": "スリランカの独立を記念して建てられた、独立広場の独立記念館と庭園を見学します。",
+              "image": "assets/img/7daystour/fsrleaf7977wcxityzu8.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ガンガラーマ寺院",
+                "icon": "fa-landmark",
+                "color": "#FFD700"
+              },
+              "description": "ベイラ湖のほとりにある、スリランカ、タイ、中国の建築様式が融合したガンガラーマ寺院を訪れます。",
+              "image": "assets/img/7daystour/fn10nlk7fc0dzyawswa5.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ゴール・フェイス・グリーン",
+                "icon": "fa-park",
+                "color": "#32CD32"
+              },
+              "description": "コロンボの海沿いの遊歩道ゴール・フェイス・グリーンを散策。海の景色と夕方の屋台グルメを楽しめます。",
+              "image": "assets/img/7daystour/qu0e7cjpkcfhfds1zeem.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "ペター・マーケット",
+                "icon": "fa-store",
+                "color": "#FF4500"
+              },
+              "description": "コロンボ中心部のにぎやかなペター地区の市場で、スパイス、衣類、地元の品々を見て回ります。",
+              "image": "assets/img/7daystour/vlk48jx8ywhuzyqlvqg8.jpg"
+            },
+            {
+              "type": "ガイド付きツアー",
+              "title": {
+                "title": "レッドモスク（ジャミ・ウル・アルファー・モスク）",
+                "icon": "fa-mosque",
+                "color": "#FF0000"
+              },
+              "description": "ペター地区にある赤と白のファサードで知られるジャミ・ウル・アルファー・モスク（レッドモスク）を眺めます。",
+              "image": "assets/img/7daystour/owzua0jhk0zazg9d8hcn.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "エアコン付き専用車",
+        "英語を話すプロのドライバー",
+        "旅程記載のホテルに2食付きで宿泊",
+        "燃料費・駐車料金",
+        "空港送迎"
+      ],
+      "excludes": [
+        "入場料・アクティビティ料金",
+        "昼食・飲み物",
+        "個人的な費用"
+      ],
+      "highlights": [
+        "ウィルパットゥ国立公園5時間サファリ",
+        "アヌラーダプラ：スリー・マハー菩提樹とルワンウェリ・サーヤ大塔",
+        "シーギリヤ、ピドゥランガラ、ミンネリヤ",
+        "キャンディの仏歯寺と文化ショー",
+        "エッラのナインアーチブリッジと茶畑",
+        "ヒッカドゥワのビーチデー、ウミガメ、マドゥ川、コロンボ"
+      ],
+      "faq": [
+        {
+          "question": "この10日間ツアーには何が含まれますか？",
+          "answer": "含まれるもの：エアコン付き専用車、英語を話すプロのドライバー、旅程記載のホテルでの2食付き宿泊、燃料費、駐車料金、空港送迎。入場料・アクティビティ料金、昼食、飲み物、個人的な費用は含まれません。"
+        },
+        {
+          "question": "ウィルパットゥのサファリの所要時間は？",
+          "answer": "旅程では1日目にウィルパットゥ国立公園での5時間の4WDジープサファリが予定されています。国立公園の入園料とジープ代は「料金に含まれないもの」に該当します。"
+        },
+        {
+          "question": "ビーチデーはどこですか？",
+          "answer": "アクティビティでは7日目と8日目がヒッカドゥワのビーチデーです。南海岸の宿泊はサマセット・ミリッサ・ホテル（または同等）に2食付きで、その後1泊はカミリ・ビーチ・リゾート（または同等）です。"
+        },
+        {
+          "question": "旅程を調整できますか？",
+          "answer": "はい。予約時に「特別なご要望」欄に、ホテルのお迎え場所、ペース、必ず行きたい場所をご記入ください。登る日（シーギリヤ、ピドゥランガラ）には基本的な体力が必要です。"
+        },
+        {
+          "question": "予約と支払いの方法は？",
+          "answer": "このページの予約フォームをご利用ください。確定後の後払い、現地払いが可能です。"
+        }
+      ]
+    }
+  }
+}

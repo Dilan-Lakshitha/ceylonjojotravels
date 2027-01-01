@@ -54,6 +54,7 @@
     "label.priceBasedOn2":  "für 2 Personen",
     "label.tourType":  "Tourart",
     "label.day":  "Tag",
+    "label.dayN":  "Tag {{n}}",
     "packages.homeTitle":  "Entdecken Sie unsere besten Touren",
     "packages.homeSubtitle":  "Wählen Sie aus unseren beliebtesten Sri-Lanka-Tourpaketen oder gestalten Sie Ihre private Tour mit Fahrer.",
     "packages.trusted":  "Von Reisenden weltweit geschätzt",

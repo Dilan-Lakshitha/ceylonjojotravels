@@ -54,6 +54,7 @@
     "label.priceBasedOn2":  "per 2 persone",
     "label.tourType":  "Tipo di tour",
     "label.day":  "Giorno",
+    "label.dayN":  "Giorno {{n}}",
     "packages.homeTitle":  "Scopri i nostri tour migliori",
     "packages.homeSubtitle":  "Scegli tra i nostri pacchetti più richiesti dello Sri Lanka o personalizza un tour privato con autista.",
     "packages.trusted":  "Scelto dai viaggiatori di tutto il mondo",

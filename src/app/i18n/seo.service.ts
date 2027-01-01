@@ -2,7 +2,7 @@ import { Injectable, inject, DOCUMENT } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
 import { TranslocoService } from '@jsverse/transloco';
 import { firstValueFrom } from 'rxjs';
-import { AVAILABLE_LANGS, AppLang, isRtlLang } from './language.constants';
+import { AVAILABLE_LANGS, AppLang, htmlLangFor, isRtlLang } from './language.constants';
 import { LocalizedRouterService } from './localized-router.service';
 import { RouteId } from './route-map';
 import { TourId } from './tour-slug-map';
@@ -21,6 +21,10 @@ export interface TourJsonLdInput {
   reviews?: Array<{ author: string; reviewBody: string; ratingValue?: number }>;
   aggregateRating?: { ratingValue: number; reviewCount: number };
 }
+
+
+/** Regional English hreflang tags that all point to the /en page. */
+const ENGLISH_REGIONS = ['en-GB', 'en-US', 'en-AU', 'en-NZ'] as const;
 
 @Injectable({ providedIn: 'root' })
 export class SeoService {
@@ -126,7 +130,7 @@ export class SeoService {
       mainEntityOfPage: canonical,
       author: { '@id': orgId },
       publisher: { '@id': orgId },
-      inLanguage: lang,
+      inLanguage: htmlLangFor(lang),
     });
 
     if (faq?.length) {
@@ -255,7 +259,7 @@ export class SeoService {
       logo: 'https://ceylonjojotravels.com/assets/images/brand/logo-112.png',
       email: 'ceylonjojotravels@gmail.com',
       telephone: '+94704293585',
-      knowsLanguage: AVAILABLE_LANGS,
+      knowsLanguage: AVAILABLE_LANGS.map(htmlLangFor),
       areaServed: { '@type': 'Country', name: 'Sri Lanka' },
       makesOffer: [
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: this.readSchemaText('schema.offer.chauffeur', opts.lang, 'Private chauffeur guide Sri Lanka') } },
@@ -281,7 +285,7 @@ export class SeoService {
       url: 'https://ceylonjojotravels.com',
       name: 'Ceylon Jojo Travels',
       publisher: { '@id': orgId },
-      inLanguage: AVAILABLE_LANGS,
+      inLanguage: AVAILABLE_LANGS.map(htmlLangFor),
       // No SearchAction with ?q= — that invents filter URLs Google discovers.
     });
 
@@ -483,9 +487,9 @@ export class SeoService {
   }
 
   private setHtmlLang(lang: AppLang): void {
-    this.document.documentElement.lang = lang;
+    this.document.documentElement.lang = htmlLangFor(lang);
     this.document.documentElement.dir = isRtlLang(lang) ? 'rtl' : 'ltr';
-    this.meta.updateTag({ httpEquiv: 'content-language', content: lang });
+    this.meta.updateTag({ httpEquiv: 'content-language', content: htmlLangFor(lang) });
   }
 
   private setCanonical(url: string): void {
@@ -505,19 +509,13 @@ export class SeoService {
       const href = this.localizedRouter.absoluteUrlFor(routeId, { lang, tourId, filecode });
       const link = this.document.createElement('link');
       link.setAttribute('rel', 'alternate');
-      link.setAttribute('hreflang', lang);
+      link.setAttribute('hreflang', htmlLangFor(lang));
       link.setAttribute('href', href);
       this.document.head.appendChild(link);
     }
 
-    const enGb = this.document.createElement('link');
-    enGb.setAttribute('rel', 'alternate');
-    enGb.setAttribute('hreflang', 'en-GB');
-    enGb.setAttribute(
-      'href',
-      this.localizedRouter.absoluteUrlFor(routeId, { lang: 'en', tourId, filecode }),
-    );
-    this.document.head.appendChild(enGb);
+    const enHref = this.localizedRouter.absoluteUrlFor(routeId, { lang: 'en', tourId, filecode });
+    this.appendEnglishRegions(enHref);
 
     const xDefault = this.document.createElement('link');
     xDefault.setAttribute('rel', 'alternate');
@@ -529,6 +527,20 @@ export class SeoService {
     this.document.head.appendChild(xDefault);
   }
 
+  /**
+   * The English pages also serve the UK, USA, Australia and New Zealand: same URL,
+   * extra regional hreflang tags so Google shows /en there with confidence.
+   */
+  private appendEnglishRegions(enHref: string): void {
+    for (const region of ENGLISH_REGIONS) {
+      const link = this.document.createElement('link');
+      link.setAttribute('rel', 'alternate');
+      link.setAttribute('hreflang', region);
+      link.setAttribute('href', enHref);
+      this.document.head.appendChild(link);
+    }
+  }
+
   /** Only emit hreflang for locales that have a ready guide translation. */
   private setGuideHreflang(guideId: GuideId): void {
     this.document.querySelectorAll("link[rel='alternate'][hreflang]").forEach((el) => el.remove());
@@ -538,7 +550,7 @@ export class SeoService {
       const href = this.localizedRouter.absoluteUrlFor('guides', { lang, guideId });
       const link = this.document.createElement('link');
       link.setAttribute('rel', 'alternate');
-      link.setAttribute('hreflang', lang);
+      link.setAttribute('hreflang', htmlLangFor(lang));
       link.setAttribute('href', href);
       this.document.head.appendChild(link);
     }
@@ -547,11 +559,7 @@ export class SeoService {
       lang: 'en',
       guideId,
     });
-    const enGb = this.document.createElement('link');
-    enGb.setAttribute('rel', 'alternate');
-    enGb.setAttribute('hreflang', 'en-GB');
-    enGb.setAttribute('href', enHref);
-    this.document.head.appendChild(enGb);
+    this.appendEnglishRegions(enHref);
 
     const xDefault = this.document.createElement('link');
     xDefault.setAttribute('rel', 'alternate');
@@ -570,6 +578,8 @@ export class SeoService {
       pl: 'pl_PL',
       ru: 'ru_RU',
       ar: 'ar_AR',
+      'zh-hk': 'zh_HK',
+      ja: 'ja_JP',
     };
     return map[lang];
   }

@@ -29,7 +29,7 @@
 
     <!-- Price -->
     <div class="price-badge">
-      $ {{ (price/2) | number:'1.0-0' }}
+      {{ '$' | priceSymbol }}{{ (price/2) | number:'1.0-0' }}
       <span>/ {{ t('card.perPerson') }}</span>
     </div>
 

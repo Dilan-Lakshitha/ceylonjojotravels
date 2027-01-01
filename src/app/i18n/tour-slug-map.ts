@@ -26,6 +26,8 @@ export const TOUR_SLUG_MAP: TourSlugMap = {
     pl: 'wycieczka-ella',
     ru: 'однодневный-тур-элла',
     ar: 'رحلة-يومية-إلى-إيلا',
+    'zh-hk': '埃拉包車一日遊',
+    ja: 'エッラ日帰りツアー',
   },
   'galle-day-tour': {
     en: 'galle-day-tour',
@@ -36,6 +38,8 @@ export const TOUR_SLUG_MAP: TourSlugMap = {
     pl: 'wycieczka-galle',
     ru: 'однодневный-тур-галле',
     ar: 'رحلة-يومية-إلى-غالي',
+    'zh-hk': '加勒包車一日遊',
+    ja: 'ゴール日帰りツアー',
   },
   'kandy-day-tour': {
     en: 'kandy-day-tour',
@@ -46,6 +50,8 @@ export const TOUR_SLUG_MAP: TourSlugMap = {
     pl: 'wycieczka-kandy',
     ru: 'однодневный-тур-канди',
     ar: 'رحلة-يومية-إلى-كاندي',
+    'zh-hk': '康提包車一日遊',
+    ja: 'キャンディ日帰りツアー',
   },
   'sigiriya-day-tour': {
     en: 'sigiriya-day-tour',
@@ -56,6 +62,8 @@ export const TOUR_SLUG_MAP: TourSlugMap = {
     pl: 'wycieczka-sigiriya',
     ru: 'однодневный-тур-сигирия',
     ar: 'رحلة-يومية-إلى-سيجيريا',
+    'zh-hk': '獅子岩包車一日遊',
+    ja: 'シーギリヤ日帰りツアー',
   },
   '2-day-ella-kandy-private-tour-sri-lanka': {
     en: '2-day-ella-kandy-private-tour',
@@ -66,6 +74,8 @@ export const TOUR_SLUG_MAP: TourSlugMap = {
     pl: '2-dni-ella-kandy',
     ru: '2-дня-элла-канди',
     ar: 'جولة-يومين-إيلا-وكاندي',
+    'zh-hk': '康提埃拉包車兩日遊',
+    ja: 'キャンディエッラ2日間ツアー',
   },
   '2-day-ella-yala-private-tour-sri-lanka': {
     en: '2-day-ella-yala-safari',
@@ -76,6 +86,8 @@ export const TOUR_SLUG_MAP: TourSlugMap = {
     pl: '2-dni-ella-yala',
     ru: '2-дня-элла-яла',
     ar: 'جولة-يومين-إيلا-وسفاري-يالا',
+    'zh-hk': '埃拉雅拉包車兩日遊',
+    ja: 'エッラヤーラ2日間ツアー',
   },
   '4-day-sri-lanka-tour': {
     en: '4-day-sri-lanka-tour',
@@ -86,6 +98,8 @@ export const TOUR_SLUG_MAP: TourSlugMap = {
     pl: '4-dni-sri-lanka',
     ru: '4-дня-шри-ланка',
     ar: 'برنامج-سياحي-سريلانكا-4-أيام',
+    'zh-hk': '斯里蘭卡包車4日遊',
+    ja: 'スリランカ4日間ツアー',
   },
   '5-day-sri-lanka-tour': {
     en: '5-day-sri-lanka-tour',
@@ -96,6 +110,8 @@ export const TOUR_SLUG_MAP: TourSlugMap = {
     pl: '5-dni-sri-lanka',
     ru: '5-дней-шри-ланка',
     ar: 'برنامج-سياحي-سريلانكا-5-أيام',
+    'zh-hk': '斯里蘭卡包車5日遊',
+    ja: 'スリランカ5日間ツアー',
   },
   '6-day-sri-lanka-private-tour': {
     en: '6-day-sri-lanka-private-tour',
@@ -106,6 +122,8 @@ export const TOUR_SLUG_MAP: TourSlugMap = {
     pl: '6-dni-prywatny-sri-lanka',
     ru: '6-дней-шри-ланка',
     ar: 'برنامج-سياحي-سريلانكا-6-أيام',
+    'zh-hk': '斯里蘭卡包車6日遊',
+    ja: 'スリランカ6日間ツアー',
   },
   '7-day-sri-lanka-tour': {
     en: '7-day-sri-lanka-tour',
@@ -116,6 +134,8 @@ export const TOUR_SLUG_MAP: TourSlugMap = {
     pl: '7-dni-sri-lanka',
     ru: '7-дней-шри-ланка',
     ar: 'برنامج-سياحي-سريلانكا-7-أيام',
+    'zh-hk': '斯里蘭卡包車7日遊',
+    ja: 'スリランカ7日間ツアー',
   },
   '8-day-sri-lanka-private-tour': {
     en: '8-day-sri-lanka-private-tour',
@@ -126,6 +146,8 @@ export const TOUR_SLUG_MAP: TourSlugMap = {
     pl: '8-dni-prywatny-sri-lanka',
     ru: '8-дней-шри-ланка',
     ar: 'برنامج-سياحي-سريلانكا-8-أيام',
+    'zh-hk': '斯里蘭卡包車8日遊',
+    ja: 'スリランカ8日間ツアー',
   },
   '10-day-sri-lanka-tour': {
     en: '10-day-sri-lanka-tour',
@@ -136,6 +158,8 @@ export const TOUR_SLUG_MAP: TourSlugMap = {
     pl: '10-dni-sri-lanka',
     ru: '10-дней-шри-ланка',
     ar: 'برنامج-سياحي-سريلانكا-10-أيام',
+    'zh-hk': '斯里蘭卡包車10日遊',
+    ja: 'スリランカ10日間ツアー',
   },
 };
 

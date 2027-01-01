@@ -54,6 +54,7 @@
   "label.priceBasedOn2": "على أساس شخصين",
   "label.tourType": "نوع الجولة",
   "label.day": "اليوم",
+  "label.dayN": "اليوم {{n}}",
   "packages.homeTitle": "اكتشف أفضل جولاتنا",
   "packages.homeSubtitle": "اختر من أكثر برامجنا السياحية في سريلانكا مبيعًا، أو صمّم جولتك الخاصة مع سائق مرشد.",
   "packages.trusted": "موثوق به من المسافرين حول العالم",

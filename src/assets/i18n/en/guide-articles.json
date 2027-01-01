@@ -3,7 +3,7 @@
     "seoTitle": "Best Time to Visit Sri Lanka by Month | Weather Guide",
     "seoDescription": "The west and south coasts generally suit December to March; the east coast tends to suit May to September. Month by month tips for a private Sri Lanka tour.",
     "h1": "Best Time to Visit Sri Lanka by Month",
-    "lastUpdated": "2026-12-23",
+    "lastUpdated": "2027-01-01",
     "directAnswer": "The west and south coasts are generally best from December to March. The east coast tends to be best from May to September. December to March is usually the safest all round choice for first time visitors who want culture, the hill country and a beach on the west or south coast. Conditions change from year to year, so ask us for current advice for your dates.",
     "sections": [
       {
@@ -25,6 +25,11 @@
         "id": "east",
         "heading": "When is the east coast best?",
         "answer": "The east coast tends to be best from May to September. When your dates fall between seasons, a private driver can combine both coasts instead of following a fixed group coach schedule. Ask us which side of the island usually works better in your month."
+      },
+      {
+        "id": "australia-nz",
+        "heading": "When should Australians and New Zealanders go?",
+        "answer": "Many Australian and New Zealand travellers come over the December to January summer holidays, which lines up with the usual best season for the west and south coasts. The June to July school holidays suit the east coast and the hill country, while the south west can be showery then. SriLankan Airlines flies nonstop between Melbourne and Colombo; from Sydney, Brisbane, Perth and Auckland most routes connect once, often via Singapore or Kuala Lumpur. Australian and New Zealand passport holders can currently get a free 30 day tourist ETA; apply at eta.gov.lk before you fly, as rules can change. Prices on this site are in US dollars, and your bank converts them to A$ or NZ$. Send us your arrival flight and your driver will meet you at Bandaranaike International Airport."
       },
       {
         "id": "safari",
@@ -130,6 +135,10 @@
       {
         "question": "Is December to March still best for the west and south?",
         "answer": "Yes. The west and south coasts are generally best from December to March, and the east coast tends to be best from May to September. Check again closer to your trip, because the seasons can shift from year to year."
+      },
+      {
+        "question": "When should Australians and New Zealanders visit Sri Lanka?",
+        "answer": "The December to January summer holidays match the usual best season for the west and south coasts, culture and the hill country. The June to July school holidays suit the east coast. SriLankan Airlines flies nonstop from Melbourne; other cities usually connect once. Australian and New Zealand passport holders can currently get a free 30 day tourist ETA at eta.gov.lk."
       }
     ],
     "relatedTours": [

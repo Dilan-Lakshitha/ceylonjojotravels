@@ -1,3 +1,4 @@
+import { PriceSymbolPipe } from '../../i18n/price-symbol.pipe';
 import { CommonModule } from '@angular/common';
 import { Component, EventEmitter, Input, Output, ViewEncapsulation } from '@angular/core';
 import { RouterModule } from '@angular/router';
@@ -10,7 +11,7 @@ export interface DestinationHighlight {
 @Component({
   selector: 'app-destination-card',
   standalone: true,
-  imports: [CommonModule, RouterModule],
+  imports: [PriceSymbolPipe, CommonModule, RouterModule],
   templateUrl: './destination-card.component.html',
   styleUrl: './destination-card.component.css',
   encapsulation: ViewEncapsulation.None,

@@ -36,7 +36,7 @@
             <h3 class="mb-3">{{ t('label.itinerary') }}</h3>
             <app-accordion-panel
               *ngFor="let day of tour.itinerary"
-              [title]="t('label.day') + ' ' + day.day + ': ' + day.title"
+              [title]="t('label.dayN', { n: day.day }) + ': ' + day.title"
               [open]="!!expandedDays[day.day]"
               (toggled)="toggleDay(day.day)">
               <div *ngFor="let activity of day.activities" class="mb-3">

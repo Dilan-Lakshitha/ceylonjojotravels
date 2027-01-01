@@ -3,7 +3,7 @@ import { CanActivateFn, Router } from '@angular/router';
 import { isPlatformBrowser } from '@angular/common';
 import { TranslocoService } from '@jsverse/transloco';
 import { map } from 'rxjs';
-import { DEFAULT_LANG, isAppLang, isRtlLang } from './language.constants';
+import { DEFAULT_LANG, htmlLangFor, isAppLang, isRtlLang } from './language.constants';
 
 export const langGuard: CanActivateFn = (route) => {
   const router = inject(Router);
@@ -18,7 +18,7 @@ export const langGuard: CanActivateFn = (route) => {
   transloco.setActiveLang(lang);
 
   const doc = inject(DOCUMENT);
-  doc.documentElement.lang = lang;
+  doc.documentElement.lang = htmlLangFor(lang);
   doc.documentElement.dir = isRtlLang(lang) ? 'rtl' : 'ltr';
 
   if (isPlatformBrowser(platformId)) {

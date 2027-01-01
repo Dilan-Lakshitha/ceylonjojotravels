@@ -207,3 +207,43 @@ $rtl-breakpoints: (
 [dir='rtl'] footer ul {
   padding-right: 0;
 }
+
+/* ---- Chinese (Hong Kong) and Japanese ------------------------------------ */
+/* Latin stays Playfair/Poppins; Han/kana fall through to the right local font. */
+
+html[lang='zh-HK'] {
+  --font-display: 'Playfair Display', 'PingFang HK', 'Microsoft JhengHei', 'Noto Sans CJK TC', 'Noto Sans HK',
+    'Source Han Sans TC', sans-serif;
+  --font-body: 'Poppins', 'PingFang HK', 'Microsoft JhengHei', 'Noto Sans CJK TC', 'Noto Sans HK',
+    'Source Han Sans TC', system-ui, sans-serif;
+}
+
+html[lang='ja'] {
+  --font-display: 'Playfair Display', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', YuGothic,
+    Meiryo, 'Noto Sans JP', 'Noto Sans CJK JP', sans-serif;
+  --font-body: 'Poppins', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', YuGothic, Meiryo,
+    'Noto Sans JP', 'Noto Sans CJK JP', system-ui, sans-serif;
+}
+
+[lang='zh-HK'] body,
+[lang='ja'] body {
+  font-family: var(--font-body);
+  line-height: 1.8;
+}
+
+/* Uppercase + letter-spacing eyebrows look broken on Han characters and kana. */
+[lang='zh-HK'] *,
+[lang='zh-HK'] *::before,
+[lang='zh-HK'] *::after,
+[lang='ja'] *,
+[lang='ja'] *::before,
+[lang='ja'] *::after {
+  letter-spacing: 0 !important;
+}
+
+/* Japanese wraps between any characters; keep words like ツアー from splitting at odd places. */
+[lang='ja'] body {
+  line-break: strict;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}

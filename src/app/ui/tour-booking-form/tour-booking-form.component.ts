@@ -1,3 +1,4 @@
+import { PriceSymbolPipe } from '../../i18n/price-symbol.pipe';
 import {
   ChangeDetectionStrategy,
   ChangeDetectorRef,
@@ -25,7 +26,7 @@ import { TourPriceService } from '../../Services/tour-price.service';
 @Component({
   selector: 'app-tour-booking-form',
   standalone: true,
-  imports: [CommonModule, FormsModule, TranslocoModule],
+  imports: [PriceSymbolPipe, CommonModule, FormsModule, TranslocoModule],
   templateUrl: './tour-booking-form.component.html',
   styleUrl: './tour-booking-form.component.css',
   changeDetection: ChangeDetectionStrategy.OnPush,

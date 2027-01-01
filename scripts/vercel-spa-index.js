@@ -176,3 +176,28 @@ if (fs.existsSync(arHome)) {
 } else {
   console.warn('[vercel-spa-index] WARN: missing prerendered /ar/index.html');
 }
+
+const zhHome = path.join(browserDir, 'zh-hk', 'index.html');
+if (fs.existsSync(zhHome)) {
+  const html = fs.readFileSync(zhHome, 'utf8');
+  console.log(
+    /<html[^>]*lang="zh-HK"/.test(html)
+      ? '[vercel-spa-index] OK: prerendered /zh-hk is lang="zh-HK"'
+      : '[vercel-spa-index] WARN: /zh-hk/index.html missing lang="zh-HK"',
+  );
+} else {
+  console.warn('[vercel-spa-index] WARN: missing prerendered /zh-hk/index.html');
+}
+
+const jaHome = path.join(browserDir, 'ja', 'index.html');
+if (fs.existsSync(jaHome)) {
+  const html = fs.readFileSync(jaHome, 'utf8');
+  console.log(
+    /<html[^>]*lang="ja"/.test(html)
+      ? '[vercel-spa-index] OK: prerendered /ja is lang="ja"'
+      : '[vercel-spa-index] WARN: /ja/index.html missing lang="ja"',
+  );
+} else {
+  console.warn('[vercel-spa-index] WARN: missing prerendered /ja/index.html');
+}
+

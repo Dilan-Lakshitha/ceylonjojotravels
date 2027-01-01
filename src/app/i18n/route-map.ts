@@ -25,6 +25,8 @@ export const ROUTE_MAP: Record<RouteId, LocalizedSegments> = {
     pl: '',
     ru: '',
     ar: '',
+    'zh-hk': '',
+    ja: '',
   },
   about: {
     en: 'about-us',
@@ -35,6 +37,8 @@ export const ROUTE_MAP: Record<RouteId, LocalizedSegments> = {
     pl: 'o-nas',
     ru: 'о-нас',
     ar: 'من-نحن',
+    'zh-hk': '關於我們',
+    ja: '会社概要',
   },
   services: {
     en: 'our-services',
@@ -45,6 +49,8 @@ export const ROUTE_MAP: Record<RouteId, LocalizedSegments> = {
     pl: 'usługi',
     ru: 'услуги',
     ar: 'خدماتنا',
+    'zh-hk': '包車服務',
+    ja: 'サービス',
   },
   tours: {
     en: 'tours',
@@ -55,6 +61,8 @@ export const ROUTE_MAP: Record<RouteId, LocalizedSegments> = {
     pl: 'wycieczki',
     ru: 'туры',
     ar: 'جولات',
+    'zh-hk': '行程',
+    ja: 'ツアー',
   },
   destinations: {
     en: 'destinations',
@@ -65,6 +73,8 @@ export const ROUTE_MAP: Record<RouteId, LocalizedSegments> = {
     pl: 'destynacje',
     ru: 'направления',
     ar: 'الوجهات',
+    'zh-hk': '景點',
+    ja: '観光地',
   },
   contact: {
     en: 'contact',
@@ -75,6 +85,8 @@ export const ROUTE_MAP: Record<RouteId, LocalizedSegments> = {
     pl: 'kontakt',
     ru: 'контакты',
     ar: 'اتصل-بنا',
+    'zh-hk': '聯絡我們',
+    ja: 'お問い合わせ',
   },
   booking: {
     en: 'booking',
@@ -85,6 +97,8 @@ export const ROUTE_MAP: Record<RouteId, LocalizedSegments> = {
     pl: 'rezerwacja',
     ru: 'бронирование',
     ar: 'الحجز',
+    'zh-hk': '預訂',
+    ja: '予約',
   },
   bookingSuccess: {
     en: 'booking-success',
@@ -95,6 +109,8 @@ export const ROUTE_MAP: Record<RouteId, LocalizedSegments> = {
     pl: 'rezerwacja-potwierdzona',
     ru: 'бронирование-подтверждено',
     ar: 'تأكيد-الحجز',
+    'zh-hk': '預訂成功',
+    ja: '予約完了',
   },
   testimonials: {
     en: 'customer-testimonials',
@@ -105,6 +121,8 @@ export const ROUTE_MAP: Record<RouteId, LocalizedSegments> = {
     pl: 'opinie',
     ru: 'отзывы',
     ar: 'آراء-العملاء',
+    'zh-hk': '客人評價',
+    ja: 'お客様の声',
   },
   guides: {
     en: 'travel-guides',
@@ -115,6 +133,8 @@ export const ROUTE_MAP: Record<RouteId, LocalizedSegments> = {
     pl: 'przewodniki',
     ru: 'путеводители',
     ar: 'أدلة-السفر',
+    'zh-hk': '旅遊指南',
+    ja: '旅行ガイド',
   },
 };
 

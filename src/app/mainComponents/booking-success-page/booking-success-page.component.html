@@ -11,7 +11,7 @@
       </div>
       <div>
         <dt>{{ t('confirmed.totalLabel') }}</dt>
-        <dd>${{ data.total | number: '1.0-0' }}</dd>
+        <dd>{{ '$' | priceSymbol }}{{ data.total | number: '1.0-0' }}</dd>
       </div>
       <div *ngIf="data.tour?.title">
         <dt>{{ t('success.tour') }}</dt>

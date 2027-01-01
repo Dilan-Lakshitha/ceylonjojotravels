@@ -1,0 +1,3035 @@
+{
+  "catalog": {
+    "dayTours": [
+      {
+        "id": "ella-day-tour",
+        "title": "埃拉包車一日遊｜斯里蘭卡私人司機",
+        "days": "1日",
+        "persons": "1至20人",
+        "rating": 5,
+        "filecode": "ella-day-tour",
+        "image": "assets/img/onedayTour/ella/7.jpeg",
+        "routerLink": "/zh-hk/行程/埃拉包車一日遊",
+        "isBestseller": true,
+        "isLimited": true,
+        "slug": "埃拉包車一日遊"
+      },
+      {
+        "id": "galle-day-tour",
+        "title": "加勒包車一日遊｜斯里蘭卡私人司機",
+        "days": "1日",
+        "persons": "1至20人",
+        "rating": 5,
+        "filecode": "galle-day-tour",
+        "image": "assets/img/onedayTour/Galle/7.jpg",
+        "routerLink": "/zh-hk/行程/加勒包車一日遊",
+        "isBestseller": true,
+        "isLimited": false,
+        "slug": "加勒包車一日遊"
+      },
+      {
+        "id": "kandy-day-tour",
+        "title": "康提包車一日遊｜佛牙寺",
+        "days": "1日",
+        "persons": "1至20人",
+        "rating": 5,
+        "filecode": "kandy-day-tour",
+        "image": "assets/img/onedayTour/kandy/3.jpg",
+        "routerLink": "/zh-hk/行程/康提包車一日遊",
+        "isBestseller": false,
+        "isLimited": false,
+        "slug": "康提包車一日遊"
+      },
+      {
+        "id": "sigiriya-day-tour",
+        "title": "獅子岩包車一日遊｜私人司機",
+        "days": "1日",
+        "persons": "1至20人",
+        "rating": 5,
+        "filecode": "sigiriya-day-tour",
+        "image": "assets/img/onedayTour/Sigiriya/3.jpg",
+        "routerLink": "/zh-hk/行程/獅子岩包車一日遊",
+        "isBestseller": true,
+        "isLimited": false,
+        "slug": "獅子岩包車一日遊"
+      }
+    ],
+    "multiDayTours": [
+      {
+        "id": "2-day-ella-yala-private-tour-sri-lanka",
+        "title": "埃拉雅拉包車兩日遊｜私人司機",
+        "days": "2日",
+        "persons": "1至20人",
+        "rating": 5,
+        "filecode": "2-day-ella-yala-private-tour-sri-lanka",
+        "image": "assets/img/2daysTours/1.jpeg",
+        "routerLink": "/zh-hk/行程/埃拉雅拉包車兩日遊",
+        "isBestseller": true,
+        "isLimited": true,
+        "slug": "埃拉雅拉包車兩日遊"
+      },
+      {
+        "id": "2-day-ella-kandy-private-tour-sri-lanka",
+        "title": "康提埃拉包車兩日遊｜私人司機",
+        "days": "2日",
+        "persons": "1至20人",
+        "rating": 5,
+        "filecode": "2-day-ella-kandy-private-tour-sri-lanka",
+        "image": "assets/img/2daysTours/7.jpg",
+        "routerLink": "/zh-hk/行程/康提埃拉包車兩日遊",
+        "isBestseller": false,
+        "isLimited": false,
+        "slug": "康提埃拉包車兩日遊"
+      },
+      {
+        "id": "4-day-sri-lanka-tour",
+        "title": "斯里蘭卡包車4日遊｜私人司機及酒店",
+        "days": "4日",
+        "persons": "1至20人",
+        "rating": 5,
+        "filecode": "4-day-sri-lanka-tour",
+        "image": "assets/img/5daysTours/fozjxf01vl9yehvucwn2.jpg",
+        "routerLink": "/zh-hk/行程/斯里蘭卡包車4日遊",
+        "isBestseller": false,
+        "isLimited": false,
+        "slug": "斯里蘭卡包車4日遊"
+      },
+      {
+        "id": "5-day-sri-lanka-tour",
+        "title": "斯里蘭卡包車5日遊｜私人司機及酒店",
+        "days": "5日",
+        "persons": "1至20人",
+        "rating": 5,
+        "filecode": "5-day-sri-lanka-tour",
+        "image": "assets/img/5daysTours/beqnuxidbmckapjcag2m.jpg",
+        "routerLink": "/zh-hk/行程/斯里蘭卡包車5日遊",
+        "isBestseller": false,
+        "isLimited": true,
+        "slug": "斯里蘭卡包車5日遊"
+      },
+      {
+        "id": "6-day-sri-lanka-private-tour",
+        "title": "斯里蘭卡包車6日遊｜私人司機及酒店",
+        "days": "6日",
+        "persons": "1至20人",
+        "rating": 5,
+        "filecode": "6-day-sri-lanka-private-tour",
+        "image": "assets/img/SixdaysTous/1.jpg",
+        "routerLink": "/zh-hk/行程/斯里蘭卡包車6日遊",
+        "isBestseller": true,
+        "isLimited": true,
+        "slug": "斯里蘭卡包車6日遊"
+      },
+      {
+        "id": "7-day-sri-lanka-tour",
+        "title": "斯里蘭卡包車7日遊｜私人司機、野生動物及海灘",
+        "days": "7日",
+        "persons": "1至20人",
+        "rating": 5,
+        "filecode": "7-day-sri-lanka-tour",
+        "image": "assets/img/7daystour/2024-07-27.jpg",
+        "routerLink": "/zh-hk/行程/斯里蘭卡包車7日遊",
+        "isBestseller": true,
+        "isLimited": true,
+        "slug": "斯里蘭卡包車7日遊"
+      },
+      {
+        "id": "10-day-sri-lanka-tour",
+        "title": "斯里蘭卡包車10日遊｜私人司機環島遊",
+        "days": "10日",
+        "persons": "1至20人",
+        "rating": 5,
+        "filecode": "10-day-sri-lanka-tour",
+        "image": "assets/img/7daystour/lzurk0uk82qqjh6soonh.jpg",
+        "routerLink": "/zh-hk/行程/斯里蘭卡包車10日遊",
+        "isBestseller": false,
+        "isLimited": true,
+        "slug": "斯里蘭卡包車10日遊"
+      },
+      {
+        "id": "8-day-sri-lanka-private-tour",
+        "title": "斯里蘭卡包車8日遊｜私人司機、野生動物及海灘",
+        "days": "8日",
+        "persons": "1至20人",
+        "rating": 5,
+        "filecode": "8-day-sri-lanka-private-tour",
+        "image": "assets/img/eightdaysTours/1.jpeg",
+        "isBestseller": false,
+        "isLimited": false,
+        "slug": "斯里蘭卡包車8日遊",
+        "routerLink": "/zh-hk/行程/斯里蘭卡包車8日遊"
+      }
+    ]
+  },
+  "details": {
+    "ella-day-tour": {
+      "id": "ella-day-tour",
+      "slug": "埃拉包車一日遊",
+      "title": "埃拉包車一日遊｜斯里蘭卡私人司機",
+      "description": "由酒店出發的埃拉私人一日遊：九拱橋、風景火車路段、小亞當峰、拉瓦納瀑布及烏達瓦拉維大象孤兒院。",
+      "duration": "1日",
+      "persons": "1至20人",
+      "filecode": "ella-day-tour",
+      "overview": "埃拉位於斯里蘭卡南部高地。這個私人一日遊包括埃拉與德莫達拉之間的九拱橋、穿越茶園的風景火車路段（視乎座位）、行上小亞當峰、拉瓦納瀑布，以及餵飼獲救小象的烏達瓦拉維大象孤兒院。\n\n由酒店或機場接送，乘坐私人冷氣專車，由講英文的司機導遊陪同。在九拱橋可以等火車駛過這座20世紀初建成的高架橋。火車路段（如有座位）沿途可欣賞茶園及山谷景色。小亞當峰高約1,141米，由起點步行上山一般需時30至45分鐘，山頂有360度全景。拉瓦納瀑布是斯里蘭卡較闊的瀑布之一，路邊有岩石觀景點。在烏達瓦拉維，餵飼時間可看到約20至30隻小象及少年象。\n\n適合甚麼人：住在南岸或高地、想一日遊盡埃拉經典景點的旅客。適合可應付中等步行、接受按火車時間靈活安排的情侶及小團。\n\n實用貼士：著防滑鞋；帶一件薄外套應付山區涼風；門票及活動費用不包（見不包括項目）。飲食自費。確認後可到埗先付款。",
+      "tourType": "一日遊",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "埃拉精華：九拱橋、火車、小亞當峰、瀑布及大象",
+          "activities": [
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "九拱橋",
+                "icon": "fa-hiking",
+                "color": "#f39c12"
+              },
+              "description": "步行到九拱橋觀景點。九拱橋位於埃拉與德莫達拉之間，是20世紀初建成的鐵路高架橋，時間配合的話可看到火車駛過。",
+              "image": "assets/img/onedayTour/ella/1.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "埃拉火車之旅",
+                "icon": "fa-train",
+                "color": "#063764ff"
+              },
+              "description": "如有座位，可乘坐埃拉風景火車路段，穿越茶園、山丘及山谷。路程雖短，但高地景色非常壯觀。",
+              "image": "assets/img/onedayTour/ella/3.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "小亞當峰",
+                "icon": "fa-leaf",
+                "color": "#0f6935ff"
+              },
+              "description": "行上小亞當峰（約1,141米）。由入口上山一般需時30至45分鐘，山頂可360度飽覽埃拉峽谷全景。",
+              "image": "assets/img/onedayTour/ella/6.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "拉瓦納瀑布",
+                "icon": "fa-water",
+                "color": "#8e44ad"
+              },
+              "description": "停留拉瓦納瀑布，這是斯里蘭卡較闊的瀑布之一。如想近距離欣賞，可小心走上附近岩石。",
+              "image": "assets/img/onedayTour/ella/2.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "烏達瓦拉維大象孤兒院",
+                "icon": "fa-elephant",
+                "color": "#8e44ad"
+              },
+              "description": "參觀烏達瓦拉維大象孤兒院，觀看約20至30隻小象及少年象。每日有數次餵飼時間。",
+              "image": "assets/img/onedayTour/ella/7.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "私人冷氣專車",
+        "講英文的專業司機",
+        "司機住宿及膳食",
+        "接送服務",
+        "燃油及泊車費",
+        "24小時服務"
+      ],
+      "excludes": [
+        "飲食",
+        "門票及活動費用"
+      ],
+      "highlights": [
+        "九拱橋觀景點",
+        "埃拉風景火車路段",
+        "小亞當峰登山（30至45分鐘）",
+        "拉瓦納瀑布",
+        "烏達瓦拉維大象孤兒院餵飼"
+      ],
+      "faq": [
+        {
+          "question": "埃拉一日遊會去哪些景點？",
+          "answer": "行程包括九拱橋、埃拉風景火車路段（視乎座位）、小亞當峰、拉瓦納瀑布及烏達瓦拉維大象孤兒院。實際次序會因火車時間及路況而調整。"
+        },
+        {
+          "question": "行小亞當峰辛苦嗎？",
+          "answer": "由起點到約1,141米的山頂一般需時30至45分鐘，屬中等難度的山路，山頂有全景。請著防滑鞋。"
+        },
+        {
+          "question": "門票及火車票是否包括在內？",
+          "answer": "不包。門票及活動費用不包括在內。私人冷氣專車、講英文的司機、燃油、泊車及接送已包括在內。詳情見本頁包括項目。"
+        },
+        {
+          "question": "在哪裏接送？",
+          "answer": "如包括項目所列，由你的酒店或機場接送。預訂時請在特別要求填寫酒店名稱及想出發的時間。"
+        },
+        {
+          "question": "如何預訂及付款？",
+          "answer": "使用本頁的預訂表格。確認後可到埗先付款。"
+        }
+      ]
+    },
+    "galle-day-tour": {
+      "id": "galle-day-tour",
+      "slug": "加勒包車一日遊",
+      "title": "加勒包車一日遊｜斯里蘭卡私人司機",
+      "description": "加勒全日導遊行程，欣賞海岸美景、文化地標，留下難忘體驗。",
+      "duration": "1日",
+      "persons": "1至20人",
+      "filecode": "galle-day-tour",
+      "overview": "這個加勒全日導遊行程融合自然、歷史及文化。你會參觀著名的海龜孵化場、遊覽歷史悠久的加勒荷蘭古堡、乘船暢遊本托塔河，並在海嘯紀念館及月光石礦場了解斯里蘭卡歷史。適合情侶、家庭及小團，舒適又充實。由酒店或機場接送，私人專車，講英文的司機導遊，確認後可在斯里蘭卡付款。",
+      "tourType": "一日遊",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "加勒一日遊行程",
+          "activities": [
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "加勒一日遊行程",
+                "icon": "fa-hiking",
+                "color": "#f39c12"
+              },
+              "description": "參觀海龜孵化場，觀察不同品種的海龜，了解保育工作。",
+              "image": "assets/img/onedayTour/Galle/6.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "加勒荷蘭古堡",
+                "icon": "fa-Galle Dutch Fort",
+                "color": "#8e44ad"
+              },
+              "description": "遊覽聯合國世界遺產加勒荷蘭古堡，充滿殖民時期歷史，海景迷人。",
+              "image": "assets/img/onedayTour/Galle/5.jpg"
+            },
+            {
+              "type": "活動",
+              "title": {
+                "title": "本托塔河遊船",
+                "icon": "fa-ship",
+                "color": "#2980b9"
+              },
+              "description": "乘船暢遊本托塔河，兩岸紅樹林環繞，可觀賞野生動物。",
+              "image": "assets/img/onedayTour/Galle/3.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "海嘯紀念館",
+                "icon": "fa-monument",
+                "color": "#c0392b"
+              },
+              "description": "參觀海嘯紀念館，了解2004年南亞海嘯及其對斯里蘭卡的影響。",
+              "image": "assets/img/onedayTour/Galle/8.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "月光石礦場",
+                "icon": "fa-gem",
+                "color": "#f39c12"
+              },
+              "description": "了解斯里蘭卡著名月光石的開採及加工過程。",
+              "image": "assets/img/onedayTour/Galle/9.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "所有景點門票",
+        "高速公路費及泊車費",
+        "講英文的專業司機",
+        "私人冷氣專車"
+      ],
+      "excludes": [
+        "飲食",
+        "門票及活動費用"
+      ],
+      "highlights": [
+        "加勒一日遊行程",
+        "加勒荷蘭古堡",
+        "本托塔河遊船",
+        "海嘯紀念館",
+        "月光石礦場"
+      ],
+      "faq": [
+        {
+          "question": "斯里蘭卡加勒一日遊包括甚麼？",
+          "answer": "私人交通、司機導遊，以及一日行程所列的觀光景點。完整清單見包括項目。"
+        },
+        {
+          "question": "這是私人團嗎？",
+          "answer": "是。Ceylon JOJO Travels 為情侶、家庭及小團提供斯里蘭卡私人團。"
+        },
+        {
+          "question": "可以自訂行程嗎？",
+          "answer": "可以。預訂時在特別要求填寫，酒店接送、行程節奏及必去景點都可以度身安排。"
+        },
+        {
+          "question": "如何預訂及付款？",
+          "answer": "使用本頁的預訂表格。確認後可到埗先付款。"
+        }
+      ]
+    },
+    "kandy-day-tour": {
+      "id": "kandy-day-tour",
+      "slug": "康提包車一日遊",
+      "title": "康提包車一日遊｜佛牙寺",
+      "description": "康提全日導遊行程，體驗斯里蘭卡文化核心，包括大象、寺廟、茶園及美景。",
+      "duration": "1日",
+      "persons": "1至20人",
+      "filecode": "kandy-day-tour",
+      "overview": "這個康提一日遊帶你走進斯里蘭卡的文化古都。參觀千禧大象基金會或品納維拉大象孤兒院、探訪神聖的佛牙寺、參觀茶廠及茶園、在康提湖及觀景台休息，並可選擇參觀香料草藥園。一日內體驗文化、自然及傳統。由酒店或機場接送，私人專車，講英文的司機導遊，確認後可在斯里蘭卡付款。",
+      "tourType": "一日遊",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "康提一日遊行程",
+          "activities": [
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "康提一日遊行程",
+                "icon": "fa-car",
+                "color": "#f39c12"
+              },
+              "description": "近距離觀察大象，了解大象照顧及保育工作。",
+              "image": "assets/img/onedayTour/kandy/3.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "千禧大象基金會／品納維拉大象孤兒院",
+                "icon": "fa-elephant",
+                "color": "#8e44ad"
+              },
+              "description": "近距離觀察大象，了解大象照顧及保育工作。",
+              "image": "assets/img/onedayTour/kandy/1.jpg"
+            },
+            {
+              "type": "活動",
+              "title": {
+                "title": "佛牙寺",
+                "icon": "fa-gopuram",
+                "color": "#c0392b"
+              },
+              "description": "參觀位於康提市中心、斯里蘭卡最神聖的佛寺。",
+              "image": "assets/img/onedayTour/kandy/3.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "茶廠及茶園",
+                "icon": "fa-leaf",
+                "color": "#27ae60"
+              },
+              "description": "參觀茶廠及茶園，了解馳名世界的錫蘭紅茶如何製成。",
+              "image": "assets/img/onedayTour/kandy/5.jpg"
+            },
+            {
+              "type": "觀光",
+              "title": {
+                "title": "康提湖及觀景台",
+                "icon": "fa-water",
+                "color": "#2980b9"
+              },
+              "description": "欣賞康提市景色，在風景如畫的康提湖畔休息。",
+              "image": "assets/img/onedayTour/kandy/6.jpg"
+            },
+            {
+              "type": "自選參觀",
+              "title": {
+                "title": "香料草藥園",
+                "icon": "fa-seedling",
+                "color": "#16a085"
+              },
+              "description": "可選擇參觀香料草藥園，認識斯里蘭卡香料及草藥。",
+              "image": "assets/img/onedayTour/kandy/7.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "所有景點門票",
+        "高速公路費及泊車費",
+        "講英文的專業司機",
+        "私人冷氣專車"
+      ],
+      "excludes": [
+        "飲食",
+        "門票及活動費用"
+      ],
+      "highlights": [
+        "康提一日遊行程",
+        "千禧大象基金會／品納維拉大象孤兒院",
+        "佛牙寺",
+        "茶廠及茶園",
+        "康提湖及觀景台",
+        "香料草藥園"
+      ],
+      "faq": [
+        {
+          "question": "斯里蘭卡康提一日遊包括甚麼？",
+          "answer": "私人交通、司機導遊，以及一日行程所列的觀光景點。完整清單見包括項目。"
+        },
+        {
+          "question": "這是私人團嗎？",
+          "answer": "是。Ceylon JOJO Travels 為情侶、家庭及小團提供斯里蘭卡私人團。"
+        },
+        {
+          "question": "可以自訂行程嗎？",
+          "answer": "可以。預訂時在特別要求填寫，酒店接送、行程節奏及必去景點都可以度身安排。"
+        },
+        {
+          "question": "如何預訂及付款？",
+          "answer": "使用本頁的預訂表格。確認後可到埗先付款。"
+        }
+      ]
+    },
+    "sigiriya-day-tour": {
+      "id": "sigiriya-day-tour",
+      "slug": "獅子岩包車一日遊",
+      "title": "獅子岩包車一日遊｜私人司機",
+      "description": "獅子岩全日遊，探索斯里蘭卡文化及自然遺產，包括寺廟、登岩及野生動物。",
+      "duration": "1日",
+      "persons": "1至20人",
+      "filecode": "sigiriya-day-tour",
+      "overview": "這個獅子岩一日遊結合文化、冒險及野生動物。先參觀丹布勒黃金石窟寺，然後登上錫吉里耶獅子岩或皮杜魯格勒岩，欣賞壯麗景色。最後以刺激的野生大象之旅作結，適合熱愛自然及歷史的旅客。由酒店或機場接送，私人專車，講英文的司機導遊，確認後可在斯里蘭卡付款。",
+      "tourType": "一日遊",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "獅子岩一日遊行程",
+          "activities": [
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "獅子岩一日遊行程",
+                "icon": "fa-car",
+                "color": "#f39c12"
+              },
+              "description": "乘坐舒適的私人冷氣專車，由酒店接送。",
+              "image": "assets/img/onedayTour/Sigiriya/1.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "丹布勒黃金石窟寺",
+                "icon": "fa-gopuram",
+                "color": "#c0392b"
+              },
+              "description": "參觀聯合國世界遺產丹布勒石窟寺，以古老壁畫及佛像聞名。",
+              "image": "assets/img/onedayTour/Sigiriya/6.jpg"
+            },
+            {
+              "type": "活動",
+              "title": {
+                "title": "佛牙寺",
+                "icon": "fa-gopuram",
+                "color": "#c0392b"
+              },
+              "description": "參觀位於康提市中心、斯里蘭卡最神聖的佛寺。",
+              "image": "assets/img/onedayTour/Sigiriya/7.jpg"
+            },
+            {
+              "type": "冒險",
+              "title": {
+                "title": "登錫吉里耶獅子岩或皮杜魯格勒岩",
+                "icon": "fa-mountain",
+                "color": "#f39c12"
+              },
+              "description": "登上標誌性的錫吉里耶獅子岩古堡或皮杜魯格勒岩，飽覽壯麗全景。",
+              "image": "assets/img/onedayTour/Sigiriya/8.jpg"
+            },
+            {
+              "type": "野生動物之旅",
+              "title": {
+                "title": "野生大象之旅",
+                "icon": "fa-paw",
+                "color": "#27ae60"
+              },
+              "description": "在國家公園體驗刺激的野生大象之旅（吉普車及門票不包）。",
+              "image": "assets/img/onedayTour/Sigiriya/9.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "所有景點門票（國家公園門票及吉普車除外）",
+        "高速公路費及泊車費",
+        "講英文的專業司機",
+        "私人冷氣專車",
+        "午餐"
+      ],
+      "excludes": [
+        "國家公園門票及吉普車",
+        "個人開支"
+      ],
+      "highlights": [
+        "獅子岩一日遊行程",
+        "丹布勒黃金石窟寺",
+        "佛牙寺",
+        "登錫吉里耶獅子岩或皮杜魯格勒岩",
+        "野生大象之旅"
+      ],
+      "faq": [
+        {
+          "question": "斯里蘭卡獅子岩一日遊包括甚麼？",
+          "answer": "私人交通、司機導遊，以及一日行程所列的觀光景點。完整清單見包括項目。"
+        },
+        {
+          "question": "這是私人團嗎？",
+          "answer": "是。Ceylon JOJO Travels 為情侶、家庭及小團提供斯里蘭卡私人團。"
+        },
+        {
+          "question": "可以自訂行程嗎？",
+          "answer": "可以。預訂時在特別要求填寫，酒店接送、行程節奏及必去景點都可以度身安排。"
+        },
+        {
+          "question": "如何預訂及付款？",
+          "answer": "使用本頁的預訂表格。確認後可到埗先付款。"
+        }
+      ]
+    },
+    "2-day-ella-kandy-private-tour-sri-lanka": {
+      "id": "2-day-ella-kandy-private-tour-sri-lanka",
+      "slug": "康提埃拉包車兩日遊",
+      "title": "康提埃拉包車兩日遊｜私人司機",
+      "description": "兩日私人行程，探索斯里蘭卡野生動物、高地美景及文化遺產，最後送抵機場或酒店。",
+      "duration": "2日",
+      "persons": "1至20人",
+      "filecode": "2-day-ella-kandy-private-tour-sri-lanka",
+      "overview": "難忘的兩日旅程，穿越斯里蘭卡野生動物區、高地及文化古都。第一日參觀烏達瓦拉維大象中途之家，再前往埃拉遊覽九拱橋、小亞當峰、飛天拉瓦納滑索及拉瓦納瀑布。第二日穿越山區前往蘭波達瀑布及安布盧瓦瓦塔，再參觀康提神聖的佛牙寺及品納維拉大象孤兒院。行程最後送抵機場或你的酒店。由酒店或機場接送，私人專車，講英文的司機導遊，確認後可在斯里蘭卡付款。",
+      "tourType": "環島遊",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "烏達瓦拉維及埃拉探險",
+          "activities": [
+            {
+              "type": "野生動物體驗",
+              "title": {
+                "title": "烏達瓦拉維大象中途之家",
+                "icon": "fa-paw",
+                "color": "#27ae60"
+              },
+              "description": "參觀烏達瓦拉維大象中途之家，觀看獲救的小象接受照顧及復康，之後重返大自然。",
+              "image": "assets/img/2daysTours/7.jpg"
+            },
+            {
+              "type": "觀光景點",
+              "title": {
+                "title": "九拱橋",
+                "icon": "fa-train",
+                "color": "#8e44ad"
+              },
+              "description": "遊覽埃拉標誌性的九拱橋，四周綠意盎然，高地景色壯麗。",
+              "image": "assets/img/2daysTours/5.jpg"
+            },
+            {
+              "type": "登山",
+              "title": {
+                "title": "小亞當峰",
+                "icon": "fa-hiking",
+                "color": "#f39c12"
+              },
+              "description": "輕鬆行上小亞當峰，飽覽埃拉峽谷及周邊茶園全景。",
+              "image": "assets/img/2daysTours/9.jpg"
+            },
+            {
+              "type": "冒險",
+              "title": {
+                "title": "飛天拉瓦納滑索",
+                "icon": "fa-bolt",
+                "color": "#e74c3c"
+              },
+              "description": "在飛天拉瓦納探險公園體驗刺激滑索，俯瞰埃拉壯麗風景。",
+              "image": "assets/img/2daysTours/10.jpg"
+            },
+            {
+              "type": "瀑布",
+              "title": {
+                "title": "拉瓦納瀑布",
+                "icon": "fa-water",
+                "color": "#2980b9"
+              },
+              "description": "參觀埃拉附近的拉瓦納瀑布，斯里蘭卡最著名的瀑布之一。",
+              "image": "assets/img/2daysTours/11.jpg"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "高地及康提文化之旅",
+          "activities": [
+            {
+              "type": "瀑布",
+              "title": {
+                "title": "蘭波達瀑布",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "停留蘭波達瀑布，這道壯觀的瀑布位於斯里蘭卡風景優美的高地。",
+              "image": "assets/img/2daysTours/13.jpg"
+            },
+            {
+              "type": "觀景塔",
+              "title": {
+                "title": "安布盧瓦瓦塔",
+                "icon": "fa-mountain",
+                "color": "#9b59b6"
+              },
+              "description": "登上獨特的安布盧瓦瓦生物多樣性塔，360度飽覽四周群山。",
+              "image": "assets/img/2daysTours/12.jpg"
+            },
+            {
+              "type": "文化景點",
+              "title": {
+                "title": "佛牙寺",
+                "icon": "fa-place-of-worship",
+                "color": "#d35400"
+              },
+              "description": "參觀康提神聖的佛牙寺，全球最重要的佛教聖地之一。",
+              "image": "assets/img/2daysTours/4.jpg"
+            },
+            {
+              "type": "野生動物體驗",
+              "title": {
+                "title": "品納維拉大象孤兒院",
+                "icon": "fa-paw",
+                "color": "#16a085"
+              },
+              "description": "在著名的品納維拉大象孤兒院觀看大象沐浴及進食。",
+              "image": "assets/img/2daysTours/7.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "私人冷氣專車",
+        "講英文的專業司機",
+        "司機住宿及膳食",
+        "接載及機場／酒店送回",
+        "燃油及泊車費",
+        "24小時服務",
+        "全程不限里數"
+      ],
+      "excludes": [
+        "門票及活動費用",
+        "飲食",
+        "住宿（可按要求安排）"
+      ],
+      "highlights": [
+        "烏達瓦拉維大象中途之家",
+        "九拱橋",
+        "小亞當峰",
+        "飛天拉瓦納滑索",
+        "拉瓦納瀑布",
+        "蘭波達瀑布"
+      ],
+      "faq": [
+        {
+          "question": "斯里蘭卡兩日私人團（埃拉、康提及烏達瓦拉維野生動物之旅）包括甚麼？",
+          "answer": "私人交通、司機導遊，以及兩日行程所列的觀光景點。完整清單見包括項目。"
+        },
+        {
+          "question": "這是私人團嗎？",
+          "answer": "是。Ceylon JOJO Travels 為情侶、家庭及小團提供斯里蘭卡私人團。"
+        },
+        {
+          "question": "可以自訂行程嗎？",
+          "answer": "可以。預訂時在特別要求填寫，酒店接送、行程節奏及必去景點都可以度身安排。"
+        },
+        {
+          "question": "如何預訂及付款？",
+          "answer": "使用本頁的預訂表格。確認後可到埗先付款。"
+        }
+      ]
+    },
+    "2-day-ella-yala-private-tour-sri-lanka": {
+      "id": "2-day-ella-yala-private-tour-sri-lanka",
+      "slug": "埃拉雅拉包車兩日遊",
+      "title": "埃拉雅拉包車兩日遊｜私人司機",
+      "description": "兩日私人行程，探索斯里蘭卡高地及野生動物，包括埃拉精華景點及刺激的雅拉國家公園野生動物之旅，最後送抵機場或酒店。",
+      "duration": "2日",
+      "persons": "1至20人",
+      "filecode": "2-day-ella-yala-private-tour-sri-lanka",
+      "overview": "難忘的兩日私人旅程，穿越斯里蘭卡高地美景及著名野生動物公園。第一日遊覽埃拉標誌性的九拱橋、行上小亞當峰、體驗飛天拉瓦納探險，並在翠綠高地參觀拉瓦納瀑布。第二日乘吉普車暢遊雅拉國家公園，尋找花豹、大象、鹿及各種雀鳥，之後送抵酒店或機場。這個私人團結合自然、冒險及舒適，全程專車接送。由酒店或機場接送，私人專車，講英文的司機導遊，確認後可在斯里蘭卡付款。",
+      "tourType": "環島遊",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "埃拉探險",
+          "activities": [
+            {
+              "type": "觀光景點",
+              "title": {
+                "title": "九拱橋",
+                "icon": "fa-train",
+                "color": "#8e44ad"
+              },
+              "description": "遊覽埃拉標誌性的九拱橋，四周綠意盎然，高地景色壯麗。",
+              "image": "assets/img/2daysTours/5.jpg"
+            },
+            {
+              "type": "登山",
+              "title": {
+                "title": "小亞當峰",
+                "icon": "fa-hiking",
+                "color": "#f39c12"
+              },
+              "description": "輕鬆行上小亞當峰，飽覽埃拉峽谷及周邊茶園全景。",
+              "image": "assets/img/2daysTours/9.jpg"
+            },
+            {
+              "type": "冒險",
+              "title": {
+                "title": "飛天拉瓦納滑索",
+                "icon": "fa-bolt",
+                "color": "#e74c3c"
+              },
+              "description": "在飛天拉瓦納探險公園體驗刺激滑索，俯瞰埃拉壯麗風景。",
+              "image": "assets/img/2daysTours/10.jpg"
+            },
+            {
+              "type": "瀑布",
+              "title": {
+                "title": "拉瓦納瀑布",
+                "icon": "fa-water",
+                "color": "#2980b9"
+              },
+              "description": "參觀埃拉附近的拉瓦納瀑布，斯里蘭卡最著名的瀑布之一。",
+              "image": "assets/img/2daysTours/11.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "Oak Ray Ella Gap 酒店",
+                "icon": "fa-hotel",
+                "color": "#27ae60"
+              },
+              "description": "入住 Oak Ray Ella Gap 酒店或同級，半膳（HB）",
+              "image": "assets/img/7dayschange/nhm6ktdm7nimqwwrgtbm.jpg",
+              "extra": [
+                "四星級酒店（高級）",
+                "獨立浴室"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "雅拉野生動物之旅",
+          "activities": [
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "雅拉國家公園",
+                "icon": "fa-paw",
+                "color": "#2ecc71"
+              },
+              "description": "雅拉國家公園有44種哺乳類動物及215種雀鳥，是全球花豹密度最高的地方之一",
+              "image": "assets/img/7dayschange/u1iadnsusjf2h8zdhma5.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "拉瓦納瀑布",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "拉瓦納瀑布充滿神話傳說。相傳史詩《羅摩衍那》中的魔王拉瓦納擄走悉多後，把她藏在瀑布後面的山洞",
+              "image": "assets/img/7dayschange/zauxzn86ulp9ddnrzlvw.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "私人冷氣專車",
+        "講英文的專業司機",
+        "司機住宿及膳食",
+        "接載及機場／酒店送回",
+        "燃油及泊車費",
+        "24小時服務",
+        "全程不限里數"
+      ],
+      "excludes": [
+        "門票及活動費用",
+        "飲食",
+        "住宿（可按要求安排）"
+      ],
+      "highlights": [
+        "九拱橋",
+        "小亞當峰",
+        "飛天拉瓦納滑索",
+        "拉瓦納瀑布",
+        "雅拉國家公園"
+      ],
+      "faq": [
+        {
+          "question": "斯里蘭卡兩日私人團（埃拉及雅拉野生動物之旅）包括甚麼？",
+          "answer": "私人交通、司機導遊，以及兩日行程所列的觀光景點。完整清單見包括項目。"
+        },
+        {
+          "question": "這是私人團嗎？",
+          "answer": "是。Ceylon JOJO Travels 為情侶、家庭及小團提供斯里蘭卡私人團。"
+        },
+        {
+          "question": "可以自訂行程嗎？",
+          "answer": "可以。預訂時在特別要求填寫，酒店接送、行程節奏及必去景點都可以度身安排。"
+        },
+        {
+          "question": "如何預訂及付款？",
+          "answer": "使用本頁的預訂表格。確認後可到埗先付款。"
+        }
+      ]
+    },
+    "4-day-sri-lanka-tour": {
+      "id": "4-day-sri-lanka-tour",
+      "slug": "斯里蘭卡包車4日遊",
+      "title": "斯里蘭卡包車4日遊｜私人司機及酒店",
+      "description": "難忘的斯里蘭卡4日遊，包括康提文化遺產、埃拉高地、雅拉野生動物之旅及迷人的南岸海岸線。",
+      "duration": "4日",
+      "persons": "1至20人",
+      "filecode": "4-day-sri-lanka-tour",
+      "overview": "這個4日私人團完美結合斯里蘭卡的文化、美景、野生動物及海岸風情。參觀聖城康提、體驗埃拉壯麗高地、在雅拉國家公園享受刺激的野生動物之旅，並在送機前遊覽歷史悠久的加勒古堡。由酒店或機場接送，私人專車，講英文的司機導遊，確認後可在斯里蘭卡付款。",
+      "tourType": "環島遊",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "機場／酒店，康提文化體驗",
+          "activities": [
+            {
+              "type": "野生動物體驗",
+              "title": {
+                "title": "品納維拉大象孤兒院",
+                "icon": "fa-paw",
+                "color": "#27ae60"
+              },
+              "description": "參觀著名的品納維拉大象孤兒院，這裏照顧及保護獲救的大象。觀看大象在河中沐浴，了解保育工作。",
+              "image": "assets/img/5daysTours/7.jpg"
+            },
+            {
+              "type": "文化景點",
+              "title": {
+                "title": "佛牙寺",
+                "icon": "fa-place-of-worship",
+                "color": "#2980b9"
+              },
+              "description": "參觀佛牙寺（Sri Dalada Maligawa），全球最神聖的佛寺之一，供奉佛陀牙舍利。",
+              "image": "assets/img/5daysTours/14.jpg"
+            },
+            {
+              "type": "文化體驗",
+              "title": {
+                "title": "康提文化舞蹈表演",
+                "icon": "fa-theater-masks",
+                "color": "#e74c3c"
+              },
+              "description": "欣賞傳統康提舞蹈表演，包括踏火、擊鼓及色彩繽紛的傳統服飾。",
+              "image": "assets/img/5daysTours/fifyrnqt5tvouhpgh6kk.jpg"
+            },
+            {
+              "type": "觀景",
+              "title": {
+                "title": "康提觀景台",
+                "icon": "fa-mountain",
+                "color": "#8e44ad"
+              },
+              "description": "停留康提觀景台，飽覽康提市、康提湖及周邊山丘全景。",
+              "image": "assets/img/5daysTours/476465443_947365727374414_5703532547629723678_n.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "入住康提 Topaz 酒店",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住康提舒適的星級酒店，半膳。",
+              "extra": [
+                "包晚餐",
+                "私人房間"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "由康提前往埃拉高地",
+          "activities": [
+            {
+              "type": "自然",
+              "title": {
+                "title": "佩勒德尼耶皇家植物園",
+                "icon": "fa-tree",
+                "color": "#2ecc71"
+              },
+              "description": "漫步亞洲最美植物園之一，欣賞蘭花、棕櫚、竹林及熱帶植物。",
+              "image": "assets/img/5daysTours/himbgjcj6zckm6de1mhe.jpg"
+            },
+            {
+              "type": "品茶體驗",
+              "title": {
+                "title": "參觀 Glenloch 茶廠",
+                "icon": "fa-mug-hot",
+                "color": "#8B4513"
+              },
+              "description": "了解馳名世界的錫蘭紅茶如何製成，一邊欣賞茶園美景，一邊品嚐新鮮泡製的紅茶。",
+              "image": "assets/img/5daysTours/17.jpg"
+            },
+            {
+              "type": "觀光景點",
+              "title": {
+                "title": "九拱橋",
+                "icon": "fa-bridge",
+                "color": "#A9A9A9"
+              },
+              "description": "參觀殖民時期建成的標誌性九拱橋，四周綠意盎然，山巒起伏。",
+              "image": "assets/img/5daysTours/5.jpg"
+            },
+            {
+              "type": "登山",
+              "title": {
+                "title": "小亞當峰",
+                "icon": "fa-mountain",
+                "color": "#f39c12"
+              },
+              "description": "輕鬆登山，飽覽埃拉峽谷及周邊山脈全景。",
+              "image": "assets/img/5daysTours/9.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "入住埃拉 Oak Ray Ella Gap 酒店或同級，半膳（HB）",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住高地景觀酒店，半膳。",
+              "extra": [
+                "包早餐及晚餐",
+                "私人房間"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "title": "埃拉，雅拉野生動物之旅",
+          "activities": [
+            {
+              "type": "瀑布",
+              "title": {
+                "title": "拉瓦納瀑布",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "停留拉瓦納瀑布，位於埃拉至韋勒瓦亞途中，是斯里蘭卡最美的瀑布之一。",
+              "image": "assets/img/5daysTours/n0oxsxmicxgleixkq2rx.jpg"
+            },
+            {
+              "type": "歷史古蹟",
+              "title": {
+                "title": "布杜魯瓦加拉石刻佛像",
+                "icon": "fa-landmark",
+                "color": "#e67e22"
+              },
+              "description": "參觀古老的岩石寺院群，欣賞壯觀的石刻佛像。",
+              "image": "assets/img/5daysTours/18.jpg"
+            },
+            {
+              "type": "野生動物之旅",
+              "title": {
+                "title": "雅拉國家公園野生動物之旅",
+                "icon": "fa-paw",
+                "color": "#27ae60"
+              },
+              "description": "在雅拉國家公園體驗刺激的吉普車之旅，這裏有花豹、大象、鱷魚及多種野生動物。",
+              "image": "assets/img/5daysTours/xj7qybc2bk5bwnxdkubp.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "入住雅拉",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住野生動物園區的舒適酒店，半膳。",
+              "extra": [
+                "包早餐及晚餐"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "title": "雅拉、加勒、本托塔、機場",
+          "activities": [
+            {
+              "type": "海灘",
+              "title": {
+                "title": "美瑞沙海灘",
+                "icon": "fa-umbrella-beach",
+                "color": "#f39c12"
+              },
+              "description": "在美瑞沙海灘放鬆，或自費參加觀鯨，欣賞海岸景色。",
+              "image": "assets/img/5daysTours/21.jpg"
+            },
+            {
+              "type": "文化遺產",
+              "title": {
+                "title": "加勒荷蘭古堡",
+                "icon": "fa-landmark",
+                "color": "#8e44ad"
+              },
+              "description": "遊覽聯合國世界遺產加勒古堡，欣賞殖民時期建築、城牆及海景。",
+              "image": "assets/img/5daysTours/22.jpg"
+            },
+            {
+              "type": "遊船之旅",
+              "title": {
+                "title": "馬杜河遊船",
+                "icon": "fa-ship",
+                "color": "#3498db"
+              },
+              "description": "乘船穿越紅樹林及小島，遊覽斯里蘭卡生態最豐富的濕地之一。",
+              "image": "assets/img/5daysTours/23.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "私人冷氣專車",
+        "講英文的專業司機",
+        "行程所列酒店住宿，半膳",
+        "機場接送",
+        "燃油及泊車費"
+      ],
+      "excludes": [
+        "門票",
+        "午餐及飲品",
+        "個人開支"
+      ],
+      "highlights": [
+        "品納維拉大象孤兒院",
+        "佛牙寺",
+        "康提文化舞蹈表演",
+        "康提觀景台",
+        "佩勒德尼耶皇家植物園",
+        "參觀 Glenloch 茶廠"
+      ],
+      "faq": [
+        {
+          "question": "斯里蘭卡4日私人團包括甚麼？",
+          "answer": "私人交通、司機導遊、行程所列酒店的半膳住宿，以及4日行程所列的觀光景點。完整清單見包括項目。"
+        },
+        {
+          "question": "這是私人團嗎？",
+          "answer": "是。Ceylon JOJO Travels 為情侶、家庭及小團提供斯里蘭卡私人團。"
+        },
+        {
+          "question": "可以自訂行程嗎？",
+          "answer": "可以。預訂時在特別要求填寫，酒店接送、行程節奏及必去景點都可以度身安排。"
+        },
+        {
+          "question": "如何預訂及付款？",
+          "answer": "使用本頁的預訂表格。確認後先付款，可到埗付款。"
+        }
+      ]
+    },
+    "5-day-sri-lanka-tour": {
+      "id": "5-day-sri-lanka-tour",
+      "slug": "斯里蘭卡包車5日遊",
+      "title": "斯里蘭卡包車5日遊｜私人司機及酒店",
+      "description": "五日私人行程：由機場接機，途經品納維拉、明內里耶、獅子岩、康提、努沃勒埃利耶及埃拉，最後到西南海岸遊馬杜河及海龜中心。",
+      "duration": "5日",
+      "persons": "1至20人",
+      "filecode": "5-day-sri-lanka-tour",
+      "overview": "這個五日私人行程適合想兼顧文化、高地及海岸，但不想長途環島的旅客。第一日由班達拉奈克國際機場前往文化三角區，途經品納維拉大象孤兒院，再到以大量野生大象聚集聞名的明內里耶國家公園乘4x4吉普車遊覽，晚上入住獅子岩附近。\n\n第二日以文化遺產為主：登上聯合國世界遺產錫吉里耶獅子岩古堡（5世紀壁畫、鏡牆及山頂景觀），再前往康提參觀佛牙寺，晚上欣賞康提文化舞蹈表演。第三日經佩勒德尼耶皇家植物園、蘭波達瀑布及茶廠（附品茶）進入茶區，晚上入住努沃勒埃利耶。\n\n第四日抵達埃拉，遊覽九拱橋及行上小亞當峰（約1,141米，由入口一般需時30至45分鐘）。第五日前往西南海岸，參觀海龜保育中心，再乘船遊馬杜河，穿越紅樹林及小島，途經當地肉桂種植區。\n\n適合甚麼人：有大約一星期、想遊獅子岩及康提，再加高地及海岸輕鬆收尾的首次旅客。登獅子岩及小亞當峰需要基本體能；野生動物之旅及遊船以乘車乘船為主。\n\n實用資料：行程中的參考酒店包括獅子岩附近的 Fresco Water Villa（或同級）、康提的 Hotel Topaz（或同級）、Yara Nuwara Eliya（或同級）及 Oak Ray Ella Gap（或同級），一般包早餐及晚餐。請查看本頁包括及不包括項目：門票及活動費用、飲食及住宿安排分開列出。私人冷氣專車、講英文的司機、機場接送、燃油及泊車已包括在內。確認後可到埗先付款。",
+      "tourType": "環島遊",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "機場經品納維拉及明內里耶野生動物之旅前往獅子岩",
+          "activities": [
+            {
+              "type": "抵達",
+              "title": {
+                "title": "機場接機",
+                "icon": "fa-plane",
+                "color": "#2c3e50"
+              },
+              "description": "在班達拉奈克國際機場與司機導遊會合，乘私人專車前往文化三角區。"
+            },
+            {
+              "type": "野生動物體驗",
+              "title": {
+                "title": "品納維拉大象孤兒院",
+                "icon": "fa-paw",
+                "color": "#27ae60"
+              },
+              "description": "參觀品納維拉大象孤兒院，這裏收容獲救及失去父母的大象。時間配合的話，可看到大象在河中沐浴。",
+              "image": "assets/img/5daysTours/7.jpg"
+            },
+            {
+              "type": "野生動物之旅",
+              "title": {
+                "title": "明內里耶國家公園野生動物之旅",
+                "icon": "fa-leaf",
+                "color": "#8e44ad"
+              },
+              "description": "在明內里耶國家公園乘4x4吉普車遊覽，這裏以野生大象「大聚會」聞名。可尋找大象、鹿、水牛及各種雀鳥。",
+              "image": "assets/img/5daysTours/24.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "獅子岩 Fresco Water Villa",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住 Fresco Water Villa（或同級）。",
+              "image": "assets/img/5daysTours/c.jpg",
+              "extra": [
+                "包早餐及晚餐",
+                "三星半酒店"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "由錫吉里耶獅子岩到康提文化之旅",
+          "activities": [
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "錫吉里耶獅子岩古堡",
+                "icon": "fa-mountain",
+                "color": "#e74c3c"
+              },
+              "description": "登上聯合國世界遺產錫吉里耶獅子岩，這座5世紀宮殿遺址聳立平原之上。可欣賞壁畫、鏡牆及山頂全景。",
+              "image": "assets/img/5daysTours/c8dyxgodivrwf4hxzziq.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "佛牙寺",
+                "icon": "fa-place-of-worship",
+                "color": "#2980b9"
+              },
+              "description": "參觀康提佛牙寺（Sri Dalada Maligawa），在斯里蘭卡最神聖的佛教聖地之一觀看寺廟儀式及康提建築。",
+              "image": "assets/img/5daysTours/4.jpg"
+            },
+            {
+              "type": "文化體驗",
+              "title": {
+                "title": "康提文化舞蹈表演",
+                "icon": "fa-theater-masks",
+                "color": "#e74c3c"
+              },
+              "description": "晚上欣賞康提文化舞蹈表演，包括康提鼓樂、踏火及傳統服飾。",
+              "image": "assets/img/5daysTours/fifyrnqt5tvouhpgh6kk.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "康提 Hotel Topaz",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住 Hotel Topaz（或同級）。",
+              "image": "assets/img/5daysTours/25.jpg",
+              "extra": [
+                "包早餐及晚餐",
+                "四星級酒店"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "title": "由康提穿越茶區前往努沃勒埃利耶",
+          "activities": [
+            {
+              "type": "自然",
+              "title": {
+                "title": "佩勒德尼耶皇家植物園",
+                "icon": "fa-tree",
+                "color": "#16a085"
+              },
+              "description": "漫步佩勒德尼耶皇家植物園：蘭花、棕櫚大道、藥用植物及馬哈威利河畔草地。",
+              "image": "assets/img/5daysTours/26.jpg"
+            },
+            {
+              "type": "自然",
+              "title": {
+                "title": "蘭波達瀑布",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "停留蘭波達瀑布，斯里蘭卡最高的瀑布之一，四周茶園環繞，山區空氣清涼。",
+              "image": "assets/img/5daysTours/27.jpg"
+            },
+            {
+              "type": "品茶體驗",
+              "title": {
+                "title": "參觀茶廠及茶園",
+                "icon": "fa-mug-hot",
+                "color": "#8B4513"
+              },
+              "description": "參觀茶廠及茶園，了解錫蘭紅茶由茶葉到茶杯的過程，再在山上品嚐新鮮泡製的紅茶。",
+              "image": "assets/img/5daysTours/28.png"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "努沃勒埃利耶 Hotel Yara",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住 Yara Nuwara Eliya（或同級）。",
+              "image": "assets/img/5daysTours/29.jpg",
+              "extra": [
+                "包早餐及晚餐",
+                "四星級酒店"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "title": "努沃勒埃利耶到埃拉：九拱橋及小亞當峰",
+          "activities": [
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "九拱橋",
+                "icon": "fa-bridge",
+                "color": "#c0392b"
+              },
+              "description": "參觀埃拉與德莫達拉之間的九拱橋，20世紀初建成的山區鐵路工程地標。",
+              "image": "assets/img/5daysTours/5.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "小亞當峰",
+                "icon": "fa-mountain",
+                "color": "#8e44ad"
+              },
+              "description": "行上小亞當峰（約1,141米）。由入口步行一般需時30至45分鐘，可飽覽廣闊景色及山谷間的雲海。",
+              "image": "assets/img/5daysTours/9.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "Oak Ray Ella Gap 酒店",
+                "icon": "fa-hotel",
+                "color": "#27ae60"
+              },
+              "description": "入住 Oak Ray Ella Gap 酒店或同級，半膳（HB）",
+              "image": "assets/img/5daysTours/30.jpg",
+              "extra": [
+                "四星級酒店（高級）",
+                "獨立浴室"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "title": "西南海岸：海龜及馬杜河",
+          "activities": [
+            {
+              "type": "保育",
+              "title": {
+                "title": "海龜保育中心",
+                "icon": "fa-water",
+                "color": "#2980b9"
+              },
+              "description": "參觀南岸的海龜保育中心，了解孵化及海龜復康工作。",
+              "image": "assets/img/5daysTours/31.jpg"
+            },
+            {
+              "type": "遊船之旅",
+              "title": {
+                "title": "馬杜河遊船",
+                "icon": "fa-ship",
+                "color": "#3498db"
+              },
+              "description": "乘船穿越馬杜河紅樹林及小島，尋找濕地野生動物，了解河道沿岸的肉桂種植。",
+              "image": "assets/img/5daysTours/32.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "私人冷氣專車",
+        "講英文的專業司機",
+        "行程所列酒店住宿，半膳",
+        "接載及機場送機",
+        "燃油及泊車費",
+        "全程不限里數"
+      ],
+      "excludes": [
+        "門票及活動費用",
+        "飲食"
+      ],
+      "highlights": [
+        "品納維拉大象孤兒院",
+        "明內里耶國家公園吉普車之旅",
+        "登錫吉里耶獅子岩古堡",
+        "佛牙寺及康提舞蹈表演",
+        "茶區、埃拉九拱橋及小亞當峰",
+        "馬杜河遊船及海龜中心"
+      ],
+      "faq": [
+        {
+          "question": "這個5日行程包括哪個野生動物之旅？",
+          "answer": "第一日包括在明內里耶國家公園乘4x4吉普車遊覽，這裏以大量野生大象聚集聞名。門票及活動費用不包。"
+        },
+        {
+          "question": "路線包括獅子岩及埃拉嗎？",
+          "answer": "包括。第二日遊錫吉里耶獅子岩古堡及康提（佛牙寺及文化表演）。第四日到埃拉遊九拱橋及小亞當峰。"
+        },
+        {
+          "question": "是否包酒店及膳食？",
+          "answer": "包。行程所列酒店（或同級）的半膳住宿已包括在內。門票、午餐及飲品列於不包括項目。"
+        },
+        {
+          "question": "這個5日行程適合甚麼人？",
+          "answer": "有大約五日、想遊文化三角區精華、康提、茶區、埃拉，再以西南海岸收尾的旅客。行程有兩段中等難度的登山（獅子岩及小亞當峰）。"
+        },
+        {
+          "question": "如何預訂及付款？",
+          "answer": "使用本頁的預訂表格。確認後先付款，可到埗付款。"
+        }
+      ]
+    },
+    "6-day-sri-lanka-private-tour": {
+      "id": "6-day-sri-lanka-private-tour",
+      "slug": "斯里蘭卡包車6日遊",
+      "title": "斯里蘭卡包車6日遊｜私人司機及酒店",
+      "description": "難忘的斯里蘭卡6日遊：古城、聯合國世界遺產、茶園美景、刺激的野生動物之旅及輕鬆海岸體驗。",
+      "duration": "6日",
+      "persons": "1至20人",
+      "filecode": "6-day-sri-lanka-private-tour",
+      "overview": "我們為你安排在「天堂島」斯里蘭卡的夢想假期。這個6日5夜行程不但涵蓋所有著名景點，還有 Ceylon Jojo Travels 獨有的難得體驗，並安排入住斯里蘭卡優質四星級酒店，半膳。\n\n雅拉野生動物之旅、獅子岩、埃拉九拱橋、埃拉火車之旅、康提佛牙寺、蘭波達瀑布、小亞當峰、努沃勒埃利耶、加勒古堡及本托塔河遊船，只是旅程中部分主要景點。\n\n全程共遊覽斯里蘭卡10個地區的28個景點，私人專車接送。由酒店或機場接送，私人專車，講英文的司機導遊，確認後可在斯里蘭卡付款。",
+      "tourType": "環島遊",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "抵達及皮杜魯格勒岩",
+          "activities": [
+            {
+              "type": "抵達",
+              "title": {
+                "title": "抵達",
+                "icon": "fa-plane",
+                "color": "#2c3e50"
+              }
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "皮杜魯格勒岩",
+                "icon": "fa-hiking",
+                "color": "#f39c12"
+              },
+              "description": "輕鬆行上皮杜魯格勒岩，欣賞美景。",
+              "image": "assets/img/5daysTours/c8dyxgodivrwf4hxzziq.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "Fresco Water Villa",
+                "icon": "fa-hotel",
+                "color": "#27ae60"
+              },
+              "description": "入住 Hotel Fresco Water Villa 或同級酒店，半膳（HB）",
+              "image": "assets/img/7dayschange/f4yqlbw3bjsz3szp3hbq.jpg",
+              "extra": [
+                "四星級酒店（高級）",
+                "獨立浴室",
+                "晚餐"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "獅子岩及丹布勒",
+          "activities": [
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "錫吉里耶獅子岩",
+                "icon": "fa-mountain",
+                "color": "#e74c3c"
+              },
+              "description": "第二日首先參觀聯合國世界遺產錫吉里耶獅子岩古堡。",
+              "image": "assets/img/7dayschange/ihyw8fdom33yg8zqkmfi.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "希里瓦敦納村及湖泊探險",
+                "icon": "fa-leaf",
+                "color": "#8e44ad"
+              },
+              "description": "體驗傳統斯里蘭卡鄉村生活！參觀希里瓦敦納小村，感受鄉村悠閒的生活節奏。",
+              "image": "assets/img/5daysTours/36.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "丹布勒石窟寺",
+                "icon": "fa-place-of-worship",
+                "color": "#2980b9"
+              },
+              "description": "在希里瓦敦納村休息過後，前往丹布勒皇家石窟寺，這個朝聖聖地已有22個世紀歷史。",
+              "image": "assets/img/7dayschange/d2ap1r8hoijw6wsm5xgy.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "丹布勒經濟中心",
+                "icon": "fa-shopping-basket",
+                "color": "#16a085"
+              },
+              "description": "在丹布勒市場品嚐新鮮水果及蔬菜。",
+              "image": "assets/img/7dayschange/v54wmh9aukt4toblznpu.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "Fresco Water Villa",
+                "icon": "fa-hotel",
+                "color": "#27ae60"
+              },
+              "description": "入住酒店，半膳",
+              "image": "assets/img/7dayschange/f4yqlbw3bjsz3szp3hbq.jpg",
+              "extra": [
+                "早餐",
+                "晚餐"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "title": "康提市區遊",
+          "activities": [
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "佛牙寺",
+                "icon": "fa-place-of-worship",
+                "color": "#2980b9"
+              },
+              "description": "最後參觀供奉佛陀牙舍利的佛牙寺，全球佛教界最神聖的聖地之一！",
+              "image": "assets/img/7dayschange/f3pqyx8y4gpwmqhzleh0.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "康提湖會所文化舞蹈表演",
+                "icon": "fa-theater-masks",
+                "color": "#8e44ad"
+              },
+              "description": "康提湖會所文化舞蹈表演精彩展現斯里蘭卡藝術、舞蹈及文化遺產，是到訪歷史古城康提必看的節目。",
+              "image": "assets/img/7dayschange/upxn0ge9htdg20ycpgp6.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "Sri Muthumariamman 印度廟",
+                "icon": "fa-place-of-worship",
+                "color": "#2980b9"
+              },
+              "description": "Sri Muthumariamman 印度廟是斯里蘭卡多年來多元文化共融的最佳例證之一。",
+              "image": "assets/img/7dayschange/gt14exwu7ogp3rz9aun9.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "納蘭達寺",
+                "icon": "fa-landmark",
+                "color": "#16a085"
+              },
+              "description": "位於馬特萊附近一座古老而神秘的建築，融合印度教及佛教建築風格，令研究人員大惑不解。相信至少已有一千年歷史",
+              "image": "assets/img/7dayschange/u9901tv9mcxlz9rd9mgw.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "Hotel Topaz",
+                "icon": "fa-hotel",
+                "color": "#27ae60"
+              },
+              "description": "入住 Hotel Topaz 或同級，半膳（HB）",
+              "image": "assets/img/7dayschange/sxapeujg7mpergbd5nic.jpg",
+              "extra": [
+                "四星級酒店（高級）",
+                "獨立浴室"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "title": "經埃拉前往努沃勒埃利耶",
+          "activities": [
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "皇家植物園",
+                "icon": "fa-leaf",
+                "color": "#2ecc71"
+              },
+              "description": "植物園展示超過4,000種植物，被譽為亞洲最出色的植物園之一。",
+              "image": "assets/img/7dayschange/asojmlldivxq8vforwxt.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "安布盧瓦瓦塔",
+                "icon": "fa-mountain",
+                "color": "#e67e22"
+              },
+              "description": "接著輕鬆登山，360度飽覽康提周邊群山、森林、河流及城鎮！",
+              "image": "assets/img/7dayschange/w3a48osbcocecoaaq9hd.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "Bluefield 茶廠",
+                "icon": "fa-coffee",
+                "color": "#8e44ad"
+              },
+              "description": "努沃勒埃利耶是茶鄉，有不少茶廠、茶館及茶園。Bluefield 茶廠是斯里蘭卡最受歡迎的茶廠之一。",
+              "image": "assets/img/7dayschange/tijr5ztiozgdesbxotm4.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "蘭波達瀑布觀景點",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "蘭波達瀑布位於康提區的普斯塞拉瓦。一帶以高地、山脊、平原、溪流及山巒構成的壯麗景觀聞名。",
+              "image": "assets/img/7dayschange/ovdxsgglrdreodbe1tmv.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "九拱橋",
+                "icon": "fa-bridge",
+                "color": "#c0392b"
+              },
+              "description": "雄偉的九拱橋正是原因之一。位於埃拉與德莫達拉站之間的九拱橋，是20世紀初的工程奇蹟。",
+              "image": "assets/img/7dayschange/yka3mpx2nahiftrb0lpu.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "小亞當峰",
+                "icon": "fa-mountain",
+                "color": "#8e44ad"
+              },
+              "description": "山高1,141米，由入口步行約需30至45分鐘。山頂景色壯觀，360度全景配上翻滾雲海，令人難忘。",
+              "image": "assets/img/7dayschange/e7sgetzhdjoahy2h9wgh.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "Oak Ray Ella Gap 酒店",
+                "icon": "fa-hotel",
+                "color": "#27ae60"
+              },
+              "description": "入住 Oak Ray Ella Gap 酒店或同級，半膳（HB）",
+              "image": "assets/img/7dayschange/nhm6ktdm7nimqwwrgtbm.jpg",
+              "extra": [
+                "四星級酒店（高級）",
+                "獨立浴室"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "title": "雅拉國家公園及拉瓦納瀑布",
+          "activities": [
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "拉瓦納瀑布",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "拉瓦納瀑布充滿神話傳說。相傳史詩《羅摩衍那》中的魔王拉瓦納擄走悉多後，把她藏在瀑布後面的山洞",
+              "image": "assets/img/7dayschange/zauxzn86ulp9ddnrzlvw.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "雅拉國家公園",
+                "icon": "fa-paw",
+                "color": "#2ecc71"
+              },
+              "description": "雅拉國家公園有44種哺乳類動物及215種雀鳥，是全球花豹密度最高的地方之一",
+              "image": "assets/img/7dayschange/u1iadnsusjf2h8zdhma5.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "Grand Tamarind Lake 酒店",
+                "icon": "fa-hotel",
+                "color": "#27ae60"
+              },
+              "description": "入住 Grand Tamarind Lake 酒店或同級，半膳（HB）",
+              "image": "assets/img/7dayschange/ipbxv6o0ovr2tfbc6pge.jpg",
+              "extra": [
+                "五星級酒店（豪華）",
+                "獨立浴室"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "title": "美瑞沙及離境",
+          "activities": [
+            {
+              "type": "保育",
+              "title": {
+                "title": "海龜保育中心",
+                "icon": "fa-water",
+                "color": "#2980b9"
+              },
+              "description": "參觀南岸的海龜保育中心，了解海洋生物保護、孵化計劃及復康工作。",
+              "image": "assets/img/5daysTours/31.jpg"
+            },
+            {
+              "type": "遊船之旅",
+              "title": {
+                "title": "馬杜河遊船",
+                "icon": "fa-ship",
+                "color": "#3498db"
+              },
+              "description": "乘船穿越馬杜河的紅樹林及小島，認識當地肉桂種植及多樣的濕地野生動物。",
+              "image": "assets/img/5daysTours/32.jpg"
+            },
+            {
+              "type": "離境",
+              "title": {
+                "title": "送機",
+                "icon": "fa-plane",
+                "color": "#2c3e50"
+              }
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "私人冷氣專車",
+        "講英文的專業司機",
+        "行程所列酒店住宿，半膳",
+        "接載及機場送機",
+        "燃油及泊車費",
+        "全程不限里數"
+      ],
+      "excludes": [
+        "門票及活動費用",
+        "飲食"
+      ],
+      "highlights": [
+        "抵達",
+        "皮杜魯格勒岩",
+        "錫吉里耶獅子岩",
+        "希里瓦敦納村及湖泊探險",
+        "丹布勒石窟寺",
+        "丹布勒經濟中心"
+      ],
+      "faq": [
+        {
+          "question": "斯里蘭卡6日私人團包括甚麼？",
+          "answer": "私人交通、司機導遊、行程所列酒店的半膳住宿，以及6日行程所列的觀光景點。完整清單見包括項目。"
+        },
+        {
+          "question": "這是私人團嗎？",
+          "answer": "是。Ceylon JOJO Travels 為情侶、家庭及小團提供斯里蘭卡私人團。"
+        },
+        {
+          "question": "可以自訂行程嗎？",
+          "answer": "可以。預訂時在特別要求填寫，酒店接送、行程節奏及必去景點都可以度身安排。"
+        },
+        {
+          "question": "如何預訂及付款？",
+          "answer": "使用本頁的預訂表格。確認後先付款，可到埗付款。"
+        }
+      ]
+    },
+    "7-day-sri-lanka-tour": {
+      "id": "7-day-sri-lanka-tour",
+      "slug": "斯里蘭卡包車7日遊",
+      "title": "斯里蘭卡包車7日遊｜私人司機、野生動物及海灘",
+      "description": "預訂斯里蘭卡7日私人包車遊：威爾帕圖野生動物之旅、阿努拉德普勒、獅子岩、康提、埃拉、加勒及南岸海灘。包四星級酒店。",
+      "duration": "7日",
+      "persons": "1至20人",
+      "filecode": "7-day-sri-lanka-tour",
+      "overview": "一次均衡的7日旅程，探索斯里蘭卡野生動物、古王國、山區美景及金色海灘。\n\n行程結合野生動物探險、聯合國世界遺產、高地風光、茶園、瀑布及輕鬆海岸體驗，包半膳住宿及私人交通。由酒店或機場接送，私人專車，講英文的司機導遊，確認後可在斯里蘭卡付款。",
+      "tourType": "環島遊",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "機場／酒店，威爾帕圖",
+          "activities": [
+            {
+              "type": "野生動物之旅",
+              "title": {
+                "title": "威爾帕圖國家公園野生動物之旅",
+                "icon": "fa-paw",
+                "color": "#27ae60"
+              },
+              "description": "乘4x4吉普車遊覽斯里蘭卡最大的國家公園，全程5小時。可尋找花豹、懶熊、大象、鹿、鱷魚及各種雀鳥。",
+              "image": "assets/img/5daysTours/37.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "威爾帕圖 Thimbiri Wewa 度假村",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住 Thimbiri Wewa Resort Wilpattu（或同級），半膳。",
+              "image": "assets/img/5daysTours/38.jpg",
+              "extra": [
+                "包晚餐",
+                "星級酒店"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "威爾帕圖、阿努拉德普勒、獅子岩",
+          "activities": [
+            {
+              "type": "宗教聖地",
+              "title": {
+                "title": "聖菩提樹寺",
+                "icon": "fa-place-of-worship",
+                "color": "#8e44ad"
+              },
+              "description": "參觀阿努拉德普勒神聖的聖菩提樹。",
+              "image": "assets/img/5daysTours/39.jpg"
+            },
+            {
+              "type": "歷史古蹟",
+              "title": {
+                "title": "盧旺韋利大佛塔",
+                "icon": "fa-landmark",
+                "color": "#e67e22"
+              },
+              "description": "遊覽斯里蘭卡最神聖的佛教古蹟之一。",
+              "image": "assets/img/5daysTours/40.jpg"
+            },
+            {
+              "type": "風景登山",
+              "title": {
+                "title": "皮杜魯格勒岩日落",
+                "icon": "fa-mountain",
+                "color": "#e74c3c"
+              },
+              "description": "登上皮杜魯格勒岩欣賞壯麗日落。",
+              "image": "assets/img/5daysTours/41.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "獅子岩 Fresco Water Villa",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住 Fresco Water Villa（或同級）。",
+              "image": "assets/img/5daysTours/c.jpg",
+              "extra": [
+                "包早餐及晚餐",
+                "三星半酒店"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "title": "獅子岩文化三角區",
+          "activities": [
+            {
+              "type": "世界遺產",
+              "title": {
+                "title": "錫吉里耶獅子岩古堡",
+                "icon": "fa-mountain",
+                "color": "#c0392b"
+              },
+              "description": "登上聯合國世界遺產錫吉里耶獅子岩古堡。",
+              "image": "assets/img/5daysTours/42.jpg"
+            },
+            {
+              "type": "鄉村體驗",
+              "title": {
+                "title": "希里瓦敦納鄉村遊",
+                "icon": "fa-leaf",
+                "color": "#27ae60"
+              },
+              "description": "體驗地道的斯里蘭卡鄉村生活。",
+              "image": "assets/img/5daysTours/34.jpg"
+            },
+            {
+              "type": "野生動物之旅",
+              "title": {
+                "title": "明內里耶野生動物之旅",
+                "icon": "fa-paw",
+                "color": "#2ecc71"
+              },
+              "description": "乘4x4吉普車遊覽以大象聚集聞名的國家公園。",
+              "image": "assets/img/5daysTours/24.jpg"
+            },
+            {
+              "type": "身心保健",
+              "title": {
+                "title": "阿育吠陀按摩",
+                "icon": "fa-spa",
+                "color": "#9b59b6"
+              },
+              "description": "享受傳統草本精油按摩，放鬆身心。",
+              "image": "assets/img/5daysTours/43.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "獅子岩 Fresco Water Villa",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住 Fresco Water Villa（或同級）。",
+              "image": "assets/img/5daysTours/c.jpg",
+              "extra": [
+                "包早餐及晚餐",
+                "三星半酒店"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "title": "獅子岩、康提",
+          "activities": [
+            {
+              "type": "文化景點",
+              "title": {
+                "title": "馬特萊香料園",
+                "icon": "fa-seedling",
+                "color": "#32CD32"
+              },
+              "description": "認識斯里蘭卡著名的香料及草藥。",
+              "image": "assets/img/5daysTours/44.jpg"
+            },
+            {
+              "type": "世界遺產",
+              "title": {
+                "title": "佛牙寺",
+                "icon": "fa-place-of-worship",
+                "color": "#2980b9"
+              },
+              "description": "參觀康提的斯里蘭卡最神聖佛寺。",
+              "image": "assets/img/5daysTours/14.jpg"
+            },
+            {
+              "type": "文化表演",
+              "title": {
+                "title": "康提文化舞蹈表演",
+                "icon": "fa-theater-masks",
+                "color": "#e74c3c"
+              },
+              "description": "欣賞傳統康提舞蹈表演。",
+              "image": "assets/img/5daysTours/fifyrnqt5tvouhpgh6kk.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "康提 Hotel Topaz",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住 Hotel Topaz（或同級）。",
+              "image": "assets/img/5daysTours/25.jpg",
+              "extra": [
+                "包早餐及晚餐",
+                "四星級酒店"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "title": "康提、努沃勒埃利耶、埃拉",
+          "activities": [
+            {
+              "type": "品茶體驗",
+              "title": {
+                "title": "Blue Field 茶廠",
+                "icon": "fa-mug-hot",
+                "color": "#8B4513"
+              },
+              "description": "了解馳名世界的錫蘭紅茶如何製成。",
+              "image": "assets/img/5daysTours/28.png"
+            },
+            {
+              "type": "自然",
+              "title": {
+                "title": "蘭波達瀑布",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "參觀斯里蘭卡最高的瀑布之一。",
+              "image": "assets/img/5daysTours/13.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "小亞當峰",
+                "icon": "fa-mountain",
+                "color": "#8e44ad"
+              },
+              "description": "山高1,141米，由入口步行約需30至45分鐘。山頂景色壯觀，360度全景配上翻滾雲海，令人難忘。",
+              "image": "assets/img/7dayschange/e7sgetzhdjoahy2h9wgh.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "Oak Ray Ella Gap 酒店",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住埃拉。",
+              "image": "assets/img/5daysTours/xowpqo2nib4z21zdldhp.jpg",
+              "extra": [
+                "包早餐及晚餐",
+                "四星級酒店"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "title": "埃拉、希卡杜瓦",
+          "activities": [
+            {
+              "type": "地標",
+              "title": {
+                "title": "九拱橋",
+                "icon": "fa-bridge",
+                "color": "#A9A9A9"
+              },
+              "description": "參觀著名的殖民時期鐵路橋。",
+              "image": "assets/img/5daysTours/3.jpeg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "拉瓦納瀑布",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "拉瓦納瀑布充滿神話傳說。相傳史詩《羅摩衍那》中的魔王拉瓦納擄走悉多後，把她藏在瀑布後面的山洞",
+              "image": "assets/img/7dayschange/zauxzn86ulp9ddnrzlvw.jpg"
+            },
+            {
+              "type": "野生動物",
+              "title": {
+                "title": "大象中途之家",
+                "icon": "fa-elephant",
+                "color": "#2ecc71"
+              },
+              "description": "觀看獲救的小象。",
+              "image": "assets/img/5daysTours/7.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "美瑞沙 Somerset 酒店",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住美瑞沙 Somerset 酒店或同級，半膳（HB）",
+              "image": "assets/img/5daysTours/35.jpg",
+              "extra": [
+                "四星級酒店（高級）",
+                "早餐",
+                "獨立浴室",
+                "晚餐"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "title": "水上活動及離境",
+          "activities": [
+            {
+              "type": "野生動物保育",
+              "title": {
+                "title": "參觀科加拉海龜孵化場",
+                "icon": "fa-water",
+                "color": "#27ae60"
+              },
+              "description": "參觀科加拉海龜孵化及保育中心，這裏保護及照顧瀕危海龜。了解斯里蘭卡的海洋保育工作，在孵化池觀看小海龜，並了解獲救海龜如何放回印度洋。",
+              "image": "assets/img/5daysTours/31.jpg"
+            },
+            {
+              "type": "遊船之旅",
+              "title": {
+                "title": "馬杜河遊船",
+                "icon": "fa-ship",
+                "color": "#16a085"
+              },
+              "description": "乘船穿越馬杜河的紅樹林及小島，參觀傳統肉桂園，探索斯里蘭卡最美的濕地生態之一。",
+              "image": "assets/img/5daysTours/32.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "私人冷氣專車",
+        "講英文的專業司機",
+        "行程所列酒店住宿，半膳",
+        "司機住宿及膳食",
+        "接送服務",
+        "燃油及泊車費",
+        "24小時服務",
+        "環島遊全程不限里數"
+      ],
+      "excludes": [
+        "飲食",
+        "門票及活動費用"
+      ],
+      "highlights": [
+        "威爾帕圖國家公園野生動物之旅",
+        "聖菩提樹寺",
+        "盧旺韋利大佛塔",
+        "皮杜魯格勒岩日落",
+        "錫吉里耶獅子岩古堡",
+        "希里瓦敦納鄉村遊"
+      ],
+      "faq": [
+        {
+          "question": "這個斯里蘭卡7日遊包括甚麼？",
+          "answer": "私人冷氣專車、司機導遊、行程所列酒店的半膳住宿，以及7日行程所列的觀光景點。完整清單見包括項目。"
+        },
+        {
+          "question": "這是私人團嗎？",
+          "answer": "是。Ceylon JOJO Travels 為情侶、家庭及小團提供斯里蘭卡私人團。"
+        },
+        {
+          "question": "可以自訂行程嗎？",
+          "answer": "可以。預訂時在特別要求填寫，酒店接送、行程節奏及必去景點都可以度身安排。"
+        },
+        {
+          "question": "如何預訂及付款？",
+          "answer": "使用本頁的預訂表格。確認後先付款，可到埗付款。"
+        }
+      ]
+    },
+    "8-day-sri-lanka-private-tour": {
+      "id": "8-day-sri-lanka-private-tour",
+      "slug": "斯里蘭卡包車8日遊",
+      "title": "斯里蘭卡包車8日遊｜私人司機、野生動物及海灘",
+      "description": "難忘的斯里蘭卡8日私人團，涵蓋威爾帕圖野生動物之旅、阿努拉德普勒、獅子岩、康提、埃拉探險及南岸海灘休閒。",
+      "duration": "8日",
+      "persons": "1至20人",
+      "filecode": "8-day-sri-lanka-private-tour",
+      "overview": "一次均衡的8日旅程，探索斯里蘭卡野生動物、古王國、山區美景及金色海灘。\n\n行程結合野生動物探險、聯合國世界遺產、高地風光、茶園、瀑布及輕鬆海岸體驗，包半膳住宿及私人交通。由酒店或機場接送，私人專車，講英文的司機導遊，確認後可在斯里蘭卡付款。",
+      "tourType": "環島遊",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "機場／酒店，威爾帕圖",
+          "activities": [
+            {
+              "type": "野生動物之旅",
+              "title": {
+                "title": "威爾帕圖國家公園野生動物之旅",
+                "icon": "fa-paw",
+                "color": "#27ae60"
+              },
+              "description": "乘4x4吉普車遊覽斯里蘭卡最大的國家公園，全程5小時。可尋找花豹、懶熊、大象、鹿、鱷魚及各種雀鳥。",
+              "image": "assets/img/5daysTours/37.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "威爾帕圖 Thimbiri Wewa 度假村",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住 Thimbiri Wewa Resort Wilpattu（或同級），半膳。",
+              "image": "assets/img/5daysTours/38.jpg",
+              "extra": [
+                "包晚餐",
+                "星級酒店"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "威爾帕圖、阿努拉德普勒、獅子岩",
+          "activities": [
+            {
+              "type": "宗教聖地",
+              "title": {
+                "title": "聖菩提樹寺",
+                "icon": "fa-place-of-worship",
+                "color": "#8e44ad"
+              },
+              "description": "參觀阿努拉德普勒神聖的聖菩提樹。",
+              "image": "assets/img/5daysTours/39.jpg"
+            },
+            {
+              "type": "歷史古蹟",
+              "title": {
+                "title": "盧旺韋利大佛塔",
+                "icon": "fa-landmark",
+                "color": "#e67e22"
+              },
+              "description": "遊覽斯里蘭卡最神聖的佛教古蹟之一。",
+              "image": "assets/img/5daysTours/40.jpg"
+            },
+            {
+              "type": "風景登山",
+              "title": {
+                "title": "皮杜魯格勒岩日落",
+                "icon": "fa-mountain",
+                "color": "#e74c3c"
+              },
+              "description": "登上皮杜魯格勒岩欣賞壯麗日落。",
+              "image": "assets/img/5daysTours/41.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "獅子岩 Fresco Water Villa",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住 Fresco Water Villa（或同級）。",
+              "image": "assets/img/5daysTours/c.jpg",
+              "extra": [
+                "包早餐及晚餐",
+                "三星半酒店"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "title": "獅子岩文化三角區",
+          "activities": [
+            {
+              "type": "世界遺產",
+              "title": {
+                "title": "錫吉里耶獅子岩古堡",
+                "icon": "fa-mountain",
+                "color": "#c0392b"
+              },
+              "description": "登上聯合國世界遺產錫吉里耶獅子岩古堡。",
+              "image": "assets/img/5daysTours/42.jpg"
+            },
+            {
+              "type": "鄉村體驗",
+              "title": {
+                "title": "希里瓦敦納鄉村遊",
+                "icon": "fa-leaf",
+                "color": "#27ae60"
+              },
+              "description": "體驗地道的斯里蘭卡鄉村生活。",
+              "image": "assets/img/5daysTours/34.jpg"
+            },
+            {
+              "type": "野生動物之旅",
+              "title": {
+                "title": "明內里耶野生動物之旅",
+                "icon": "fa-paw",
+                "color": "#2ecc71"
+              },
+              "description": "乘4x4吉普車遊覽以大象聚集聞名的國家公園。",
+              "image": "assets/img/5daysTours/24.jpg"
+            },
+            {
+              "type": "身心保健",
+              "title": {
+                "title": "阿育吠陀按摩",
+                "icon": "fa-spa",
+                "color": "#9b59b6"
+              },
+              "description": "享受傳統草本精油按摩，放鬆身心。",
+              "image": "assets/img/5daysTours/43.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "獅子岩 Fresco Water Villa",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住 Fresco Water Villa（或同級）。",
+              "image": "assets/img/5daysTours/c.jpg",
+              "extra": [
+                "包早餐及晚餐",
+                "三星半酒店"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "title": "獅子岩、康提",
+          "activities": [
+            {
+              "type": "文化景點",
+              "title": {
+                "title": "馬特萊香料園",
+                "icon": "fa-seedling",
+                "color": "#32CD32"
+              },
+              "description": "認識斯里蘭卡著名的香料及草藥。",
+              "image": "assets/img/5daysTours/44.jpg"
+            },
+            {
+              "type": "世界遺產",
+              "title": {
+                "title": "佛牙寺",
+                "icon": "fa-place-of-worship",
+                "color": "#2980b9"
+              },
+              "description": "參觀康提的斯里蘭卡最神聖佛寺。",
+              "image": "assets/img/5daysTours/14.jpg"
+            },
+            {
+              "type": "文化表演",
+              "title": {
+                "title": "康提文化舞蹈表演",
+                "icon": "fa-theater-masks",
+                "color": "#e74c3c"
+              },
+              "description": "欣賞傳統康提舞蹈表演。",
+              "image": "assets/img/5daysTours/fifyrnqt5tvouhpgh6kk.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "康提 Hotel Topaz",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住 Hotel Topaz（或同級）。",
+              "image": "assets/img/5daysTours/25.jpg",
+              "extra": [
+                "包早餐及晚餐",
+                "四星級酒店"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "title": "康提、努沃勒埃利耶、埃拉",
+          "activities": [
+            {
+              "type": "品茶體驗",
+              "title": {
+                "title": "Blue Field 茶廠",
+                "icon": "fa-mug-hot",
+                "color": "#8B4513"
+              },
+              "description": "了解馳名世界的錫蘭紅茶如何製成。",
+              "image": "assets/img/5daysTours/28.png"
+            },
+            {
+              "type": "自然",
+              "title": {
+                "title": "蘭波達瀑布",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "參觀斯里蘭卡最高的瀑布之一。",
+              "image": "assets/img/5daysTours/13.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "Oak Ray Ella Gap 酒店",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住埃拉。",
+              "image": "assets/img/5daysTours/xowpqo2nib4z21zdldhp.jpg",
+              "extra": [
+                "包早餐及晚餐",
+                "四星級酒店"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "title": "埃拉、希卡杜瓦",
+          "activities": [
+            {
+              "type": "地標",
+              "title": {
+                "title": "九拱橋",
+                "icon": "fa-bridge",
+                "color": "#A9A9A9"
+              },
+              "description": "參觀著名的殖民時期鐵路橋。",
+              "image": "assets/img/5daysTours/3.jpeg"
+            },
+            {
+              "type": "野生動物",
+              "title": {
+                "title": "大象中途之家",
+                "icon": "fa-elephant",
+                "color": "#2ecc71"
+              },
+              "description": "觀看獲救的小象。",
+              "image": "assets/img/5daysTours/7.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "美瑞沙 Somerset 酒店",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住美瑞沙 Somerset 酒店或同級，半膳（HB）",
+              "image": "assets/img/5daysTours/35.jpg",
+              "extra": [
+                "四星級酒店（高級）",
+                "早餐",
+                "獨立浴室",
+                "晚餐"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "title": "希卡杜瓦海灘",
+          "activities": [
+            {
+              "type": "海灘休閒",
+              "title": {
+                "title": "希卡杜瓦海灘",
+                "icon": "fa-umbrella-beach",
+                "color": "#f1c40f"
+              },
+              "description": "在金色沙灘放鬆，暢泳印度洋。",
+              "image": "assets/img/5daysTours/45.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "美瑞沙 Somerset 酒店",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住美瑞沙 Somerset 酒店或同級，半膳（HB）",
+              "image": "assets/img/5daysTours/35.jpg",
+              "extra": [
+                "四星級酒店（高級）",
+                "早餐",
+                "獨立浴室",
+                "晚餐"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 8,
+          "title": "水上活動及離境",
+          "activities": [
+            {
+              "type": "野生動物保育",
+              "title": {
+                "title": "參觀科加拉海龜孵化場",
+                "icon": "fa-water",
+                "color": "#27ae60"
+              },
+              "description": "參觀科加拉海龜孵化及保育中心，這裏保護及照顧瀕危海龜。了解斯里蘭卡的海洋保育工作，在孵化池觀看小海龜，並了解獲救海龜如何放回印度洋。",
+              "image": "assets/img/5daysTours/31.jpg"
+            },
+            {
+              "type": "遊船之旅",
+              "title": {
+                "title": "馬杜河遊船",
+                "icon": "fa-ship",
+                "color": "#16a085"
+              },
+              "description": "乘船穿越馬杜河的紅樹林及小島，參觀傳統肉桂園，探索斯里蘭卡最美的濕地生態之一。",
+              "image": "assets/img/5daysTours/32.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "私人冷氣專車",
+        "講英文的專業司機",
+        "行程所列酒店住宿，半膳",
+        "燃油及泊車費",
+        "機場接送"
+      ],
+      "excludes": [
+        "門票及活動費用",
+        "午餐及飲品",
+        "個人開支"
+      ],
+      "highlights": [
+        "威爾帕圖國家公園野生動物之旅",
+        "聖菩提樹寺",
+        "盧旺韋利大佛塔",
+        "皮杜魯格勒岩日落",
+        "錫吉里耶獅子岩古堡",
+        "希里瓦敦納鄉村遊"
+      ],
+      "faq": [
+        {
+          "question": "斯里蘭卡8日私人團包括甚麼？",
+          "answer": "私人交通、司機導遊、行程所列酒店的半膳住宿，以及8日行程所列的觀光景點。完整清單見包括項目。"
+        },
+        {
+          "question": "這是私人團嗎？",
+          "answer": "是。Ceylon JOJO Travels 為情侶、家庭及小團提供斯里蘭卡私人團。"
+        },
+        {
+          "question": "可以自訂行程嗎？",
+          "answer": "可以。預訂時在特別要求填寫，酒店接送、行程節奏及必去景點都可以度身安排。"
+        },
+        {
+          "question": "如何預訂及付款？",
+          "answer": "使用本頁的預訂表格。確認後先付款，可到埗付款。"
+        }
+      ]
+    },
+    "10-day-sri-lanka-tour": {
+      "id": "10-day-sri-lanka-tour",
+      "slug": "斯里蘭卡包車10日遊",
+      "title": "斯里蘭卡包車10日遊｜私人司機環島遊",
+      "description": "斯里蘭卡10日私人環島遊：威爾帕圖野生動物之旅、阿努拉德普勒、獅子岩及皮杜魯格勒岩、康提、茶區、埃拉、南岸海灘，最後遊科倫坡再離境。",
+      "duration": "10日",
+      "persons": "1至20人",
+      "filecode": "10-day-sri-lanka-tour",
+      "overview": "十日時間足以由北部野生動物區出發，遊覽文化三角區、高地，並在南岸住幾晚，最後到科倫坡。第一日主要是在斯里蘭卡最大的威爾帕圖國家公園乘4x4吉普車遊覽5小時，有機會見到花豹、懶熊、大象、鹿、鱷魚及各種雀鳥，晚上入住威爾帕圖附近，半膳。\n\n第二日遊覽阿努拉德普勒的聖菩提樹及盧旺韋利大佛塔，再到獅子岩附近的皮杜魯格勒岩看日落。第三日留在文化三角區：錫吉里耶獅子岩古堡、希里瓦敦納鄉村體驗、明內里耶吉普車之旅及阿育吠陀按摩，晚上再住獅子岩附近。第四日經馬特萊香料園前往康提，參觀佛牙寺及欣賞康提舞蹈表演。\n\n第五日穿越茶區（Blue Field 茶廠及蘭波達瀑布）前往埃拉。第六日遊九拱橋及大象中途之家，再前往南岸。第七及第八日在希卡杜瓦享受海灘時光，半膳住宿列為美瑞沙 Somerset 酒店（或同級）。第九日參觀佩勒利亞海嘯紀念館、科加拉海龜孵化場及馬杜河遊船，並了解肉桂種植，晚上入住 Kamili Beach Resort（或同級）。第十日科倫坡觀光，包括獨立紀念堂、甘格拉瑪寺、加勒菲斯綠地、貝塔市場及紅清真寺，之後離境。\n\n適合甚麼人：想一次私人預訂就包齊野生動物之旅、古城、高地及真正海灘假期的旅客。威爾帕圖及明內里耶以吉普車遊覽；獅子岩及皮杜魯格勒岩需要體能登山。\n\n實用資料：包括項目有私人冷氣專車、講英文的專業司機、半膳住宿（7晚）、燃油、泊車及機場接送。不包括門票及活動費用、午餐及飲品，以及個人開支。確認後可到埗先付款。",
+      "tourType": "環島遊",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "機場／酒店出發及威爾帕圖野生動物之旅",
+          "activities": [
+            {
+              "type": "野生動物之旅",
+              "title": {
+                "title": "威爾帕圖國家公園野生動物之旅",
+                "icon": "fa-paw",
+                "color": "#27ae60"
+              },
+              "description": "乘4x4吉普車遊覽斯里蘭卡最大的國家公園，全程5小時。尋找花豹、懶熊、大象、鹿、鱷魚及各種雀鳥。",
+              "image": "assets/img/5daysTours/37.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "威爾帕圖 Thimbiri Wewa 度假村",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住 Thimbiri Wewa Resort Wilpattu（或同級），半膳。",
+              "image": "assets/img/5daysTours/38.jpg",
+              "extra": [
+                "包晚餐",
+                "星級酒店"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "由阿努拉德普勒聖地經皮杜魯格勒岩前往獅子岩",
+          "activities": [
+            {
+              "type": "宗教聖地",
+              "title": {
+                "title": "聖菩提樹寺",
+                "icon": "fa-place-of-worship",
+                "color": "#8e44ad"
+              },
+              "description": "參觀阿努拉德普勒神聖的聖菩提樹。",
+              "image": "assets/img/5daysTours/39.jpg"
+            },
+            {
+              "type": "歷史古蹟",
+              "title": {
+                "title": "盧旺韋利大佛塔",
+                "icon": "fa-landmark",
+                "color": "#e67e22"
+              },
+              "description": "遊覽盧旺韋利大佛塔，斯里蘭卡最神聖的佛教古蹟之一。",
+              "image": "assets/img/5daysTours/40.jpg"
+            },
+            {
+              "type": "風景登山",
+              "title": {
+                "title": "皮杜魯格勒岩日落",
+                "icon": "fa-mountain",
+                "color": "#e74c3c"
+              },
+              "description": "登上皮杜魯格勒岩，遙望獅子岩看日落。",
+              "image": "assets/img/5daysTours/41.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "獅子岩 Fresco Water Villa",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住 Fresco Water Villa（或同級）。",
+              "image": "assets/img/5daysTours/c.jpg",
+              "extra": [
+                "包早餐及晚餐",
+                "四星級酒店"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "title": "獅子岩、鄉村遊、明內里耶及阿育吠陀",
+          "activities": [
+            {
+              "type": "世界遺產",
+              "title": {
+                "title": "錫吉里耶獅子岩古堡",
+                "icon": "fa-mountain",
+                "color": "#c0392b"
+              },
+              "description": "登上聯合國世界遺產錫吉里耶獅子岩古堡。",
+              "image": "assets/img/5daysTours/42.jpg"
+            },
+            {
+              "type": "鄉村體驗",
+              "title": {
+                "title": "希里瓦敦納鄉村遊",
+                "icon": "fa-leaf",
+                "color": "#27ae60"
+              },
+              "description": "在希里瓦敦納體驗斯里蘭卡鄉村生活。",
+              "image": "assets/img/5daysTours/36.jpg"
+            },
+            {
+              "type": "野生動物之旅",
+              "title": {
+                "title": "明內里耶野生動物之旅",
+                "icon": "fa-paw",
+                "color": "#2ecc71"
+              },
+              "description": "參加明內里耶4x4吉普車之旅，這裏以大象聚集聞名。",
+              "image": "assets/img/5daysTours/37.jpg"
+            },
+            {
+              "type": "身心保健",
+              "title": {
+                "title": "阿育吠陀按摩",
+                "icon": "fa-spa",
+                "color": "#9b59b6"
+              },
+              "description": "享受傳統草本精油阿育吠陀按摩，放鬆身心。",
+              "image": "assets/img/5daysTours/43.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "獅子岩 Fresco Water Villa",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住 Fresco Water Villa（或同級）。",
+              "image": "assets/img/5daysTours/c.jpg",
+              "extra": [
+                "包早餐及晚餐",
+                "四星級酒店"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "title": "由香料園到康提：佛牙寺及舞蹈表演",
+          "activities": [
+            {
+              "type": "文化景點",
+              "title": {
+                "title": "馬特萊香料園",
+                "icon": "fa-seedling",
+                "color": "#32CD32"
+              },
+              "description": "漫步馬特萊香料園，認識斯里蘭卡香料及草藥。",
+              "image": "assets/img/5daysTours/44.jpg"
+            },
+            {
+              "type": "世界遺產",
+              "title": {
+                "title": "佛牙寺",
+                "icon": "fa-place-of-worship",
+                "color": "#2980b9"
+              },
+              "description": "參觀康提佛牙寺。",
+              "image": "assets/img/5daysTours/14.jpg"
+            },
+            {
+              "type": "文化表演",
+              "title": {
+                "title": "康提文化舞蹈表演",
+                "icon": "fa-theater-masks",
+                "color": "#e74c3c"
+              },
+              "description": "晚上欣賞傳統康提舞蹈表演。",
+              "image": "assets/img/5daysTours/fifyrnqt5tvouhpgh6kk.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "康提 Hotel Topaz",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住康提 Hotel Topaz（或同級），半膳。",
+              "image": "assets/img/5daysTours/25.jpg",
+              "extra": [
+                "四星級酒店（高級）",
+                "獨立浴室",
+                "早餐",
+                "包晚餐"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "title": "穿越茶區前往埃拉",
+          "activities": [
+            {
+              "type": "品茶體驗",
+              "title": {
+                "title": "Blue Field 茶廠",
+                "icon": "fa-mug-hot",
+                "color": "#8B4513"
+              },
+              "description": "在 Blue Field 茶廠了解錫蘭紅茶的製作過程。",
+              "image": "assets/img/5daysTours/28.png"
+            },
+            {
+              "type": "自然",
+              "title": {
+                "title": "蘭波達瀑布",
+                "icon": "fa-water",
+                "color": "#3498db"
+              },
+              "description": "停留蘭波達瀑布，斯里蘭卡最高的瀑布之一。",
+              "image": "assets/img/5daysTours/27.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "Oak Ray Ella Gap 酒店（或同級），半膳（HB）",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住 Oak Ray Ella Gap 酒店（或同級），半膳（HB）。",
+              "image": "assets/img/5daysTours/xowpqo2nib4z21zdldhp.jpg",
+              "extra": [
+                "四星級酒店（高級）",
+                "獨立浴室",
+                "早餐",
+                "包晚餐"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "title": "由埃拉前往南岸，入住美瑞沙",
+          "activities": [
+            {
+              "type": "地標",
+              "title": {
+                "title": "九拱橋",
+                "icon": "fa-bridge",
+                "color": "#A9A9A9"
+              },
+              "description": "參觀埃拉附近殖民時期建成的九拱鐵路橋。",
+              "image": "assets/img/5daysTours/3.jpeg"
+            },
+            {
+              "type": "野生動物",
+              "title": {
+                "title": "大象中途之家",
+                "icon": "fa-elephant",
+                "color": "#2ecc71"
+              },
+              "description": "在大象中途之家觀看獲救的小象。",
+              "image": "assets/img/5daysTours/7.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "美瑞沙 Somerset 酒店",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住美瑞沙 Somerset 酒店或同級，半膳（HB）",
+              "image": "assets/img/5daysTours/35.jpg",
+              "extra": [
+                "四星級酒店（高級）",
+                "早餐",
+                "獨立浴室",
+                "晚餐"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "title": "希卡杜瓦海灘日",
+          "activities": [
+            {
+              "type": "海灘休閒",
+              "title": {
+                "title": "希卡杜瓦海灘",
+                "icon": "fa-umbrella-beach",
+                "color": "#f1c40f"
+              },
+              "description": "在希卡杜瓦海灘放鬆，暢泳印度洋。",
+              "image": "assets/img/5daysTours/45.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "美瑞沙 Somerset 酒店",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住美瑞沙 Somerset 酒店或同級，半膳（HB）",
+              "image": "assets/img/5daysTours/35.jpg",
+              "extra": [
+                "四星級酒店（高級）",
+                "早餐",
+                "獨立浴室",
+                "晚餐"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 8,
+          "title": "希卡杜瓦第二個海灘日",
+          "activities": [
+            {
+              "type": "海灘休閒",
+              "title": {
+                "title": "希卡杜瓦海灘",
+                "icon": "fa-umbrella-beach",
+                "color": "#f1c40f"
+              },
+              "description": "再一日在希卡杜瓦自由活動，暢泳休息。",
+              "image": "assets/img/5daysTours/45.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "美瑞沙 Somerset 酒店",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住美瑞沙 Somerset 酒店或同級，半膳（HB）",
+              "image": "assets/img/5daysTours/35.jpg",
+              "extra": [
+                "四星級酒店（高級）",
+                "早餐",
+                "獨立浴室",
+                "晚餐"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 9,
+          "title": "海嘯紀念館、海龜孵化場及馬杜河",
+          "activities": [
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "佩勒利亞海嘯紀念館",
+                "icon": "fa-monument",
+                "color": "#FF8C00"
+              },
+              "description": "參觀佩勒利亞海嘯紀念館，巍峨佛像矗立於2004年斯里蘭卡最嚴重海嘯災難現場附近。",
+              "image": "assets/img/7daystour/lf8xpxoe67nlur3zr3da.jpg"
+            },
+            {
+              "type": "野生動物保育",
+              "title": {
+                "title": "參觀科加拉海龜孵化場",
+                "icon": "fa-water",
+                "color": "#27ae60"
+              },
+              "description": "參觀科加拉海龜孵化及保育中心。了解海洋保育工作，參觀孵化池，看看獲救海龜如何放回印度洋。",
+              "image": "assets/img/5daysTours/31.jpg"
+            },
+            {
+              "type": "遊船之旅",
+              "title": {
+                "title": "馬杜河遊船",
+                "icon": "fa-ship",
+                "color": "#16a085"
+              },
+              "description": "乘船穿越馬杜河紅樹林及小島，途中停留傳統肉桂種植點，觀賞濕地野生動物。",
+              "image": "assets/img/5daysTours/32.jpg"
+            },
+            {
+              "type": "住宿",
+              "title": {
+                "title": "Kamili Beach Resort（或同級），半膳（HB）",
+                "icon": "fa-hotel",
+                "color": "#16a085"
+              },
+              "description": "入住 Kamili Beach Resort（或同級），半膳（HB）。",
+              "image": "assets/img/5daysTours/46.jpg",
+              "extra": [
+                "四星級酒店（高級）",
+                "獨立浴室",
+                "早餐",
+                "包晚餐"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 10,
+          "title": "科倫坡市區精華及離境",
+          "activities": [
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "獨立紀念堂",
+                "icon": "fa-landmark",
+                "color": "#A9A9A9"
+              },
+              "description": "參觀獨立廣場的獨立紀念堂及花園，為紀念斯里蘭卡獨立而建。",
+              "image": "assets/img/7daystour/fsrleaf7977wcxityzu8.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "甘格拉瑪寺",
+                "icon": "fa-landmark",
+                "color": "#FFD700"
+              },
+              "description": "參觀貝拉湖畔的甘格拉瑪寺，融合斯里蘭卡、泰國及中國建築風格。",
+              "image": "assets/img/7daystour/fn10nlk7fc0dzyawswa5.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "加勒菲斯綠地",
+                "icon": "fa-park",
+                "color": "#32CD32"
+              },
+              "description": "漫步科倫坡海濱長廊加勒菲斯綠地，欣賞海景，晚上品嚐街頭小食。",
+              "image": "assets/img/7daystour/qu0e7cjpkcfhfds1zeem.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "貝塔市場",
+                "icon": "fa-store",
+                "color": "#FF4500"
+              },
+              "description": "在科倫坡市中心熱鬧的貝塔市場選購香料、衣服及本地貨品。",
+              "image": "assets/img/7daystour/vlk48jx8ywhuzyqlvqg8.jpg"
+            },
+            {
+              "type": "導遊行程",
+              "title": {
+                "title": "紅清真寺（Jami Ul-Alfar 清真寺）",
+                "icon": "fa-mosque",
+                "color": "#FF0000"
+              },
+              "description": "欣賞貝塔區的 Jami Ul-Alfar 清真寺（紅清真寺），以紅白相間的外牆聞名。",
+              "image": "assets/img/7daystour/owzua0jhk0zazg9d8hcn.jpg"
+            }
+          ]
+        }
+      ],
+      "includes": [
+        "私人冷氣專車",
+        "講英文的專業司機",
+        "行程所列酒店住宿，半膳",
+        "燃油及泊車費",
+        "機場接送"
+      ],
+      "excludes": [
+        "門票及活動費用",
+        "午餐及飲品",
+        "個人開支"
+      ],
+      "highlights": [
+        "威爾帕圖國家公園5小時野生動物之旅",
+        "阿努拉德普勒：聖菩提樹及盧旺韋利大佛塔",
+        "獅子岩、皮杜魯格勒岩及明內里耶",
+        "康提佛牙寺及文化表演",
+        "埃拉九拱橋及茶區",
+        "希卡杜瓦海灘日、海龜、馬杜河、科倫坡"
+      ],
+      "faq": [
+        {
+          "question": "這個10日行程包括甚麼？",
+          "answer": "包括：私人冷氣專車、講英文的專業司機、行程所列酒店的半膳住宿、燃油、泊車及機場接送。不包括門票及活動費用、午餐、飲品及個人開支。"
+        },
+        {
+          "question": "威爾帕圖野生動物之旅有多長？",
+          "answer": "行程第一日有5小時的威爾帕圖國家公園4x4吉普車之旅。國家公園門票及吉普車費用列於不包括項目。"
+        },
+        {
+          "question": "海灘日在哪裏？",
+          "answer": "活動中第七及第八日列為希卡杜瓦海灘日。南岸住宿為美瑞沙 Somerset 酒店（或同級），半膳，其後一晚入住 Kamili Beach Resort（或同級）。"
+        },
+        {
+          "question": "可以調整行程嗎？",
+          "answer": "可以。預訂時在特別要求填寫酒店接送地點、行程節奏及必去景點。登山日（獅子岩、皮杜魯格勒岩）需要基本體能。"
+        },
+        {
+          "question": "如何預訂及付款？",
+          "answer": "使用本頁的預訂表格。確認後先付款，可到埗付款。"
+        }
+      ]
+    }
+  }
+}

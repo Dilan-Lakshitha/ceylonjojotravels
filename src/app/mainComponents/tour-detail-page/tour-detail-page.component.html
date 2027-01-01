@@ -222,7 +222,7 @@
         <div class="td__itinerary">
           <app-accordion-panel
             *ngFor="let day of tour.itinerary; trackBy: trackByDay"
-            [title]="t('label.day') + ' ' + day.day + ': ' + day.title"
+            [title]="t('label.dayN', { n: day.day }) + ': ' + day.title"
             [open]="!!expandedDays[day.day]"
             (toggled)="toggleDay(day.day)"
           >
@@ -350,7 +350,7 @@
   <div class="td__mobile-cta" *ngIf="!bookingSheetOpen">
     <div class="td__mobile-cta-price">
       <span class="td__mobile-cta-from">{{ t('detail.from') }}</span>
-      <span class="td__mobile-cta-amount">${{ displayPrice | number: '1.0-0' }}</span>
+      <span class="td__mobile-cta-amount">{{ '$' | priceSymbol }}{{ displayPrice | number: '1.0-0' }}</span>
       <span class="td__mobile-cta-unit">{{ t('detail.pricePerPerson') }}</span>
     </div>
     <button type="button" class="td__mobile-cta-btn" (click)="openBookingSheet()">

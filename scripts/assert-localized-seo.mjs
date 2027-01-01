@@ -83,17 +83,21 @@ function assertSeoJson() {
       if (!s) fail(`${lang} ${key} empty`);
       // Detect mojibake / non-UTF8 unlikely in JSON already parsed
       if (/\uFFFD/.test(s)) fail(`${lang} ${key} replacement char`);
+      // CJK glyphs are full-width: Google cuts them at about half the Latin length.
+      const cjk = lang === 'zh-hk' || lang === 'ja';
+      const maxTitle = cjk ? 32 : 60;
+      const [minDesc, maxDesc] = cjk ? [68, 80] : [140, 155];
       if (key.endsWith('.title')) {
-        if ((key.startsWith('home.') || key.startsWith('tour.')) && len(s) > 60) {
-          fail(`${lang} ${key} title len ${len(s)} > 60`);
+        if ((key.startsWith('home.') || key.startsWith('tour.')) && len(s) > maxTitle) {
+          fail(`${lang} ${key} title len ${len(s)} > ${maxTitle}`);
         }
         const bucket = titles.get(s) || [];
         bucket.push(`${lang}:${key}`);
         titles.set(s, bucket);
       }
       if (key.endsWith('.description') && (key.startsWith('home.') || key.startsWith('tour.'))) {
-        if (len(s) < 140 || len(s) > 155) {
-          fail(`${lang} ${key} description len ${len(s)} not in 140–155`);
+        if (len(s) < minDesc || len(s) > maxDesc) {
+          fail(`${lang} ${key} description len ${len(s)} not in ${minDesc}–${maxDesc}`);
         }
         const bucket = descs.get(s) || [];
         bucket.push(`${lang}:${key}`);
@@ -144,12 +148,15 @@ function assertSitemaps(routes) {
       }
       if (loc.includes('?')) fail(`sitemap contains query URL ${loc}`);
       for (const alt of langs) {
-        if (!xml.includes(`hreflang="${alt}"`)) {
+        if (!xml.includes(`hreflang="${maps.htmlLangFor(alt)}"`)) {
           fail(`sitemap-${lang} missing hreflang ${alt}`);
           break;
         }
       }
       if (!xml.includes('hreflang="x-default"')) fail(`sitemap-${lang} missing x-default`);
+      for (const region of ['en-GB', 'en-US', 'en-AU', 'en-NZ']) {
+        if (!xml.includes(`hreflang="${region}"`)) fail(`sitemap-${lang} missing hreflang ${region}`);
+      }
     }
   }
 
@@ -294,11 +301,14 @@ async function assertLiveHtml(routes) {
     else if (canonical !== expectedCanon) fail(`${url} canonical ${canonical} ≠ ${expectedCanon}`);
 
     for (const lang of langs) {
-      if (!new RegExp(`hreflang=["']${lang}["']`, 'i').test(html)) {
+      if (!new RegExp(`hreflang=["']${maps.htmlLangFor(lang)}["']`, 'i').test(html)) {
         fail(`${url} missing hreflang=${lang}`);
       }
     }
     if (!/hreflang=["']x-default["']/i.test(html)) fail(`${url} missing hreflang=x-default`);
+    for (const region of ['en-US', 'en-AU', 'en-NZ']) {
+      if (!new RegExp(`hreflang=["']${region}["']`).test(html)) fail(`${url} missing hreflang=${region}`);
+    }
     if (!/name=["']robots["'][^>]*content=["']index,\s*follow["']/i.test(html)) {
       fail(`${url} missing robots index,follow`);
     }

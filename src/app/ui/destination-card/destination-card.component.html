@@ -55,7 +55,7 @@
     <div class="pdc__meta" *ngIf="duration || (priceReady && displayPrice > 0)">
       <span class="pdc__duration" *ngIf="duration">{{ duration }}</span>
       <span class="pdc__price" *ngIf="priceReady && displayPrice > 0">
-        {{ fromLabel }} ${{ displayPrice | number: '1.0-0' }} {{ perPersonLabel }}
+        {{ fromLabel }} {{ '$' | priceSymbol }}{{ displayPrice | number: '1.0-0' }} {{ perPersonLabel }}
       </span>
     </div>
 

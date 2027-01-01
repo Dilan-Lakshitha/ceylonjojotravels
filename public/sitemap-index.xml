@@ -32,4 +32,12 @@
     <loc>https://ceylonjojotravels.com/sitemap-ar.xml</loc>
     <lastmod>2027-01-01</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://ceylonjojotravels.com/sitemap-zh-hk.xml</loc>
+    <lastmod>2027-01-01</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://ceylonjojotravels.com/sitemap-ja.xml</loc>
+    <lastmod>2027-01-01</lastmod>
+  </sitemap>
 </sitemapindex>

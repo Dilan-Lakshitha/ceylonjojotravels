@@ -1,3 +1,4 @@
+import { PriceSymbolPipe } from '../../i18n/price-symbol.pipe';
 import {
   ChangeDetectionStrategy,
   ChangeDetectorRef,
@@ -70,7 +71,7 @@ const SWIPE_THRESHOLD_PX = 48;
 @Component({
   selector: 'app-tour-detail-page',
   standalone: true,
-  imports: [
+  imports: [PriceSymbolPipe, 
     CommonModule,
     RouterModule,
     TranslocoModule,

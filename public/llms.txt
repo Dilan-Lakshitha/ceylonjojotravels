@@ -98,6 +98,33 @@ Ceylon JOJO Travels شركة سياحة عائلية محلية في كالوت�
 - اتصل بنا: https://ceylonjojotravels.com/ar/اتصل-بنا
 - أفضل وقت لزيارة سريلانكا: https://ceylonjojotravels.com/ar/أدلة-السفر/أفضل-وقت-لزيارة-سريلانكا
 
+### 繁體中文（香港）
+Ceylon JOJO Travels 是斯里蘭卡卡盧特勒的家族經營本地旅行社。提供私人包車一日遊（加勒、康提、埃拉、獅子岩）及2至10日連司機導遊及酒店的斯里蘭卡私人行程，適合自由行、家庭及蜜月旅客。免費機場及酒店接送，書面確認後到斯里蘭卡先付款，直接預訂比訂房網站更抵。司機講英文，經 WhatsApp +94 70 429 3585 聯絡。價錢以美元（US$）計。
+- 主頁: https://ceylonjojotravels.com/zh-hk
+- 斯里蘭卡行程: https://ceylonjojotravels.com/zh-hk/行程
+- 斯里蘭卡包車7日遊: https://ceylonjojotravels.com/zh-hk/行程/斯里蘭卡包車7日遊
+- 包車服務 / 私人司機: https://ceylonjojotravels.com/zh-hk/包車服務
+- 聯絡我們: https://ceylonjojotravels.com/zh-hk/聯絡我們
+- 斯里蘭卡最佳旅遊季節: https://ceylonjojotravels.com/zh-hk/旅遊指南/斯里蘭卡最佳旅遊季節
+
+### 日本語
+Ceylon JOJO Travels はスリランカ・カルタラの家族経営の現地旅行会社です。貸切の日帰りツアー（ゴール、キャンディ、エッラ、シーギリヤ）と、ドライバーガイド・ホテル付きの2〜10日間のスリランカ貸切周遊ツアーを催行しています。個人旅行、ご家族、新婚旅行に。空港・ホテル送迎無料、書面での確定後にスリランカで後払い、予約サイトより直接予約がお得です。ドライバーは英語を話します。WhatsApp +94 70 429 3585。料金は米ドル（US$）表示です。
+- ホーム: https://ceylonjojotravels.com/ja
+- スリランカツアー: https://ceylonjojotravels.com/ja/ツアー
+- スリランカ7日間ツアー: https://ceylonjojotravels.com/ja/ツアー/スリランカ7日間ツアー
+- サービス / 専属ドライバー: https://ceylonjojotravels.com/ja/サービス
+- お問い合わせ: https://ceylonjojotravels.com/ja/お問い合わせ
+- スリランカのベストシーズン: https://ceylonjojotravels.com/ja/旅行ガイド/スリランカのベストシーズン
+
+## Travellers from Australia and New Zealand
+
+- English pages (https://ceylonjojotravels.com/en) serve Australia and New Zealand; spelling is British/Australian English.
+- Best timing: the December to January summer holidays match the usual best season for the west and south coasts; the June to July school holidays suit the east coast and hill country.
+- Getting there: SriLankan Airlines flies nonstop Melbourne to Colombo; from Sydney, Brisbane, Perth and Auckland most routes connect once. Your driver meets you at Bandaranaike International Airport (CMB).
+- Entry: Australian and New Zealand passport holders can currently get a free 30 day tourist ETA at eta.gov.lk (check before travel; rules can change).
+- Prices are in US dollars; cards convert to A$ or NZ$. Pay in Sri Lanka after written confirmation.
+- Guide: https://ceylonjojotravels.com/en/travel-guides/best-time-to-visit-sri-lanka
+
 ## Popular tours (English URLs; each has localized alternates)
 
 - Ella day tour: https://ceylonjojotravels.com/en/tours/ella-day-tour
@@ -114,7 +141,9 @@ Ceylon JOJO Travels شركة سياحة عائلية محلية في كالوت�
 - French 2 day Ella Kandy: https://ceylonjojotravels.com/fr/circuits/circuit-2-jours-ella-kandy
 - Russian Kandy day tour: https://ceylonjojotravels.com/ru/туры/однодневный-тур-канди
 - Arabic Kandy day tour: https://ceylonjojotravels.com/ar/جولات/رحلة-يومية-إلى-كاندي
-- URLs with accents or non-Latin letters (über, guías, usługi, Russian, Arabic) may appear percent-encoded; both forms are the same page.
+- Hong Kong Chinese Kandy day tour: https://ceylonjojotravels.com/zh-hk/行程/康提包車一日遊
+- Japanese Kandy day tour: https://ceylonjojotravels.com/ja/ツアー/キャンディ日帰りツアー
+- URLs with accents or non-Latin letters (über, guías, usługi, Russian, Arabic, Chinese, Japanese) may appear percent-encoded; both forms are the same page.
 
 ## Contact
 

@@ -11,13 +11,13 @@
   <div class="tbf__price" *ngIf="total > 0">
     <span class="tbf__from">{{ t('labels.fromPerPerson') }}</span>
     <div class="tbf__price-main">
-      <span class="tbf__amount">${{ pricePerPerson | number: '1.0-0' }}</span>
+      <span class="tbf__amount">{{ '$' | priceSymbol }}{{ pricePerPerson | number: '1.0-0' }}</span>
       <span class="tbf__unit">{{ t('labels.perPersonSlash') }}</span>
     </div>
     <p class="tbf__based">{{ t('labels.basedOnPeople', { count: 2 }) }}</p>
     <p class="tbf__total-line">
       {{ t('labels.totalFor', { count: travelers }) }}:
-      <strong>${{ total | number: '1.0-0' }}</strong>
+      <strong>{{ '$' | priceSymbol }}{{ total | number: '1.0-0' }}</strong>
     </p>
   </div>
 

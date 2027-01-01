@@ -1,3 +1,4 @@
+import { PriceSymbolPipe } from '../../i18n/price-symbol.pipe';
 import { CommonModule } from '@angular/common';
 import { Component, Input } from '@angular/core';
 import { TourTypeKey } from '../../i18n/tour-card-meta';
@@ -10,7 +11,7 @@ import { TourCardComponent } from '../../ui/tour-card/tour-card.component';
 @Component({
   selector: 'app-package-item-component',
   standalone: true,
-  imports: [CommonModule, TourCardComponent],
+  imports: [PriceSymbolPipe, CommonModule, TourCardComponent],
   template: `
     <app-tour-card
       [image]="image"

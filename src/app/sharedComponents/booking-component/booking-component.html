@@ -179,7 +179,7 @@
                     <span class="badge bg-primary text-white p-2">{{ t('confirmed.orderLabel') }} {{ orderNumber }}</span>
                     <span class="badge text-dark p-2 ml-2" style="background-color: #ada878;">{{ t('confirmed.dateLabel') }} {{ bookingDate |
                         date:'medium' }}</span>
-                    <span class="badge bg-success text-white p-2 ml-2">{{ t('confirmed.totalLabel') }} ${{ total.toFixed(2) }}</span>
+                    <span class="badge bg-success text-white p-2 ml-2">{{ t('confirmed.totalLabel') }} {{ '$' | priceSymbol }}{{ total.toFixed(2) }}</span>
                     <span class="badge bg-warning text-dark p-2 ml-2">{{ t('confirmed.paymentLabel') }}</span>
                 </div>
 
@@ -188,7 +188,7 @@
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item d-flex justify-content-between">
                             <span>{{ tour.title }}</span>
-                            <span class="fw-bold">${{ total.toFixed(2) }}</span>
+                            <span class="fw-bold">{{ '$' | priceSymbol }}{{ total.toFixed(2) }}</span>
                         </li>
                         <li class="list-group-item d-flex justify-content-between">
                             <span>{{ t('confirmed.duration') }}</span>
@@ -196,7 +196,7 @@
                         </li>
                         <li class="list-group-item d-flex justify-content-between">
                             <span>{{ t('confirmed.tickets', { travelers: travelers }) }}</span>
-                            <span>${{ total.toFixed(2) }}</span>
+                            <span>{{ '$' | priceSymbol }}{{ total.toFixed(2) }}</span>
                         </li>
                     </ul>
                 </div>
@@ -206,19 +206,19 @@
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item d-flex justify-content-between">
                             <span>{{ t('labels.subtotal') }}</span>
-                            <span>${{ subtotal.toFixed(2) }}</span>
+                            <span>{{ '$' | priceSymbol }}{{ subtotal.toFixed(2) }}</span>
                         </li>
                         <li class="list-group-item d-flex justify-content-between">
                             <span>{{ t('labels.total') }}</span>
-                            <span>${{ total.toFixed(2) }}</span>
+                            <span>{{ '$' | priceSymbol }}{{ total.toFixed(2) }}</span>
                         </li>
                         <li class="list-group-item d-flex justify-content-between">
                             <span>{{ t('labels.amountPaid') }}</span>
-                            <span class="text-success">${{ amountPaid.toFixed(2) }}</span>
+                            <span class="text-success">{{ '$' | priceSymbol }}{{ amountPaid.toFixed(2) }}</span>
                         </li>
                         <li class="list-group-item d-flex justify-content-between">
                             <span>{{ t('labels.amountDue') }}</span>
-                            <span class="text-danger fw-bold">${{ amountDue.toFixed(2) }}</span>
+                            <span class="text-danger fw-bold">{{ '$' | priceSymbol }}{{ amountDue.toFixed(2) }}</span>
                         </li>
                     </ul>
                 </div>

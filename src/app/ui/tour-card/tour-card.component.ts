@@ -1,3 +1,4 @@
+import { PriceSymbolPipe } from '../../i18n/price-symbol.pipe';
 import { CommonModule } from '@angular/common';
 import { Component, Input, ViewEncapsulation } from '@angular/core';
 import { RouterModule } from '@angular/router';
@@ -7,7 +8,7 @@ import { resolveTourCardMeta, TourTypeKey } from '../../i18n/tour-card-meta';
 @Component({
   selector: 'app-tour-card',
   standalone: true,
-  imports: [CommonModule, RouterModule, TranslocoModule],
+  imports: [PriceSymbolPipe, CommonModule, RouterModule, TranslocoModule],
   templateUrl: './tour-card.component.html',
   styleUrl: './tour-card.component.css',
   encapsulation: ViewEncapsulation.None,

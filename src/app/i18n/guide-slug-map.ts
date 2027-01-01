@@ -19,6 +19,8 @@ export const GUIDE_SLUG_MAP: GuideSlugMap = {
     pl: 'kiedy-jechać-na-sri-lankę',
     ru: 'когда-лучше-ехать-на-шри-ланку',
     ar: 'أفضل-وقت-لزيارة-سريلانكا',
+    'zh-hk': '斯里蘭卡最佳旅遊季節',
+    ja: 'スリランカのベストシーズン',
   },
 };
 

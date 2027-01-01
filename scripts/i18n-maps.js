@@ -49,6 +49,9 @@ function readObjectLiteral(file, constName) {
 
 const LANGS = readObjectLiteral('language.constants.ts', 'AVAILABLE_LANGS');
 const RTL_LANGS = readObjectLiteral('language.constants.ts', 'RTL_LANGS');
+const HTML_LANG = readObjectLiteral('language.constants.ts', 'HTML_LANG');
+/** BCP 47 tag for hreflang / html lang (zh-hk → zh-HK). */
+const htmlLangFor = (lang) => HTML_LANG[lang] || lang;
 const ROUTE_MAP = readObjectLiteral('route-map.ts', 'ROUTE_MAP');
 const LEGACY_SEGMENTS_BY_LANG = readObjectLiteral('route-map.ts', 'LEGACY_SEGMENTS_BY_LANG');
 const TOUR_SLUG_MAP = readObjectLiteral('tour-slug-map.ts', 'TOUR_SLUG_MAP');
@@ -85,6 +88,8 @@ function encodePath(p) {
 module.exports = {
   LANGS,
   RTL_LANGS,
+  HTML_LANG,
+  htmlLangFor,
   ROUTE_MAP,
   LEGACY_SEGMENTS,
   LEGACY_SEGMENTS_BY_LANG,

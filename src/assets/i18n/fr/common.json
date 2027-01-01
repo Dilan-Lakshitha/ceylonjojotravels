@@ -54,6 +54,7 @@
     "label.priceBasedOn2":  "pour 2 personnes",
     "label.tourType":  "Type de circuit",
     "label.day":  "Jour",
+    "label.dayN":  "Jour {{n}}",
     "packages.homeTitle":  "Découvrez nos meilleures circuits",
     "packages.homeSubtitle":  "Choisissez parmi nos circuits Sri Lanka les plus populaires ou personnalisez votre voyage privé avec chauffeur.",
     "packages.trusted":  "La confiance des voyageurs du monde entier",

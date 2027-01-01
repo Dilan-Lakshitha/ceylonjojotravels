@@ -26,6 +26,7 @@ const {
   LEGACY_GUIDE_SLUGS_BY_LANG,
   isAscii,
   encodePath,
+  htmlLangFor,
 } = require('./i18n-maps');
 
 const INDEXED_ROUTES = ['about', 'services', 'tours', 'destinations', 'contact', 'testimonials', 'guides'];
@@ -563,12 +564,16 @@ function buildUrlEntry(loc, pathByLang, priority, changefreq = 'weekly') {
 `;
   for (const alt of availableLangs) {
     const altSuffix = pathByLang[alt] ? `/${pathByLang[alt]}` : '';
-    entry += `    <xhtml:link rel="alternate" hreflang="${alt}" href="${escapeXml(`${origin}${encodePath(`/${alt}${altSuffix}`)}`)}" />
+    entry += `    <xhtml:link rel="alternate" hreflang="${htmlLangFor(alt)}" href="${escapeXml(`${origin}${encodePath(`/${alt}${altSuffix}`)}`)}" />
 `;
   }
   const xSuffix = pathByLang.en ? `/${pathByLang.en}` : '';
-  entry += `    <xhtml:link rel="alternate" hreflang="en-GB" href="${escapeXml(`${origin}/en${xSuffix}`)}" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(`${origin}/en${xSuffix}`)}" />
+  // The English page also serves the UK, USA, Australia and New Zealand (same URL).
+  for (const region of ['en-GB', 'en-US', 'en-AU', 'en-NZ']) {
+    entry += `    <xhtml:link rel="alternate" hreflang="${region}" href="${escapeXml(`${origin}/en${xSuffix}`)}" />
+`;
+  }
+  entry += `    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(`${origin}/en${xSuffix}`)}" />
   </url>
 `;
   return entry;

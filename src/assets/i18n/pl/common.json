@@ -54,6 +54,7 @@
     "label.priceBasedOn2":  "dla 2 osób",
     "label.tourType":  "Rodzaj wycieczki",
     "label.day":  "Dzień",
+    "label.dayN":  "Dzień {{n}}",
     "packages.homeTitle":  "Odkryj nasze najlepsze wycieczki",
     "packages.homeSubtitle":  "Wybierz spośród najpopularniejszych pakietów Sri Lanki lub stwórz prywatną wycieczkę z kierowcą.",
     "packages.trusted":  "Zaufanie podróżnych z całego świata",

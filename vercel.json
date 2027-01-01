@@ -2050,6 +2050,102 @@
       "permanent": true
     },
     {
+      "source": "/zh-hk/%E8%A1%8C%E7%A8%8B",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "day"
+        }
+      ],
+      "destination": "/zh-hk/%E8%A1%8C%E7%A8%8B?type=",
+      "permanent": true
+    },
+    {
+      "source": "/zh-hk/行程",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "day"
+        }
+      ],
+      "destination": "/zh-hk/%E8%A1%8C%E7%A8%8B?type=",
+      "permanent": true
+    },
+    {
+      "source": "/zh-hk/%E8%A1%8C%E7%A8%8B",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "multi"
+        }
+      ],
+      "destination": "/zh-hk/%E8%A1%8C%E7%A8%8B?type=",
+      "permanent": true
+    },
+    {
+      "source": "/zh-hk/行程",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "multi"
+        }
+      ],
+      "destination": "/zh-hk/%E8%A1%8C%E7%A8%8B?type=",
+      "permanent": true
+    },
+    {
+      "source": "/ja/%E3%83%84%E3%82%A2%E3%83%BC",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "day"
+        }
+      ],
+      "destination": "/ja/%E3%83%84%E3%82%A2%E3%83%BC?type=",
+      "permanent": true
+    },
+    {
+      "source": "/ja/ツアー",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "day"
+        }
+      ],
+      "destination": "/ja/%E3%83%84%E3%82%A2%E3%83%BC?type=",
+      "permanent": true
+    },
+    {
+      "source": "/ja/%E3%83%84%E3%82%A2%E3%83%BC",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "multi"
+        }
+      ],
+      "destination": "/ja/%E3%83%84%E3%82%A2%E3%83%BC?type=",
+      "permanent": true
+    },
+    {
+      "source": "/ja/ツアー",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "multi"
+        }
+      ],
+      "destination": "/ja/%E3%83%84%E3%82%A2%E3%83%BC?type=",
+      "permanent": true
+    },
+    {
       "source": "/ella-day-tour",
       "destination": "/en/tours/ella-day-tour",
       "permanent": true
@@ -2385,6 +2481,16 @@
       "permanent": true
     },
     {
+      "source": "/zh-hk/about-us",
+      "destination": "/zh-hk/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91",
+      "permanent": true
+    },
+    {
+      "source": "/ja/about-us",
+      "destination": "/ja/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81",
+      "permanent": true
+    },
+    {
       "source": "/de/our-services",
       "destination": "/de/leistungen",
       "permanent": true
@@ -2420,6 +2526,16 @@
       "permanent": true
     },
     {
+      "source": "/zh-hk/our-services",
+      "destination": "/zh-hk/%E5%8C%85%E8%BB%8A%E6%9C%8D%E5%8B%99",
+      "permanent": true
+    },
+    {
+      "source": "/ja/our-services",
+      "destination": "/ja/%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+      "permanent": true
+    },
+    {
       "source": "/de/destinations",
       "destination": "/de/reiseziele",
       "permanent": true
@@ -2450,6 +2566,16 @@
       "permanent": true
     },
     {
+      "source": "/zh-hk/destinations",
+      "destination": "/zh-hk/%E6%99%AF%E9%BB%9E",
+      "permanent": true
+    },
+    {
+      "source": "/ja/destinations",
+      "destination": "/ja/%E8%A6%B3%E5%85%89%E5%9C%B0",
+      "permanent": true
+    },
+    {
       "source": "/de/contact",
       "destination": "/de/kontakt",
       "permanent": true
@@ -2477,6 +2603,16 @@
     {
       "source": "/ar/contact",
       "destination": "/ar/%D8%A7%D8%AA%D8%B5%D9%84-%D8%A8%D9%86%D8%A7",
+      "permanent": true
+    },
+    {
+      "source": "/zh-hk/contact",
+      "destination": "/zh-hk/%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91",
+      "permanent": true
+    },
+    {
+      "source": "/ja/contact",
+      "destination": "/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B",
       "permanent": true
     },
     {
@@ -2515,6 +2651,16 @@
       "permanent": true
     },
     {
+      "source": "/zh-hk/customer-testimonials",
+      "destination": "/zh-hk/%E5%AE%A2%E4%BA%BA%E8%A9%95%E5%83%B9",
+      "permanent": true
+    },
+    {
+      "source": "/ja/customer-testimonials",
+      "destination": "/ja/%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AE%E5%A3%B0",
+      "permanent": true
+    },
+    {
       "source": "/de/travel-guides",
       "destination": "/de/reisef%C3%BChrer",
       "permanent": true
@@ -2547,6 +2693,16 @@
     {
       "source": "/ar/travel-guides",
       "destination": "/ar/%D8%A3%D8%AF%D9%84%D8%A9-%D8%A7%D9%84%D8%B3%D9%81%D8%B1",
+      "permanent": true
+    },
+    {
+      "source": "/zh-hk/travel-guides",
+      "destination": "/zh-hk/%E6%97%85%E9%81%8A%E6%8C%87%E5%8D%97",
+      "permanent": true
+    },
+    {
+      "source": "/ja/travel-guides",
+      "destination": "/ja/%E6%97%85%E8%A1%8C%E3%82%AC%E3%82%A4%E3%83%89",
       "permanent": true
     },
     {
@@ -4317,6 +4473,106 @@
     {
       "source": "/ar/wycieczki/:slug",
       "destination": "/ar/%D8%AC%D9%88%D9%84%D8%A7%D8%AA/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/zh-hk/tours",
+      "destination": "/zh-hk/%E8%A1%8C%E7%A8%8B",
+      "permanent": true
+    },
+    {
+      "source": "/zh-hk/tours/:slug",
+      "destination": "/zh-hk/%E8%A1%8C%E7%A8%8B/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/zh-hk/touren",
+      "destination": "/zh-hk/%E8%A1%8C%E7%A8%8B",
+      "permanent": true
+    },
+    {
+      "source": "/zh-hk/touren/:slug",
+      "destination": "/zh-hk/%E8%A1%8C%E7%A8%8B/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/zh-hk/circuits",
+      "destination": "/zh-hk/%E8%A1%8C%E7%A8%8B",
+      "permanent": true
+    },
+    {
+      "source": "/zh-hk/circuits/:slug",
+      "destination": "/zh-hk/%E8%A1%8C%E7%A8%8B/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/zh-hk/tour",
+      "destination": "/zh-hk/%E8%A1%8C%E7%A8%8B",
+      "permanent": true
+    },
+    {
+      "source": "/zh-hk/tour/:slug",
+      "destination": "/zh-hk/%E8%A1%8C%E7%A8%8B/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/zh-hk/wycieczki",
+      "destination": "/zh-hk/%E8%A1%8C%E7%A8%8B",
+      "permanent": true
+    },
+    {
+      "source": "/zh-hk/wycieczki/:slug",
+      "destination": "/zh-hk/%E8%A1%8C%E7%A8%8B/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/ja/tours",
+      "destination": "/ja/%E3%83%84%E3%82%A2%E3%83%BC",
+      "permanent": true
+    },
+    {
+      "source": "/ja/tours/:slug",
+      "destination": "/ja/%E3%83%84%E3%82%A2%E3%83%BC/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/ja/touren",
+      "destination": "/ja/%E3%83%84%E3%82%A2%E3%83%BC",
+      "permanent": true
+    },
+    {
+      "source": "/ja/touren/:slug",
+      "destination": "/ja/%E3%83%84%E3%82%A2%E3%83%BC/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/ja/circuits",
+      "destination": "/ja/%E3%83%84%E3%82%A2%E3%83%BC",
+      "permanent": true
+    },
+    {
+      "source": "/ja/circuits/:slug",
+      "destination": "/ja/%E3%83%84%E3%82%A2%E3%83%BC/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/ja/tour",
+      "destination": "/ja/%E3%83%84%E3%82%A2%E3%83%BC",
+      "permanent": true
+    },
+    {
+      "source": "/ja/tour/:slug",
+      "destination": "/ja/%E3%83%84%E3%82%A2%E3%83%BC/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/ja/wycieczki",
+      "destination": "/ja/%E3%83%84%E3%82%A2%E3%83%BC",
+      "permanent": true
+    },
+    {
+      "source": "/ja/wycieczki/:slug",
+      "destination": "/ja/%E3%83%84%E3%82%A2%E3%83%BC/:slug",
       "permanent": true
     }
   ],

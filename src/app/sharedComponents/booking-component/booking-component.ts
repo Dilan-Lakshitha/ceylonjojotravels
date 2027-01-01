@@ -1,3 +1,4 @@
+import { PriceSymbolPipe } from '../../i18n/price-symbol.pipe';
 import { Component, Inject, OnInit, PLATFORM_ID, inject } from '@angular/core';
 import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { ActivatedRoute, Router } from '@angular/router';
@@ -12,7 +13,7 @@ import { TranslocoModule } from '@jsverse/transloco';
 @Component({
   selector: 'app-booking-component',
   standalone: true,
-  imports: [CommonModule, TranslocoModule],
+  imports: [PriceSymbolPipe, CommonModule, TranslocoModule],
   template: `<p class="text-center p-5" *transloco="let t; scope: 'common'; prefix: 'common'">{{ t('redirect.booking') }}</p>`,
 })
 export class BookingComponent implements OnInit {

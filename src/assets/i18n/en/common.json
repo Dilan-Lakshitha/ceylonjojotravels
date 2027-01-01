@@ -54,6 +54,7 @@
     "label.priceBasedOn2":  "based on 2 people",
     "label.tourType":  "Tour Type",
     "label.day":  "Day",
+    "label.dayN":  "Day {{n}}",
     "packages.homeTitle":  "Explore Our Best Tours",
     "packages.homeSubtitle":  "Choose from our best selling Sri Lanka tour packages or customize your own private tour with a driver guide.",
     "packages.trusted":  "Trusted by Travelers Worldwide",
