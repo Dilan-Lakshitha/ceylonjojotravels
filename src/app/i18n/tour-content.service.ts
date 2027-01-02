@@ -6,6 +6,7 @@ import { TourId } from './tour-slug-map';
 import { isAppLang } from './language.constants';
 import { TourDetails } from '../sharedComponents/tour-details-component/tour-details-component';
 import { resolveTourCardMeta, TourTypeKey } from './tour-card-meta';
+import { I18N_VERSION } from './i18n-version';
 
 export interface TourDetailContent extends TourDetails {
   id: TourId;
@@ -64,11 +65,11 @@ export class TourContentService {
     if (!this.cache.has(safeLang)) {
       this.cache.set(
         safeLang,
-        this.http.get<ToursScope>(`assets/i18n/${safeLang}/tours.json`).pipe(
+        this.http.get<ToursScope>(`assets/i18n/${safeLang}/tours.json?v=${I18N_VERSION}`).pipe(
           catchError(() =>
             safeLang === 'en'
               ? of(EMPTY_CATALOG)
-              : this.http.get<ToursScope>('assets/i18n/en/tours.json').pipe(
+              : this.http.get<ToursScope>(`assets/i18n/en/tours.json?v=${I18N_VERSION}`).pipe(
                   catchError(() => of(EMPTY_CATALOG)),
                 ),
           ),

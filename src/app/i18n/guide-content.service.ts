@@ -4,6 +4,7 @@ import { Observable, map, of, shareReplay, catchError } from 'rxjs';
 import { AppLang, isAppLang } from './language.constants';
 import { GuideId } from './guide-slug-map';
 import { TourId } from './tour-slug-map';
+import { I18N_VERSION } from './i18n-version';
 
 export interface GuideFaq {
   question: string;
@@ -58,7 +59,7 @@ export class GuideContentService {
     if (!this.cache.has(lang)) {
       // No English fallback pack on other locales (incomplete → 301 to EN).
       const req$ = this.http
-        .get<Record<string, GuideArticle>>(`assets/i18n/${lang}/guide-articles.json`)
+        .get<Record<string, GuideArticle>>(`assets/i18n/${lang}/guide-articles.json?v=${I18N_VERSION}`)
         .pipe(
           catchError(() => of({} as Record<string, GuideArticle>)),
           shareReplay(1),
